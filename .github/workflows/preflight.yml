@@ -1,0 +1,66 @@
+name: Private provider preflight
+on: workflow_dispatch
+permissions: {}
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Verify embeddings, vector retrieval, Gemma and cleanup
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PINECONE_API_KEY: ${{ secrets.PINECONE_API_KEY }}
+          PINECONE_HOST: ${{ secrets.PINECONE_HOST }}
+        shell: python
+        run: |
+          import os, json, re, secrets, time, urllib.request as u, urllib.error as err, sys
+          sys.tracebacklimit = 0
+          key, pine, host = [os.environ[k].strip() for k in ("GEMINI_API_KEY","PINECONE_API_KEY","PINECONE_HOST")]
+          host = host.removeprefix("https://").rstrip("/")
+          if not (key and pine and re.fullmatch(r"[a-zA-Z0-9.-]+[.]pinecone[.]io", host)):
+              raise SystemExit("Missing credentials or invalid Pinecone index host")
+          class NoRedirect(u.HTTPRedirectHandler):
+              def redirect_request(self,*args): return None
+          client = u.build_opener(NoRedirect())
+          def post(path, data, google=False):
+              root = "https://generativelanguage.googleapis.com/v1beta/models/" if google else "https://"+host+"/"
+              hdr = {"x-goog-api-key":key} if google else {"Api-Key":pine,"X-Pinecone-Api-Version":"2026-10"}
+              hdr["Content-Type"]="application/json"
+              try:
+                  with client.open(u.Request(root+path,json.dumps(data).encode(),hdr), timeout=24) as f:
+                      return json.loads(f.read() or b"{}")
+              except err.HTTPError as e:
+                  raise RuntimeError(path+" HTTP "+str(e.code)) from None
+              except Exception:
+                  raise RuntimeError(path+" network or response error") from None
+          def embed(text):
+              v=post("gemini-embedding-2:embedContent",{"model":"models/gemini-embedding-2","content":{"parts":[{"text":text}]},"outputDimensionality":768},True)["embedding"]["values"]
+              if len(v)!=768: raise ValueError("Unexpected embedding dimension")
+              return v
+          ns = "nyaya-check-"+secrets.token_hex(12)
+          docs = {"art30":"प्रत्येक नागरिकलाई स्वच्छ र स्वस्थ वातावरणमा बाँच्न पाउने हक हुनेछ ।","art31":"प्रत्येक नागरिकलाई आधारभूत शिक्षामा पहुँचको हक हुनेछ ।"}
+          question="आधारभूत शिक्षामा पहुँचको हक कसलाई छ?"
+          vectors=[{"id":k,"values":embed("title: नेपालको संविधान | text: "+v)} for k,v in docs.items()]
+          query={"namespace":ns,"topK":2,"vector":embed("task: search result | query: "+question)}
+          print("PASS Google embeddings 768")
+          try:
+              post("vectors/upsert",{"vectors":vectors,"namespace":ns})
+              for _ in range(12):
+                  time.sleep(2)
+                  hits=post("query",query)["matches"]
+                  if len(hits)==2: break
+              if len(hits)!=2 or hits[0]["id"]!="art31": raise ValueError("Retrieval failed")
+              print("PASS Pinecone write and top result")
+              prompt="Use only this excerpt [1] "+docs[hits[0]["id"]]+" Answer in Nepali citing [1]. "+question
+              out=post("gemma-4-31b-it:generateContent",{"contents":[{"parts":[{"text":prompt}]}]},True)
+              ans="".join(p.get("text","") for p in out["candidates"][0]["content"]["parts"] if not p.get("thought"))
+              if "[1]" not in ans or "नागरिक" not in ans: raise ValueError("Answer or citation check failed")
+              print("PASS Gemma 4 31B cited answer")
+          finally:
+              print("Cleanup namespace",ns)
+              post("vectors/delete",{"namespace":ns,"ids":list(docs)})
+              for _ in range(12):
+                  time.sleep(2)
+                  if not post("query",query)["matches"]: break
+              else: raise ValueError("Deletion unconfirmed")
+              print("PASS test records removed")

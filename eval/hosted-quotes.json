@@ -1,0 +1,10 @@
+{
+  "questions": 12,
+  "answered": 0,
+  "claims": 0,
+  "top_source_exact": 0.4166666666666667,
+  "quoted_span_alignment": null,
+  "exact_quote_presence": null,
+  "negative_control": 0.0,
+  "mode": "live"
+}

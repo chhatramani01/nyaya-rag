@@ -1,0 +1,92 @@
+{
+  "first": 5,
+  "context": 12,
+  "cited_context": 1,
+  "n": 12,
+  "cases": [
+    {
+      "target": "act-359:section-3",
+      "first": false,
+      "context": true,
+      "cited_context": false,
+      "human_check": "Check the grounds for withholding and the duty to separate releasable material."
+    },
+    {
+      "target": "act-359:section-7",
+      "first": false,
+      "context": true,
+      "cited_context": false,
+      "human_check": "Check applicant eligibility, reasons and recipient. Distinguish application procedure from later deadlines."
+    },
+    {
+      "target": "act-359:section-8",
+      "first": false,
+      "context": true,
+      "cited_context": false,
+      "human_check": "The target provides a fee basis. Check whether another rule is required to identify the authority. Do not guess who sets it."
+    },
+    {
+      "target": "act-312:section-28",
+      "first": false,
+      "context": true,
+      "cited_context": false,
+      "human_check": "Distinguish ordinary hours, weekly cap and rest periods."
+    },
+    {
+      "target": "act-312:section-29",
+      "first": false,
+      "context": true,
+      "cited_context": false,
+      "human_check": "Check both the general restriction and the exceptional circumstances with their cross-reference."
+    },
+    {
+      "target": "act-033:section-50",
+      "first": true,
+      "context": true,
+      "cited_context": false,
+      "human_check": "Check forum and standing. Verify time and cause of action against current authoritative material before reliance."
+    },
+    {
+      "target": "rules-004:section-10",
+      "first": true,
+      "context": true,
+      "cited_context": false,
+      "human_check": "The underlying text has visible transcription issues. Check eligibility and route before discussing transit."
+    },
+    {
+      "target": "rules-004:section-7",
+      "first": false,
+      "context": true,
+      "cited_context": false,
+      "human_check": "Check the approval requirement and scope of study activities."
+    },
+    {
+      "target": "rules-006:section-5",
+      "first": true,
+      "context": true,
+      "cited_context": false,
+      "human_check": "Check school type, educational level and enumerated fee categories. Do not generalize to private schools."
+    },
+    {
+      "target": "constitution-000:section-18",
+      "first": true,
+      "context": true,
+      "cited_context": false,
+      "human_check": "Check the distinction between unequal treatment and lawful special provisions."
+    },
+    {
+      "target": "constitution-000:section-28",
+      "first": true,
+      "context": true,
+      "cited_context": true,
+      "human_check": "Check the legal qualification on correspondence privacy."
+    },
+    {
+      "target": "constitution-000:section-30",
+      "first": false,
+      "context": true,
+      "cited_context": false,
+      "human_check": "Check the harmed person, polluter and legal conditions. Avoid guarantees."
+    }
+  ]
+}

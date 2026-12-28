@@ -1,0 +1,244 @@
+{
+  "diagnostic": true,
+  "date": "2026-12-28",
+  "run_id": "52308073018",
+  "documents": 29,
+  "providers": [
+    "google"
+  ],
+  "cleanup": "verified",
+  "education_probe": [
+    "provider_unavailable",
+    null,
+    [
+      {
+        "provider": "google",
+        "code": 503
+      },
+      {
+        "provider": "google",
+        "code": 408
+      }
+    ]
+  ],
+  "attempts": [
+    {
+      "provider": "google",
+      "code": 408,
+      "count": 6
+    },
+    {
+      "provider": "google",
+      "code": 503,
+      "count": 8
+    },
+    {
+      "provider": "google",
+      "code": 429,
+      "count": 4
+    },
+    {
+      "provider": "google",
+      "code": 200,
+      "count": 1
+    }
+  ],
+  "questions": 12,
+  "answered": 1,
+  "claims": 1,
+  "citing_target": 1,
+  "target_share_among_answers": 1.0,
+  "hybrid": 12,
+  "hit1": 0.4166666666666667,
+  "hit5": 1.0,
+  "mrr5": 0.625,
+  "ndcg5": 0.7186010519408085,
+  "p95_ms": 81081,
+  "status": {
+    "provider_unavailable": 11,
+    "answered": 1
+  },
+  "cases": [
+    {
+      "expected": "act-359:section-3",
+      "first": "act-359:section-6",
+      "rank": 3,
+      "status": "provider_unavailable",
+      "provider": null,
+      "mode": "hybrid",
+      "ms": 41576,
+      "claims": 0,
+      "cites_target": false,
+      "steps": [
+        "retrieve",
+        "answer"
+      ]
+    },
+    {
+      "expected": "act-359:section-7",
+      "first": "act-312:section-114",
+      "rank": 3,
+      "status": "provider_unavailable",
+      "provider": null,
+      "mode": "hybrid",
+      "ms": 81081,
+      "claims": 0,
+      "cites_target": false,
+      "steps": [
+        "retrieve",
+        "answer"
+      ]
+    },
+    {
+      "expected": "act-359:section-8",
+      "first": "act-223:section-68",
+      "rank": 2,
+      "status": "provider_unavailable",
+      "provider": null,
+      "mode": "hybrid",
+      "ms": 31781,
+      "claims": 0,
+      "cites_target": false,
+      "steps": [
+        "retrieve",
+        "expand",
+        "answer"
+      ]
+    },
+    {
+      "expected": "act-312:section-28",
+      "first": "act-224:section-643",
+      "rank": 4,
+      "status": "provider_unavailable",
+      "provider": null,
+      "mode": "hybrid",
+      "ms": 2083,
+      "claims": 0,
+      "cites_target": false,
+      "steps": [
+        "retrieve",
+        "answer"
+      ]
+    },
+    {
+      "expected": "act-312:section-29",
+      "first": "act-312:section-19",
+      "rank": 3,
+      "status": "provider_unavailable",
+      "provider": null,
+      "mode": "hybrid",
+      "ms": 26148,
+      "claims": 0,
+      "cites_target": false,
+      "steps": [
+        "retrieve",
+        "answer"
+      ]
+    },
+    {
+      "expected": "act-033:section-50",
+      "first": "act-033:section-50",
+      "rank": 1,
+      "status": "provider_unavailable",
+      "provider": null,
+      "mode": "hybrid",
+      "ms": 571,
+      "claims": 0,
+      "cites_target": false,
+      "steps": [
+        "retrieve",
+        "answer"
+      ]
+    },
+    {
+      "expected": "rules-004:section-10",
+      "first": "rules-004:section-10",
+      "rank": 1,
+      "status": "provider_unavailable",
+      "provider": null,
+      "mode": "hybrid",
+      "ms": 653,
+      "claims": 0,
+      "cites_target": false,
+      "steps": [
+        "retrieve",
+        "answer"
+      ]
+    },
+    {
+      "expected": "rules-004:section-7",
+      "first": "rules-004:section-11",
+      "rank": 4,
+      "status": "provider_unavailable",
+      "provider": null,
+      "mode": "hybrid",
+      "ms": 451,
+      "claims": 0,
+      "cites_target": false,
+      "steps": [
+        "retrieve",
+        "answer"
+      ]
+    },
+    {
+      "expected": "rules-006:section-5",
+      "first": "rules-006:section-5",
+      "rank": 1,
+      "status": "provider_unavailable",
+      "provider": null,
+      "mode": "hybrid",
+      "ms": 365,
+      "claims": 0,
+      "cites_target": false,
+      "steps": [
+        "retrieve",
+        "answer"
+      ]
+    },
+    {
+      "expected": "constitution-000:section-18",
+      "first": "constitution-000:section-18",
+      "rank": 1,
+      "status": "provider_unavailable",
+      "provider": null,
+      "mode": "hybrid",
+      "ms": 80948,
+      "claims": 0,
+      "cites_target": false,
+      "steps": [
+        "retrieve",
+        "answer"
+      ]
+    },
+    {
+      "expected": "constitution-000:section-28",
+      "first": "constitution-000:section-28",
+      "rank": 1,
+      "status": "answered",
+      "provider": "google",
+      "mode": "hybrid",
+      "ms": 30979,
+      "claims": 1,
+      "cites_target": true,
+      "steps": [
+        "retrieve",
+        "answer"
+      ]
+    },
+    {
+      "expected": "constitution-000:section-30",
+      "first": "constitution-000:section-21",
+      "rank": 2,
+      "status": "provider_unavailable",
+      "provider": null,
+      "mode": "hybrid",
+      "ms": 41367,
+      "claims": 0,
+      "cites_target": false,
+      "steps": [
+        "retrieve",
+        "answer"
+      ]
+    }
+  ]
+}

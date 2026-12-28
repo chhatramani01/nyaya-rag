@@ -1,0 +1,577 @@
+[
+  {
+    "case": 0,
+    "ms": 41576,
+    "attempts": [
+      {
+        "provider": "google",
+        "code": 408
+      },
+      {
+        "provider": "google",
+        "code": 503
+      }
+    ],
+    "sources": [
+      {
+        "uid": "act-359:section-6",
+        "id": 22570
+      },
+      {
+        "uid": "act-359:section-7",
+        "id": 22572
+      },
+      {
+        "uid": "act-359:section-3",
+        "id": 22567
+      },
+      {
+        "uid": "act-359:section-8",
+        "id": 22573
+      },
+      {
+        "uid": "act-359:section-35",
+        "id": 22600
+      },
+      {
+        "uid": "act-359:section-7",
+        "id": 22571
+      }
+    ],
+    "status": "provider_unavailable",
+    "claims": [],
+    "provider": null,
+    "steps": [
+      "retrieve",
+      "answer"
+    ],
+    "mode": "hybrid",
+    "engine": "PHP"
+  },
+  {
+    "case": 1,
+    "ms": 81081,
+    "attempts": [
+      {
+        "provider": "google",
+        "code": 408
+      },
+      {
+        "provider": "google",
+        "code": 408
+      }
+    ],
+    "sources": [
+      {
+        "uid": "act-312:section-114",
+        "id": 20069
+      },
+      {
+        "uid": "act-089:section-22",
+        "id": 5979
+      },
+      {
+        "uid": "act-359:section-7",
+        "id": 22571
+      },
+      {
+        "uid": "act-359:section-7",
+        "id": 22572
+      },
+      {
+        "uid": "act-223:section-263",
+        "id": 14880
+      },
+      {
+        "uid": "act-359:section-6",
+        "id": 22570
+      }
+    ],
+    "status": "provider_unavailable",
+    "claims": [],
+    "provider": null,
+    "steps": [
+      "retrieve",
+      "answer"
+    ],
+    "mode": "hybrid",
+    "engine": "PHP"
+  },
+  {
+    "case": 2,
+    "ms": 31781,
+    "attempts": [
+      {
+        "provider": "google",
+        "code": 503
+      },
+      {
+        "provider": "google",
+        "code": 503
+      }
+    ],
+    "sources": [
+      {
+        "uid": "act-223:section-68",
+        "id": 14651
+      },
+      {
+        "uid": "act-223:section-68",
+        "id": 14652
+      },
+      {
+        "uid": "act-359:section-8",
+        "id": 22573
+      },
+      {
+        "uid": "act-359:section-7",
+        "id": 22571
+      },
+      {
+        "uid": "act-010:section-15",
+        "id": 767
+      },
+      {
+        "uid": "act-359:section-7",
+        "id": 22572
+      }
+    ],
+    "status": "provider_unavailable",
+    "claims": [],
+    "provider": null,
+    "steps": [
+      "retrieve",
+      "expand",
+      "answer"
+    ],
+    "mode": "hybrid",
+    "engine": "PHP"
+  },
+  {
+    "case": 3,
+    "ms": 2083,
+    "attempts": [
+      {
+        "provider": "google",
+        "code": 503
+      },
+      {
+        "provider": "google",
+        "code": 503
+      }
+    ],
+    "sources": [
+      {
+        "uid": "act-224:section-643",
+        "id": 15628
+      },
+      {
+        "uid": "act-312:section-19",
+        "id": 19965
+      },
+      {
+        "uid": "act-233:section-26",
+        "id": 16570
+      },
+      {
+        "uid": "act-312:section-28",
+        "id": 19975
+      },
+      {
+        "uid": "act-312:section-29",
+        "id": 19976
+      },
+      {
+        "uid": "act-296:section-13",
+        "id": 19182
+      }
+    ],
+    "status": "provider_unavailable",
+    "claims": [],
+    "provider": null,
+    "steps": [
+      "retrieve",
+      "answer"
+    ],
+    "mode": "hybrid",
+    "engine": "PHP"
+  },
+  {
+    "case": 4,
+    "ms": 26148,
+    "attempts": [
+      {
+        "provider": "google",
+        "code": 503
+      },
+      {
+        "provider": "google",
+        "code": 503
+      }
+    ],
+    "sources": [
+      {
+        "uid": "act-312:section-19",
+        "id": 19965
+      },
+      {
+        "uid": "act-312:section-28",
+        "id": 19975
+      },
+      {
+        "uid": "act-312:section-29",
+        "id": 19976
+      },
+      {
+        "uid": "act-312:section-20",
+        "id": 19966
+      },
+      {
+        "uid": "act-224:section-643",
+        "id": 15628
+      },
+      {
+        "uid": "act-312:section-30",
+        "id": 19977
+      }
+    ],
+    "status": "provider_unavailable",
+    "claims": [],
+    "provider": null,
+    "steps": [
+      "retrieve",
+      "answer"
+    ],
+    "mode": "hybrid",
+    "engine": "PHP"
+  },
+  {
+    "case": 5,
+    "ms": 571,
+    "attempts": [
+      {
+        "provider": "google",
+        "code": 429
+      }
+    ],
+    "sources": [
+      {
+        "uid": "act-033:section-50",
+        "id": 3242
+      },
+      {
+        "uid": "act-359:section-8",
+        "id": 22573
+      },
+      {
+        "uid": "act-223:section-68",
+        "id": 14652
+      },
+      {
+        "uid": "act-223:section-68",
+        "id": 14651
+      },
+      {
+        "uid": "act-312:section-114",
+        "id": 20069
+      },
+      {
+        "uid": "act-233:section-26",
+        "id": 16570
+      }
+    ],
+    "status": "provider_unavailable",
+    "claims": [],
+    "provider": null,
+    "steps": [
+      "retrieve",
+      "answer"
+    ],
+    "mode": "hybrid",
+    "engine": "PHP"
+  },
+  {
+    "case": 6,
+    "ms": 653,
+    "attempts": [
+      {
+        "provider": "google",
+        "code": 429
+      }
+    ],
+    "sources": [
+      {
+        "uid": "rules-004:section-10",
+        "id": 23585
+      },
+      {
+        "uid": "rules-004:section-6",
+        "id": 23578
+      },
+      {
+        "uid": "rules-004:section-7",
+        "id": 23579
+      },
+      {
+        "uid": "rules-004:section-11",
+        "id": 23587
+      },
+      {
+        "uid": "rules-004:section-13",
+        "id": 23590
+      },
+      {
+        "uid": "rules-004:section-23",
+        "id": 23600
+      }
+    ],
+    "status": "provider_unavailable",
+    "claims": [],
+    "provider": null,
+    "steps": [
+      "retrieve",
+      "answer"
+    ],
+    "mode": "hybrid",
+    "engine": "PHP"
+  },
+  {
+    "case": 7,
+    "ms": 451,
+    "attempts": [
+      {
+        "provider": "google",
+        "code": 429
+      }
+    ],
+    "sources": [
+      {
+        "uid": "rules-004:section-11",
+        "id": 23587
+      },
+      {
+        "uid": "rules-004:section-6",
+        "id": 23578
+      },
+      {
+        "uid": "rules-004:section-41",
+        "id": 23619
+      },
+      {
+        "uid": "rules-004:section-7",
+        "id": 23579
+      },
+      {
+        "uid": "rules-004:section-10",
+        "id": 23585
+      },
+      {
+        "uid": "rules-004:section-13",
+        "id": 23590
+      }
+    ],
+    "status": "provider_unavailable",
+    "claims": [],
+    "provider": null,
+    "steps": [
+      "retrieve",
+      "answer"
+    ],
+    "mode": "hybrid",
+    "engine": "PHP"
+  },
+  {
+    "case": 8,
+    "ms": 365,
+    "attempts": [
+      {
+        "provider": "google",
+        "code": 429
+      }
+    ],
+    "sources": [
+      {
+        "uid": "rules-006:section-5",
+        "id": 23702
+      },
+      {
+        "uid": "rules-225:section-146",
+        "id": 36235
+      },
+      {
+        "uid": "rules-225:section-145क",
+        "id": 36233
+      },
+      {
+        "uid": "rules-004:section-7",
+        "id": 23579
+      },
+      {
+        "uid": "rules-225:section-26क",
+        "id": 36072
+      },
+      {
+        "uid": "rules-004:section-11",
+        "id": 23587
+      }
+    ],
+    "status": "provider_unavailable",
+    "claims": [],
+    "provider": null,
+    "steps": [
+      "retrieve",
+      "answer"
+    ],
+    "mode": "hybrid",
+    "engine": "PHP"
+  },
+  {
+    "case": 9,
+    "ms": 80948,
+    "attempts": [
+      {
+        "provider": "google",
+        "code": 408
+      },
+      {
+        "provider": "google",
+        "code": 408
+      }
+    ],
+    "sources": [
+      {
+        "uid": "constitution-000:section-18",
+        "id": 24
+      },
+      {
+        "uid": "constitution-000:section-31",
+        "id": 38
+      },
+      {
+        "uid": "constitution-000:section-30",
+        "id": 37
+      },
+      {
+        "uid": "constitution-000:section-15",
+        "id": 19
+      },
+      {
+        "uid": "constitution-000:section-21",
+        "id": 28
+      },
+      {
+        "uid": "constitution-000:section-28",
+        "id": 35
+      }
+    ],
+    "status": "provider_unavailable",
+    "claims": [],
+    "provider": null,
+    "steps": [
+      "retrieve",
+      "answer"
+    ],
+    "mode": "hybrid",
+    "engine": "PHP"
+  },
+  {
+    "case": 10,
+    "ms": 30979,
+    "attempts": [
+      {
+        "provider": "google",
+        "code": 200
+      }
+    ],
+    "sources": [
+      {
+        "uid": "constitution-000:section-28",
+        "id": 35
+      },
+      {
+        "uid": "constitution-000:section-15",
+        "id": 19
+      },
+      {
+        "uid": "constitution-000:section-31",
+        "id": 38
+      },
+      {
+        "uid": "constitution-000:section-36",
+        "id": 43
+      },
+      {
+        "uid": "constitution-000:section-30",
+        "id": 37
+      },
+      {
+        "uid": "constitution-000:schedule-1",
+        "id": 385
+      }
+    ],
+    "status": "answered",
+    "claims": [
+      {
+        "text": "कुनै पनि व्यक्तिको पत्राचार सम्बन्धी विषयको गोपनीयता कानून बमोजिम बाहेक अनतिक्रम्य हुनेछ ।",
+        "source": 1,
+        "quote": "कुनै पनि व्यक्तिको जीउ, आवास, सम्पत्ति, लिखत, तथ्यांक, पत्राचार र चरित्र सम्बन्धी विषयको गोपनीयता कानून बमोजिम बाहेक अनतिक्रम्य हुनेछ ।"
+      }
+    ],
+    "provider": "google",
+    "steps": [
+      "retrieve",
+      "answer"
+    ],
+    "mode": "hybrid",
+    "engine": "PHP"
+  },
+  {
+    "case": 11,
+    "ms": 41367,
+    "attempts": [
+      {
+        "provider": "google",
+        "code": 408
+      },
+      {
+        "provider": "google",
+        "code": 503
+      }
+    ],
+    "sources": [
+      {
+        "uid": "constitution-000:section-21",
+        "id": 28
+      },
+      {
+        "uid": "constitution-000:section-30",
+        "id": 37
+      },
+      {
+        "uid": "constitution-000:section-22",
+        "id": 29
+      },
+      {
+        "uid": "constitution-000:section-18",
+        "id": 24
+      },
+      {
+        "uid": "constitution-000:section-273",
+        "id": 338
+      },
+      {
+        "uid": "constitution-000:section-31",
+        "id": 38
+      }
+    ],
+    "status": "provider_unavailable",
+    "claims": [],
+    "provider": null,
+    "steps": [
+      "retrieve",
+      "answer"
+    ],
+    "mode": "hybrid",
+    "engine": "PHP"
+  }
+]

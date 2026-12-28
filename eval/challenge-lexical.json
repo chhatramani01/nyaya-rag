@@ -1,0 +1,83 @@
+{
+    "mode": "lexical",
+    "questions": 12,
+    "pool": 33455,
+    "hit@1": 0.25,
+    "hit@5": 0.4166666666666667,
+    "MRR@5": 0.30833333333333335,
+    "p95_ms": 76.44,
+    "cases": [
+        {
+            "q": "Can a public office withhold sensitive records under the right to information act?",
+            "gold": "act-359:section-3",
+            "rank": null,
+            "first": "act-359:section-6"
+        },
+        {
+            "q": "सरकारी कार्यालयबाट सूचना माग्ने निवेदन कसरी दिने?",
+            "gold": "act-359:section-7",
+            "rank": null,
+            "first": "act-312:section-114"
+        },
+        {
+            "q": "मैले सूचना लिँदा तिर्नुपर्ने शुल्क कसले तोक्छ?",
+            "gold": "act-359:section-8",
+            "rank": null,
+            "first": "act-223:section-68"
+        },
+        {
+            "q": "कर्मचारीलाई दैनिक कति घण्टा काममा लगाउन पाइन्छ?",
+            "gold": "act-312:section-28",
+            "rank": null,
+            "first": "act-233:section-26"
+        },
+        {
+            "q": "श्रमिकलाई थप समय काम गर्न कर लगाउन मिल्छ?",
+            "gold": "act-312:section-29",
+            "rank": 5,
+            "first": "act-312:section-19"
+        },
+        {
+            "q": "Where can a buyer seek damages for a defective product?",
+            "gold": "act-033:section-50",
+            "rank": null,
+            "first": null
+        },
+        {
+            "q": "नेपाल हुँदै अर्को मुलुक जान कुन भिसा लिने?",
+            "gold": "rules-004:section-10",
+            "rank": 1,
+            "first": "rules-004:section-10"
+        },
+        {
+            "q": "नेपालमा पढ्न आउने विदेशीले कस्तो भिसा लिनुपर्छ?",
+            "gold": "rules-004:section-7",
+            "rank": null,
+            "first": "rules-004:section-11"
+        },
+        {
+            "q": "विद्यालयले माध्यमिक शिक्षाको शुल्क लिन पाउँछ कि पाउँदैन?",
+            "gold": "rules-006:section-5",
+            "rank": 1,
+            "first": "rules-006:section-5"
+        },
+        {
+            "q": "Can the state discriminate on the basis of caste?",
+            "gold": "constitution-000:section-18",
+            "rank": null,
+            "first": null
+        },
+        {
+            "q": "मेरो व्यक्तिगत पत्राचार सुरक्षित राख्ने हक छ?",
+            "gold": "constitution-000:section-28",
+            "rank": 1,
+            "first": "constitution-000:section-28"
+        },
+        {
+            "q": "प्रदूषणबाट पीडितले क्षतिपूर्ति पाउन सक्छन्?",
+            "gold": "constitution-000:section-30",
+            "rank": 2,
+            "first": "constitution-000:section-21"
+        }
+    ]
+}

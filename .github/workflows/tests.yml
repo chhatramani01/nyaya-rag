@@ -1,0 +1,61 @@
+name: Corpus and application checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install runtime
+        run: |
+          if ! php -r 'exit(extension_loaded("pdo_mysql") && extension_loaded("pdo_sqlite") && extension_loaded("curl") && extension_loaded("mbstring") ? 0 : 1);'; then
+            sudo apt-get update -qq
+            sudo apt-get install -y php-cli php-mysql php-sqlite3 php-curl php-mbstring
+          fi
+          pip install -r graph/requirements.txt
+      - name: Verify
+        run: |
+          php bin/setup.php
+          python tests/test_chunks.py
+          python bin/corpus.py
+          find src public bin tests eval -name '*.php' -print0 | xargs -0 -n1 php -l
+          node --check public/assets/app.js
+          node --check public/assets/desk.js
+          php tests/test.php
+          GRAPH_PYTHON="$(command -v python)" php tests/test.php
+          python tests/api_test.py
+          python tests/metrics_test.py
+          python tests/concurrency.py
+          python eval/replay.py
+          python eval/replay.py --diagnostic --out var/diagnostic.json
+          python eval/evidence.py var/replay.json > var/check.json
+          diff -u eval/evidence.json var/check.json
+          php eval/benchmark.php
+          php eval/benchmark.php --challenge
+
+      - name: Test a fresh MySQL installation and desktop and mobile workflows
+        env:
+          DB_HOST: 127.0.0.1
+          DB_USER: root
+          DB_PASSWORD: root
+          DB_NAME: nyaya_ci_test
+          DB_PORT: "3306"
+          UI_TEST: "1"
+        run: |
+          sudo systemctl start mysql
+          export MYSQL_PWD="$DB_PASSWORD"
+          mysql -h "$DB_HOST" -u "$DB_USER" -e 'CREATE DATABASE nyaya_ci_test'
+          mysql -h "$DB_HOST" -u "$DB_USER" "$DB_NAME" < database.sql
+          unset MYSQL_PWD
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+          php tests/quota.php
+          python tests/ui.py
+          python tests/workspace.py

@@ -1,0 +1,13 @@
+.env*
+!.env.example
+var/*
+!var/.keep
+*.sqlite*
+*.jsonl
+*.parquet
+.venv*/
+__pycache__/
+*.log
+*.zip
+*.pem
+*.key

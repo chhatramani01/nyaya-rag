@@ -1,0 +1,83 @@
+{
+    "mode": "embeddinggemma-local",
+    "questions": 12,
+    "pool": 308,
+    "hit@1": 1,
+    "hit@5": 1,
+    "MRR@5": 1,
+    "p95_ms": 150.85,
+    "cases": [
+        {
+            "q": "समानताको हक",
+            "gold": "constitution-000:section-18",
+            "rank": 1,
+            "first": "constitution-000:section-18"
+        },
+        {
+            "q": "स्वच्छ वातावरणको हक",
+            "gold": "constitution-000:section-30",
+            "rank": 1,
+            "first": "constitution-000:section-30"
+        },
+        {
+            "q": "गोपनीयताको हक",
+            "gold": "constitution-000:section-28",
+            "rank": 1,
+            "first": "constitution-000:section-28"
+        },
+        {
+            "q": "सूचनाको हक",
+            "gold": "constitution-000:section-27",
+            "rank": 1,
+            "first": "constitution-000:section-27"
+        },
+        {
+            "q": "आवासको हक",
+            "gold": "constitution-000:section-37",
+            "rank": 1,
+            "first": "constitution-000:section-37"
+        },
+        {
+            "q": "शिक्षा सम्बन्धी हक",
+            "gold": "constitution-000:section-31",
+            "rank": 1,
+            "first": "constitution-000:section-31"
+        },
+        {
+            "q": "Right to education",
+            "gold": "constitution-000:section-31",
+            "rank": 1,
+            "first": "constitution-000:section-31"
+        },
+        {
+            "q": "Freedom of religion",
+            "gold": "constitution-000:section-26",
+            "rank": 1,
+            "first": "constitution-000:section-26"
+        },
+        {
+            "q": "What protects privacy?",
+            "gold": "constitution-000:section-28",
+            "rank": 1,
+            "first": "constitution-000:section-28"
+        },
+        {
+            "q": "Right to equality",
+            "gold": "constitution-000:section-18",
+            "rank": 1,
+            "first": "constitution-000:section-18"
+        },
+        {
+            "q": "Who has the right to live in a clean environment?",
+            "gold": "constitution-000:section-30",
+            "rank": 1,
+            "first": "constitution-000:section-30"
+        },
+        {
+            "q": "Which provision covers children's rights?",
+            "gold": "constitution-000:section-39",
+            "rank": 1,
+            "first": "constitution-000:section-39"
+        }
+    ]
+}

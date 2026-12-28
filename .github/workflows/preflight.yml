@@ -1,5 +1,9 @@
 name: NyayaRAG live evaluation
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/preflight.yml]
 permissions:
   contents: read
 concurrency: nyaya-rag-live
@@ -180,7 +184,7 @@ jobs:
               public function __construct(private float $deadline=INF) {}
 
               protected function post(string $url, array $headers, array $payload): array {
-                  $millis = min($this->callLimit, (int)(1000*min(25,$this->deadline-microtime(true))));
+                  $millis = min($this->callLimit, (int)(1000*min(60,$this->deadline-microtime(true))));
                   if ($millis<200) throw new ServiceFailure('Time budget exceeded');
                   $ch = curl_init($url);
                   curl_setopt_array($ch, [
@@ -191,6 +195,8 @@ jobs:
                   ]);
                   $body = curl_exec($ch);
                   $status = curl_getinfo($ch,CURLINFO_RESPONSE_CODE);
+                  if ($body===false && curl_errno($ch)===CURLE_OPERATION_TIMEDOUT)
+                      throw new ServiceFailure('Provider timeout',408);
                   if ($body === false || $status<200 || $status>=300) throw new ServiceFailure('Upstream HTTP '.$status,$status);
                   if (trim($body)==='' && str_ends_with($url,'/documents/delete')) return [];
                   $parsed = json_decode($body,true);
@@ -212,7 +218,7 @@ jobs:
                   for ($i=0;;$i++) {
                       try {
                           // Leave time for an alternate provider after a stalled Google call.
-                          $this->callLimit=($name==='google' && count(providers())>1)?8500:20000;
+                          $this->callLimit=($name==='google' && count(providers())>1)?8500:40000;
                           $s=$this->complete($name,$prompt);
                           if (trim($s)==='') throw new ServiceFailure('Empty model response',422);
                           $this->attempts[]=['provider'=>$name,'code'=>200];
@@ -221,7 +227,7 @@ jobs:
                           $code=$e->getCode();
                           $this->attempts[]=['provider'=>$name,'code'=>$code];
                           if ($i>=$retries || !in_array($code,[408,500,502,503,504],true)
-                              || $this->deadline-microtime(true)<10) {
+                              || $this->deadline-microtime(true)<(count(providers())>1?16:10)) {
                               $this->unavailable[$name]=true;
                               throw $e;
                           }
@@ -233,9 +239,12 @@ jobs:
               }
               private function complete(string $name, string $prompt): string {
                   if ($name==='google') {
-                      $out = $this->google(rawurlencode(cfg('GOOGLE_MODEL','gemma-4-31b-it')).':generateContent',[
+                      $model=cfg('GOOGLE_MODEL','gemma-4-31b-it');
+                      $options=['temperature'=>0.1,'maxOutputTokens'=>2048];
+                      if (str_starts_with($model,'gemma-4-')) $options['thinkingConfig']=['thinkingLevel'=>'minimal'];
+                      $out = $this->google(rawurlencode($model).':generateContent',[
                           'contents'=>[['role'=>'user','parts'=>[['text'=>$prompt]]]],
-                          'generationConfig'=>['temperature'=>0.1,'maxOutputTokens'=>2048]]);
+                          'generationConfig'=>$options]);
                       $s = '';
                       foreach ($out['candidates'][0]['content']['parts'] ?? [] as $part) {
                           if (empty($part['thought'])) $s .= $part['text'] ?? '';
@@ -634,13 +643,13 @@ jobs:
               $first=$api->search($ns,$probe,2,'constitution')[0]??[];
               if (($first['uid']??null)!=='constitution-000:section-31') throw new RuntimeException('Bad education retrieval');
               echo 'READY '.count($ids).PHP_EOL;
-              $smoke=new Cloud(microtime(true)+75);
+              $smoke=new Cloud(microtime(true)+85);
               $answer=synthesize($smoke,'आधारभूत शिक्षामा पहुँचको हक कसलाई छ?','ne',[reset($pool)]);
               echo 'SMOKE '.json([$answer['status'],$answer['provider'],$smoke->attempts]).PHP_EOL;
               $answered=0;$hybrid=0;
               foreach ($cases as $idx=>[$question,$category,$expected]) {
                   $start=microtime(true);
-                  $one=new Cloud($start+75);
+                  $one=new Cloud($start+85);
                   $r=ask($db,$one,$question,$category,'ne',true);
                   $r['sources']=array_map(fn($x)=>['uid'=>$x['uid'],'id'=>$x['id']],$r['sources']);
                   $answered+=(int)($r['status']==='answered');

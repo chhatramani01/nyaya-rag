@@ -43,11 +43,18 @@ jobs:
           vectors=[{"id":k,"values":embed("title: नेपालको संविधान | text: "+v)} for k,v in docs.items()]
           query={"namespace":ns,"topK":2,"vector":embed("task: search result | query: "+question)}
           print("PASS Google embeddings 768")
+          base="namespaces/"+ns+"/documents/"
+          def search():
+              r=post(base+"search",{"top_k":2,"score_by":[{"type":"dense_vector","fields":["embedding"],"values":query["vector"]}]})
+              r=r.get("result",r)
+              hits=r.get("hits",r.get("documents",r.get("matches")))
+              if hits is None: raise ValueError(str(list(r.keys())))
+              return [{"id":h.get("_id",h.get("id"))} for h in hits]
           try:
-              post("vectors/upsert",{"vectors":vectors,"namespace":ns})
+              post(base+"upsert",{"documents":[{"_id":v["id"],"embedding":v["values"]} for v in vectors]})
               for _ in range(12):
                   time.sleep(2)
-                  hits=post("query",query)["matches"]
+                  hits=search()
                   if len(hits)==2: break
               if len(hits)!=2 or hits[0]["id"]!="art31": raise ValueError("Retrieval failed")
               print("PASS Pinecone write and top result")
@@ -58,9 +65,9 @@ jobs:
               print("PASS Gemma 4 31B cited answer")
           finally:
               print("Cleanup namespace",ns)
-              post("vectors/delete",{"namespace":ns,"ids":list(docs)})
+              post(base+"delete",{"ids":list(docs)})
               for _ in range(12):
                   time.sleep(2)
-                  if not post("query",query)["matches"]: break
+                  if not search(): break
               else: raise ValueError("Deletion unconfirmed")
               print("PASS test records removed")

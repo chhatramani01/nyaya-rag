@@ -1,4 +1,4 @@
-name: NyayaRAG live evaluation
+name: NyayaRAG generation diagnostic
 on:
   workflow_dispatch:
   push:
@@ -707,6 +707,6 @@ jobs:
           PINECONE_HOST: ${{ secrets.PINECONE_HOST }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          AGENT_REWRITE: "1"
-          REVIEW_CLAIMS: "1"
+          AGENT_REWRITE: "0"
+          REVIEW_CLAIMS: "0"
         run: php eval/preflight.php --allow-live-test

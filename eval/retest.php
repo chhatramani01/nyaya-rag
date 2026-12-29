@@ -5,7 +5,7 @@ if(PHP_SAPI!=='cli'||!in_array($argv[1]??'',['--check','--residual','--fallback'
 $backup=$argv[1]==='--fallback';
 $residual=$backup||$argv[1]==='--residual';
 $pending=$residual?json_decode(file_get_contents(__DIR__.'/v4/retest.json'),true,flags:JSON_THROW_ON_ERROR):[];
-putenv('RECORD_EVAL=1');putenv('ANSWER_MODE=evidence');
+putenv('GROQ_FALLBACK_MODEL=');putenv('RECORD_EVAL=1');putenv('ANSWER_MODE=evidence');
 putenv('PINECONE_NAMESPACE=nyaya-v4');putenv('VECTOR_MODE=ri1');
 putenv('PROVIDERS=groq');putenv('GROQ_MODEL='.($backup?'openai/gpt-oss-120b':'qwen/qwen3.8-27b'));
 $first=json_decode(file_get_contents(__DIR__.'/v4/live.json'),true,flags:JSON_THROW_ON_ERROR);

@@ -1,0 +1,9 @@
+{
+ "questions": 90,
+ "answered": 61,
+ "claims": 61,
+ "top_source_exact": 0.8444444444444444,
+ "quoted_span_alignment": 1.0,
+ "exact_quote_presence": 1.0,
+ "negative_control": 0.0
+}

@@ -1,15 +1,12 @@
 name: Populate legal corpus
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [.github/workflows/populate.yml]
 permissions:
   contents: read
 concurrency: nyaya-v4-index
 jobs:
   index:
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || startsWith(github.event.head_commit.message, 'Index snapshot v4'))
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 155
     steps:

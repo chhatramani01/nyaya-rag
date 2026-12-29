@@ -1,0 +1,249 @@
+{
+ "all": {
+  "total": 100,
+  "positive": 90,
+  "negative": 10,
+  "first": 76,
+  "hit3": 85,
+  "hit5": 85,
+  "mrr5": 0.8925925925925925,
+  "ndcg5": 0.9060826447619074,
+  "answered": 61,
+  "selected": 60,
+  "fact": 60,
+  "conditional": 0.9836065573770492,
+  "safe": 10,
+  "strict": 70,
+  "ci": [
+   0.6041496156718804,
+   0.7810524613377188
+  ],
+  "median": 612.5,
+  "p95": 22002,
+  "modes": {
+   "hybrid": 89,
+   "exact": 3,
+   "guard": 8
+  },
+  "providers": {
+   "groq": 55,
+   "none": 39,
+   "openrouter": 6
+  },
+  "statuses": {
+   "answered": 61,
+   "provider_unavailable": 28,
+   "unverified": 1,
+   "no_sources": 10
+  }
+ },
+ "ne": {
+  "total": 50,
+  "positive": 45,
+  "negative": 5,
+  "first": 35,
+  "hit3": 42,
+  "hit5": 42,
+  "mrr5": 0.8518518518518519,
+  "ndcg5": 0.8730128560317499,
+  "answered": 32,
+  "selected": 31,
+  "fact": 31,
+  "conditional": 0.96875,
+  "safe": 5,
+  "strict": 36,
+  "ci": [
+   0.5833461285401033,
+   0.8252598564231964
+  ],
+  "median": 628.0,
+  "p95": 22002,
+  "modes": {
+   "hybrid": 45,
+   "guard": 4,
+   "exact": 1
+  },
+  "providers": {
+   "groq": 28,
+   "none": 19,
+   "openrouter": 3
+  },
+  "statuses": {
+   "answered": 32,
+   "provider_unavailable": 13,
+   "no_sources": 5
+  }
+ },
+ "en": {
+  "total": 50,
+  "positive": 45,
+  "negative": 5,
+  "first": 41,
+  "hit3": 43,
+  "hit5": 43,
+  "mrr5": 0.9333333333333333,
+  "ndcg5": 0.9391524334920648,
+  "answered": 29,
+  "selected": 29,
+  "fact": 29,
+  "conditional": 1.0,
+  "safe": 5,
+  "strict": 34,
+  "ci": [
+   0.5418944286372392,
+   0.792419559060006
+  ],
+  "median": 607.0,
+  "p95": 22002,
+  "modes": {
+   "hybrid": 44,
+   "exact": 2,
+   "guard": 4
+  },
+  "providers": {
+   "groq": 27,
+   "none": 20,
+   "openrouter": 3
+  },
+  "statuses": {
+   "answered": 29,
+   "provider_unavailable": 15,
+   "unverified": 1,
+   "no_sources": 5
+  }
+ },
+ "regression": {
+  "total": 12,
+  "positive": 12,
+  "negative": 0,
+  "first": 10,
+  "hit3": 12,
+  "hit5": 12,
+  "mrr5": 0.9166666666666666,
+  "ndcg5": 0.9384882922619097,
+  "answered": 12,
+  "selected": 12,
+  "fact": 12,
+  "conditional": 1.0,
+  "safe": 0,
+  "strict": 12,
+  "ci": [
+   0.7574992425007574,
+   0.9999999999999998
+  ],
+  "median": 219.0,
+  "p95": 362,
+  "modes": {
+   "hybrid": 12
+  },
+  "providers": {
+   "none": 12
+  },
+  "statuses": {
+   "answered": 12
+  }
+ },
+ "constitution": {
+  "total": 40,
+  "positive": 40,
+  "negative": 0,
+  "first": 38,
+  "hit3": 40,
+  "hit5": 40,
+  "mrr5": 0.9708333333333334,
+  "ndcg5": 0.9782732438392865,
+  "answered": 35,
+  "selected": 35,
+  "fact": 35,
+  "conditional": 1.0,
+  "safe": 0,
+  "strict": 35,
+  "ci": [
+   0.7388757932976185,
+   0.9454058022645871
+  ],
+  "median": 578.0,
+  "p95": 9038,
+  "modes": {
+   "hybrid": 39,
+   "exact": 1
+  },
+  "providers": {
+   "groq": 34,
+   "none": 4,
+   "openrouter": 2
+  },
+  "statuses": {
+   "answered": 35,
+   "provider_unavailable": 4,
+   "unverified": 1
+  }
+ },
+ "act": {
+  "total": 40,
+  "positive": 40,
+  "negative": 0,
+  "first": 29,
+  "hit3": 35,
+  "hit5": 35,
+  "mrr5": 0.8,
+  "ndcg5": 0.8196394630357187,
+  "answered": 23,
+  "selected": 23,
+  "fact": 23,
+  "conditional": 1.0,
+  "safe": 0,
+  "strict": 23,
+  "ci": [
+   0.4219480043605999,
+   0.7149083147518411
+  ],
+  "median": 806.5,
+  "p95": 22002,
+  "modes": {
+   "hybrid": 40
+  },
+  "providers": {
+   "groq": 21,
+   "none": 17,
+   "openrouter": 2
+  },
+  "statuses": {
+   "answered": 23,
+   "provider_unavailable": 17
+  }
+ },
+ "rules": {
+  "total": 10,
+  "positive": 10,
+  "negative": 0,
+  "first": 9,
+  "hit3": 10,
+  "hit5": 10,
+  "mrr5": 0.95,
+  "ndcg5": 0.9630929753571458,
+  "answered": 3,
+  "selected": 2,
+  "fact": 2,
+  "conditional": 0.6666666666666666,
+  "safe": 0,
+  "strict": 2,
+  "ci": [
+   0.05668094798069332,
+   0.5098431532792765
+  ],
+  "median": 22001.5,
+  "p95": 22003,
+  "modes": {
+   "hybrid": 10
+  },
+  "providers": {
+   "none": 8,
+   "openrouter": 2
+  },
+  "statuses": {
+   "provider_unavailable": 7,
+   "answered": 3
+  }
+ }
+}

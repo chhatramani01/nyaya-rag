@@ -29,6 +29,8 @@ services:
       COOKIE_SECURE: "1"
       ANSWER_MODE: evidence
       PROVIDERS: ${NYAYA_PROVIDERS:-}
+      GROQ_MODEL: ${NYAYA_GROQ_MODEL:-qwen/qwen3.8-27b}
+      GROQ_FALLBACK_MODEL: ${NYAYA_GROQ_FALLBACK_MODEL-openai/gpt-oss-120b}
       VECTOR_MODE: ${NYAYA_VECTORS:-off}
       PINECONE_NAMESPACE: nyaya-v4
       PINECONE_API_KEY_FILE: /run/secrets/pinecone_key

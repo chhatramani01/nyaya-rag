@@ -2,7 +2,7 @@
 declare(strict_types=1);
 require __DIR__.'/../src/init.php';
 if(PHP_SAPI!=='cli'||($argv[1]??'')!=='--public-questions')exit(2);
-putenv('RECORD_EVAL=1');
+putenv('GROQ_FALLBACK_MODEL=');putenv('GROQ_MODEL=openai/gpt-oss-20b');putenv('RECORD_EVAL=1');
 putenv('PINECONE_NAMESPACE=nyaya-v4');putenv('VECTOR_MODE=ri1');putenv('ANSWER_MODE=evidence');
 putenv('PROVIDERS=groq,openrouter,google');
 $db=corpus();

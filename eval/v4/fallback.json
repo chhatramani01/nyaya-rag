@@ -1,0 +1,72 @@
+[
+ {
+  "id": 32,
+  "retry": true,
+  "ms": 744,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   76,
+   105,
+   134,
+   275,
+   279,
+   153
+  ],
+  "choice": 1,
+  "draft": "The Constitution states that Nepal’s structure consists of three tiers: the federal, provincial and local levels.",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "e173af2cb8017c99c79ef027a62716a390f89b28642316ea2a5a18c9852c355b",
+  "provider": "groq"
+ },
+ {
+  "id": 37,
+  "retry": true,
+  "ms": 614,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   109,
+   105,
+   262,
+   129,
+   270,
+   268
+  ],
+  "choice": 1,
+  "draft": "राष्ट्रिय सभा एक स्थायी सदन हुनेछ।",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "ea507837ac29461ee9c8920215db5cb046329162b286e4b30e34598498208d9c",
+  "provider": "groq"
+ },
+ {
+  "id": 38,
+  "retry": true,
+  "ms": 231,
+  "mode": "exact",
+  "status": "answered",
+  "ids": [
+   157
+  ],
+  "choice": 1,
+  "draft": "Article 128 designates the Supreme Court as a court of record.",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "68ca3d97c37e7970951b6ff52fee5453e1633155f1557e12f782aaa2ef2d7e36",
+  "provider": "groq"
+ }
+]

@@ -34,6 +34,11 @@ jobs:
           python tests/api_test.py
           python tests/metrics_test.py
           python tests/retrieval.py
+          php tests/guardrails.php
+          python eval/score4.py --verify
+          python eval/recheck.py --verify
+          python eval/benchmark4.py
+          git diff --exit-code -- public/benchmark.html
           python eval/publish.py
           git diff --exit-code -- public/evaluation.html
           python tests/concurrency.py
@@ -63,4 +68,5 @@ jobs:
           php tests/quota.php
           python tests/ui.py
           python tests/research_ui.py
+          python tests/bench_ui.py
           python tests/workspace.py

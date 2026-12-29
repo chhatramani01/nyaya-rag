@@ -32,7 +32,7 @@ if(cfg('DB_NAME')!==''){
 }
 $keys=['google'=>'GEMINI','groq'=>'GROQ','openrouter'=>'OPENROUTER'];
 foreach(providers() as $p) verdict($p.' configured',cfg($keys[$p].'_API_KEY')!=='');
-if(providers()) verdict('Model review enabled',cfg('REVIEW_CLAIMS')==='1');
+if(providers()) verdict('Evidence selection enabled',cfg('ANSWER_MODE','evidence')==='evidence');
 $mode=cfg('VECTOR_MODE','off');
 if($mode!=='off'){
    verdict('Pinecone configuration',cfg('PINECONE_API_KEY')!=='' && (bool)preg_match('~^(?:https://)?[a-z0-9.-]+\.pinecone\.io/?$~iD',cfg('PINECONE_HOST')));

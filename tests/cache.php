@@ -16,6 +16,21 @@ verify(!str_contains($val,'धारा')&&!str_contains($val,'constitution-000'
 $val[27]=chr(ord($val[27])^1);
 redisRequest(['SET',$id,$val,'EX','10']);
 verify(sample($db)['cache']==='miss');
+class CacheModelFixture extends Cloud {
+    public int $count=0;
+    public function generate(string $name,string $prompt):string {
+        $this->count++;return '{"source":1,"draft":"SHOULD NEVER REACH A CLIENT"}';
+    }
+}
+putenv('PROVIDERS=groq');
+putenv('VECTOR_MODE=off');
+$model=new CacheModelFixture();
+$x=researchQuery($db,$model,'Article 31','constitution','en',true);
+$y=researchQuery($db,$model,'Article 31','constitution','en',true);
+verify($model->count===1 && $y['cache']==='hit' && $x['claims']===$y['claims'] && !str_contains(json($y),'SHOULD NEVER'));
+putenv('GROQ_MODEL=revision-behind-test');
+$z=researchQuery($db,$model,'Article 31','constitution','en',true);
+verify($model->count===2 && $z['cache']==='miss');
 putenv('REDIS_PORT=1');
 verify(!isset(sample($db)['cache']));
 echo "Redis cache hit, language isolation, encryption, tampering and outage tests passed\n";

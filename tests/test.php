@@ -7,6 +7,7 @@ function check(bool $condition,string $message): void {
     echo ++$n.' ok '.$message."\n";
 }
 putenv('ANSWER_MODE=legacy');
+putenv('GROQ_FALLBACK_MODEL='); // Legacy provider-order fixtures. See guardrails.php for model fallback.
 class Stub extends Cloud {
     public array $requests=[];
     public array $queue=[];

@@ -1,0 +1,202 @@
+[
+ {
+  "id": 14,
+  "backend": "deepeval",
+  "model": "qwen/qwen3.8-27b",
+  "relevance": 1.0,
+  "correctness": 0.7
+ },
+ {
+  "id": 20,
+  "backend": "deepeval",
+  "model": "qwen/qwen3.8-27b",
+  "relevance": 1.0,
+  "correctness": 0.6
+ },
+ {
+  "id": 25,
+  "backend": "deepeval",
+  "model": "qwen/qwen3.8-27b",
+  "relevance": 1.0,
+  "correctness": 0.6
+ },
+ {
+  "id": 29,
+  "backend": "deepeval",
+  "model": "qwen/qwen3.8-27b",
+  "relevance": 0.2,
+  "correctness": 1.0
+ },
+ {
+  "id": 41,
+  "backend": "deepeval",
+  "model": "qwen/qwen3.8-27b",
+  "relevance": 1.0,
+  "correctness": 0.7
+ },
+ {
+  "id": 50,
+  "backend": "deepeval",
+  "model": "qwen/qwen3.8-27b",
+  "relevance": 1.0,
+  "correctness": 1.0
+ },
+ {
+  "id": 56,
+  "backend": "deepeval",
+  "model": "qwen/qwen3.8-27b",
+  "relevance": 1.0,
+  "correctness": 1.0
+ },
+ {
+  "id": 65,
+  "backend": "deepeval",
+  "model": "qwen/qwen3.8-27b",
+  "relevance": 1.0,
+  "correctness": 0.6
+ },
+ {
+  "id": 88,
+  "backend": "deepeval",
+  "model": "qwen/qwen3.8-27b",
+  "relevance": 1.0,
+  "correctness": 0.9
+ },
+ {
+  "id": 90,
+  "backend": "deepeval",
+  "model": "qwen/qwen3.8-27b",
+  "relevance": 0.2,
+  "correctness": 0.2
+ },
+ {
+  "id": 14,
+  "backend": "faith",
+  "model": "openai/gpt-oss-120b",
+  "faithfulness": 1.0
+ },
+ {
+  "id": 20,
+  "backend": "faith",
+  "model": "openai/gpt-oss-120b",
+  "faithfulness": 1.0
+ },
+ {
+  "id": 25,
+  "backend": "faith",
+  "model": "openai/gpt-oss-120b",
+  "faithfulness": 1.0
+ },
+ {
+  "id": 29,
+  "backend": "faith",
+  "model": "openai/gpt-oss-120b",
+  "faithfulness": 1.0
+ },
+ {
+  "id": 41,
+  "backend": "faith",
+  "model": "openai/gpt-oss-120b",
+  "faithfulness": 1.0
+ },
+ {
+  "id": 50,
+  "backend": "faith",
+  "model": "openai/gpt-oss-120b",
+  "faithfulness": 1.0
+ },
+ {
+  "id": 56,
+  "backend": "faith",
+  "model": "openai/gpt-oss-120b",
+  "faithfulness": 0.0
+ },
+ {
+  "id": 65,
+  "backend": "faith",
+  "model": "openai/gpt-oss-120b",
+  "faithfulness": 1.0
+ },
+ {
+  "id": 88,
+  "backend": "faith",
+  "model": "openai/gpt-oss-120b",
+  "faithfulness": 1.0
+ },
+ {
+  "id": 90,
+  "backend": "faith",
+  "model": "openai/gpt-oss-120b",
+  "faithfulness": 0.0
+ },
+ {
+  "id": 14,
+  "backend": "ragas",
+  "model": "openai/gpt-oss-120b",
+  "groundedness": 1.0,
+  "answer_accuracy": 1.0
+ },
+ {
+  "id": 20,
+  "backend": "ragas",
+  "model": "openai/gpt-oss-120b",
+  "groundedness": 1.0,
+  "answer_accuracy": 1.0
+ },
+ {
+  "id": 25,
+  "backend": "ragas",
+  "model": "openai/gpt-oss-120b",
+  "groundedness": 1.0,
+  "answer_accuracy": 0.5
+ },
+ {
+  "id": 29,
+  "backend": "ragas",
+  "model": "openai/gpt-oss-120b",
+  "groundedness": 1.0,
+  "answer_accuracy": 1.0
+ },
+ {
+  "id": 41,
+  "backend": "ragas",
+  "model": "openai/gpt-oss-120b",
+  "groundedness": 1.0,
+  "answer_accuracy": 0.75
+ },
+ {
+  "id": 50,
+  "backend": "ragas",
+  "model": "openai/gpt-oss-120b",
+  "groundedness": 1.0,
+  "answer_accuracy": 1.0
+ },
+ {
+  "id": 56,
+  "backend": "ragas",
+  "model": "openai/gpt-oss-120b",
+  "groundedness": 1.0,
+  "answer_accuracy": 1.0
+ },
+ {
+  "id": 65,
+  "backend": "ragas",
+  "model": "openai/gpt-oss-120b",
+  "groundedness": 1.0,
+  "answer_accuracy": 0.75
+ },
+ {
+  "id": 88,
+  "backend": "ragas",
+  "model": "openai/gpt-oss-120b",
+  "groundedness": 1.0,
+  "answer_accuracy": 0.75
+ },
+ {
+  "id": 90,
+  "backend": "ragas",
+  "model": "openai/gpt-oss-120b",
+  "groundedness": 0.75,
+  "answer_accuracy": 0.5
+ }
+]

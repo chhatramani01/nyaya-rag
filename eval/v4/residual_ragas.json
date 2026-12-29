@@ -1,0 +1,9 @@
+{
+ "questions": 3,
+ "answered": 0,
+ "claims": 0,
+ "top_source_exact": 1.0,
+ "quoted_span_alignment": null,
+ "exact_quote_presence": null,
+ "negative_control": 0.0
+}

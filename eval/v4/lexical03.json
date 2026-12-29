@@ -1,0 +1,920 @@
+{
+    "n": 90,
+    "first": 41,
+    "hit5": 56,
+    "mrr5": 0.518888888888889,
+    "p95": 25.54,
+    "rows": [
+        {
+            "id": 1,
+            "rank": 1,
+            "ids": [
+                "constitution-000:section-1",
+                "constitution-000:section-226",
+                "constitution-000:section-304",
+                "constitution-000:section-56",
+                "constitution-000:section-253"
+            ]
+        },
+        {
+            "id": 2,
+            "rank": null,
+            "ids": [
+                "constitution-000:section-25",
+                "constitution-000:section-40",
+                "constitution-000:section-47",
+                "constitution-000:section-49",
+                "constitution-000:section-48"
+            ]
+        },
+        {
+            "id": 3,
+            "rank": 1,
+            "ids": [
+                "constitution-000:section-4",
+                "constitution-000:section-96",
+                "constitution-000:section-274",
+                "constitution-000:section-300",
+                "constitution-000:section-296"
+            ]
+        },
+        {
+            "id": 4,
+            "rank": null,
+            "ids": []
+        },
+        {
+            "id": 5,
+            "rank": 3,
+            "ids": [
+                "constitution-000:section-32",
+                "constitution-000:section-287",
+                "constitution-000:section-7",
+                "constitution-000:section-126",
+                "constitution-000:section-267"
+            ]
+        },
+        {
+            "id": 6,
+            "rank": null,
+            "ids": []
+        },
+        {
+            "id": 7,
+            "rank": 1,
+            "ids": [
+                "constitution-000:section-9",
+                "constitution-000:schedule-2",
+                "constitution-000:section-8",
+                "constitution-000:schedule-5",
+                "constitution-000:section-92"
+            ]
+        },
+        {
+            "id": 8,
+            "rank": null,
+            "ids": [
+                "constitution-000:section-289",
+                "constitution-000:section-14",
+                "constitution-000:section-15",
+                "constitution-000:section-12",
+                "constitution-000:section-11"
+            ]
+        },
+        {
+            "id": 9,
+            "rank": 3,
+            "ids": [
+                "constitution-000:section-226",
+                "constitution-000:section-231",
+                "constitution-000:section-16",
+                "constitution-000:section-59",
+                "constitution-000:section-11"
+            ]
+        },
+        {
+            "id": 10,
+            "rank": null,
+            "ids": []
+        },
+        {
+            "id": 11,
+            "rank": 1,
+            "ids": [
+                "constitution-000:section-21",
+                "constitution-000:section-145",
+                "constitution-000:section-134",
+                "constitution-000:section-133",
+                "constitution-000:section-173"
+            ]
+        },
+        {
+            "id": 12,
+            "rank": null,
+            "ids": []
+        },
+        {
+            "id": 13,
+            "rank": 1,
+            "ids": [
+                "constitution-000:section-23",
+                "constitution-000:section-12",
+                "constitution-000:section-296",
+                "constitution-000:section-1",
+                "constitution-000:section-274"
+            ]
+        },
+        {
+            "id": 14,
+            "rank": null,
+            "ids": []
+        },
+        {
+            "id": 15,
+            "rank": 1,
+            "ids": [
+                "constitution-000:section-25",
+                "constitution-000:section-11",
+                "constitution-000:section-214",
+                "constitution-000:section-158",
+                "constitution-000:section-75"
+            ]
+        },
+        {
+            "id": 16,
+            "rank": 1,
+            "ids": [
+                "constitution-000:section-27",
+                "constitution-000:section-249",
+                "constitution-000:section-19",
+                "constitution-000:section-25",
+                "constitution-000:section-26"
+            ]
+        },
+        {
+            "id": 17,
+            "rank": 1,
+            "ids": [
+                "constitution-000:section-29",
+                "constitution-000:section-24",
+                "constitution-000:section-22",
+                "constitution-000:section-23",
+                "constitution-000:section-45"
+            ]
+        },
+        {
+            "id": 18,
+            "rank": 3,
+            "ids": [
+                "constitution-000:section-7",
+                "constitution-000:section-287",
+                "constitution-000:section-32",
+                "constitution-000:schedule-2",
+                "constitution-000:section-18"
+            ]
+        },
+        {
+            "id": 19,
+            "rank": 1,
+            "ids": [
+                "constitution-000:section-33",
+                "constitution-000:section-296",
+                "constitution-000:section-1",
+                "constitution-000:section-274",
+                "constitution-000:section-51"
+            ]
+        },
+        {
+            "id": 20,
+            "rank": 2,
+            "ids": [
+                "constitution-000:section-228",
+                "constitution-000:section-34",
+                "constitution-000:section-51"
+            ]
+        },
+        {
+            "id": 21,
+            "rank": 1,
+            "ids": [
+                "constitution-000:section-35",
+                "constitution-000:schedule-8",
+                "constitution-000:schedule-5",
+                "constitution-000:schedule-9",
+                "constitution-000:schedule-6"
+            ]
+        },
+        {
+            "id": 22,
+            "rank": 1,
+            "ids": [
+                "constitution-000:section-36",
+                "constitution-000:section-51"
+            ]
+        },
+        {
+            "id": 23,
+            "rank": null,
+            "ids": [
+                "constitution-000:section-284",
+                "constitution-000:section-293",
+                "constitution-000:section-137",
+                "constitution-000:section-294",
+                "constitution-000:section-46"
+            ]
+        },
+        {
+            "id": 24,
+            "rank": 1,
+            "ids": [
+                "constitution-000:section-38",
+                "constitution-000:section-253",
+                "constitution-000:section-223",
+                "constitution-000:section-222",
+                "constitution-000:section-252"
+            ]
+        },
+        {
+            "id": 25,
+            "rank": 1,
+            "ids": [
+                "constitution-000:section-39",
+                "constitution-000:section-301",
+                "constitution-000:section-58",
+                "constitution-000:section-296",
+                "constitution-000:section-307"
+            ]
+        },
+        {
+            "id": 26,
+            "rank": 2,
+            "ids": [
+                "constitution-000:section-25",
+                "constitution-000:section-40",
+                "constitution-000:section-47",
+                "constitution-000:section-49",
+                "constitution-000:section-48"
+            ]
+        },
+        {
+            "id": 27,
+            "rank": 1,
+            "ids": [
+                "constitution-000:section-41",
+                "constitution-000:section-4",
+                "constitution-000:section-96",
+                "constitution-000:section-11",
+                "constitution-000:section-259"
+            ]
+        },
+        {
+            "id": 28,
+            "rank": null,
+            "ids": []
+        },
+        {
+            "id": 29,
+            "rank": 1,
+            "ids": [
+                "constitution-000:section-45",
+                "constitution-000:section-11",
+                "constitution-000:section-14",
+                "constitution-000:section-267",
+                "constitution-000:section-31"
+            ]
+        },
+        {
+            "id": 30,
+            "rank": null,
+            "ids": []
+        },
+        {
+            "id": 31,
+            "rank": 1,
+            "ids": [
+                "constitution-000:section-47",
+                "constitution-000:section-256",
+                "constitution-000:section-253",
+                "constitution-000:section-52",
+                "constitution-000:section-158"
+            ]
+        },
+        {
+            "id": 32,
+            "rank": null,
+            "ids": []
+        },
+        {
+            "id": 33,
+            "rank": 1,
+            "ids": [
+                "constitution-000:section-61"
+            ]
+        },
+        {
+            "id": 34,
+            "rank": null,
+            "ids": [
+                "constitution-000:section-286",
+                "constitution-000:section-245",
+                "constitution-000:section-246",
+                "constitution-000:section-62"
+            ]
+        },
+        {
+            "id": 35,
+            "rank": 1,
+            "ids": [
+                "constitution-000:section-83",
+                "constitution-000:section-296",
+                "constitution-000:section-175",
+                "constitution-000:section-295",
+                "constitution-000:section-117"
+            ]
+        },
+        {
+            "id": 36,
+            "rank": null,
+            "ids": []
+        },
+        {
+            "id": 37,
+            "rank": 1,
+            "ids": [
+                "constitution-000:section-86",
+                "constitution-000:section-83",
+                "constitution-000:section-225",
+                "constitution-000:section-227",
+                "constitution-000:section-220"
+            ]
+        },
+        {
+            "id": 38,
+            "rank": 1,
+            "ids": [
+                "constitution-000:section-128"
+            ]
+        },
+        {
+            "id": 39,
+            "rank": 1,
+            "ids": [
+                "constitution-000:section-137",
+                "constitution-000:section-284",
+                "constitution-000:section-293",
+                "constitution-000:section-139",
+                "constitution-000:section-294"
+            ]
+        },
+        {
+            "id": 40,
+            "rank": null,
+            "ids": []
+        },
+        {
+            "id": 41,
+            "rank": 1,
+            "ids": [
+                "act-312:section-7",
+                "act-184:section-10",
+                "act-137:section-12",
+                "act-224:section-18",
+                "act-312:section-6"
+            ]
+        },
+        {
+            "id": 42,
+            "rank": null,
+            "ids": [
+                "act-312:section-151",
+                "act-312:section-120",
+                "act-312:section-105क",
+                "act-184:section-24",
+                "act-312:section-23"
+            ]
+        },
+        {
+            "id": 43,
+            "rank": 1,
+            "ids": [
+                "act-312:section-19",
+                "act-312:section-145",
+                "act-312:section-22",
+                "act-312:section-32",
+                "act-184:section-9"
+            ]
+        },
+        {
+            "id": 44,
+            "rank": null,
+            "ids": [
+                "act-312:section-151",
+                "act-312:section-120",
+                "act-312:section-105क",
+                "act-184:section-24",
+                "act-312:section-23"
+            ]
+        },
+        {
+            "id": 45,
+            "rank": 1,
+            "ids": [
+                "act-312:section-25",
+                "act-312:section-12",
+                "act-312:section-27",
+                "act-312:section-11",
+                "act-312:section-126"
+            ]
+        },
+        {
+            "id": 46,
+            "rank": 2,
+            "ids": [
+                "act-312:section-19",
+                "act-312:section-31",
+                "act-312:section-29",
+                "act-184:section-9",
+                "act-312:section-153"
+            ]
+        },
+        {
+            "id": 47,
+            "rank": 2,
+            "ids": [
+                "act-312:section-86",
+                "act-312:section-33",
+                "act-312:section-58",
+                "act-312:section-22",
+                "act-312:section-145"
+            ]
+        },
+        {
+            "id": 48,
+            "rank": 4,
+            "ids": [
+                "act-312:section-26",
+                "act-032:section-35",
+                "act-312:section-172",
+                "act-312:section-36",
+                "act-312:section-106"
+            ]
+        },
+        {
+            "id": 49,
+            "rank": 1,
+            "ids": [
+                "act-312:section-37",
+                "act-096:section-32",
+                "act-243:section-10",
+                "act-032:section-12",
+                "act-141:section-42"
+            ]
+        },
+        {
+            "id": 50,
+            "rank": 1,
+            "ids": [
+                "act-312:section-40",
+                "act-312:section-42",
+                "act-312:section-43",
+                "act-312:section-51",
+                "act-312:section-49"
+            ]
+        },
+        {
+            "id": 51,
+            "rank": 1,
+            "ids": [
+                "act-312:section-42",
+                "act-312:section-49",
+                "act-312:section-41",
+                "act-184:section-9",
+                "act-312:section-145"
+            ]
+        },
+        {
+            "id": 52,
+            "rank": 1,
+            "ids": [
+                "act-312:section-43",
+                "act-312:section-51",
+                "act-312:section-42",
+                "act-312:section-49",
+                "act-312:section-45"
+            ]
+        },
+        {
+            "id": 53,
+            "rank": 1,
+            "ids": [
+                "act-312:section-48",
+                "act-312:section-51",
+                "act-332:section-15",
+                "act-032:section-24",
+                "act-170:section-27"
+            ]
+        },
+        {
+            "id": 54,
+            "rank": 4,
+            "ids": [
+                "act-312:section-43",
+                "act-312:section-51",
+                "act-312:section-42",
+                "act-312:section-49",
+                "act-312:section-45"
+            ]
+        },
+        {
+            "id": 55,
+            "rank": 1,
+            "ids": [
+                "act-312:section-52",
+                "act-312:section-38",
+                "act-216:section-19",
+                "act-322:section-17",
+                "act-332:section-21"
+            ]
+        },
+        {
+            "id": 56,
+            "rank": null,
+            "ids": [
+                "act-312:section-151",
+                "act-312:section-120",
+                "act-312:section-105क",
+                "act-184:section-24",
+                "act-312:section-23"
+            ]
+        },
+        {
+            "id": 57,
+            "rank": 4,
+            "ids": [
+                "act-359:section-3",
+                "act-327:section-10ख",
+                "act-359:section-27",
+                "act-359:section-6",
+                "act-127:section-12"
+            ]
+        },
+        {
+            "id": 58,
+            "rank": null,
+            "ids": [
+                "act-359:section-27",
+                "act-359:section-3",
+                "act-359:section-5",
+                "act-354:section-15",
+                "act-354:section-13"
+            ]
+        },
+        {
+            "id": 59,
+            "rank": null,
+            "ids": [
+                "act-359:section-11",
+                "act-359:section-27",
+                "act-314:section-11क",
+                "act-225:section-134",
+                "act-172:section-12"
+            ]
+        },
+        {
+            "id": 60,
+            "rank": null,
+            "ids": [
+                "act-359:section-27",
+                "act-359:section-3",
+                "act-359:section-5",
+                "act-354:section-15",
+                "act-354:section-13"
+            ]
+        },
+        {
+            "id": 61,
+            "rank": 1,
+            "ids": [
+                "act-359:section-14",
+                "act-138:section-17",
+                "act-359:section-15",
+                "act-138:section-16",
+                "act-359:section-11"
+            ]
+        },
+        {
+            "id": 62,
+            "rank": null,
+            "ids": [
+                "act-033:section-4",
+                "act-033:section-3",
+                "act-290:section-38",
+                "act-033:section-22",
+                "act-033:section-18"
+            ]
+        },
+        {
+            "id": 63,
+            "rank": 1,
+            "ids": [
+                "act-033:section-7",
+                "act-033:section-22",
+                "act-056:section-20",
+                "act-290:section-38"
+            ]
+        },
+        {
+            "id": 64,
+            "rank": 1,
+            "ids": [
+                "act-033:section-11",
+                "act-033:section-22",
+                "act-033:section-3",
+                "act-290:section-38",
+                "act-194:section-118"
+            ]
+        },
+        {
+            "id": 65,
+            "rank": 1,
+            "ids": [
+                "act-033:section-14",
+                "act-290:section-38",
+                "act-033:section-22",
+                "act-033:section-19",
+                "act-224:section-579"
+            ]
+        },
+        {
+            "id": 66,
+            "rank": null,
+            "ids": [
+                "act-033:section-22",
+                "act-033:section-3",
+                "act-290:section-38",
+                "act-194:section-118",
+                "act-203:section-29"
+            ]
+        },
+        {
+            "id": 67,
+            "rank": 1,
+            "ids": [
+                "act-306:section-6",
+                "act-306:section-23",
+                "act-306:section-19",
+                "act-306:section-33",
+                "act-306:section-12"
+            ]
+        },
+        {
+            "id": 68,
+            "rank": null,
+            "ids": [
+                "act-306:section-3",
+                "act-306:section-7",
+                "act-306:section-11",
+                "act-306:section-19",
+                "act-306:section-4"
+            ]
+        },
+        {
+            "id": 69,
+            "rank": 1,
+            "ids": [
+                "act-306:section-14",
+                "act-306:section-3",
+                "act-306:section-13",
+                "act-306:section-12",
+                "act-306:section-4"
+            ]
+        },
+        {
+            "id": 70,
+            "rank": null,
+            "ids": [
+                "act-183:section-64",
+                "act-183:section-65",
+                "act-183:section-50",
+                "act-183:section-16",
+                "act-312:section-23"
+            ]
+        },
+        {
+            "id": 71,
+            "rank": 5,
+            "ids": [
+                "act-184:section-24",
+                "act-184:section-23",
+                "act-184:section-3",
+                "act-184:section-4",
+                "act-184:section-9"
+            ]
+        },
+        {
+            "id": 72,
+            "rank": null,
+            "ids": [
+                "act-183:section-64",
+                "act-183:section-65",
+                "act-183:section-50",
+                "act-183:section-16",
+                "act-183:section-48"
+            ]
+        },
+        {
+            "id": 73,
+            "rank": null,
+            "ids": [
+                "act-183:section-48",
+                "act-183:section-66",
+                "act-183:section-44",
+                "act-080:section-20"
+            ]
+        },
+        {
+            "id": 74,
+            "rank": null,
+            "ids": [
+                "act-183:section-64",
+                "act-183:section-65",
+                "act-183:section-50",
+                "act-183:section-16",
+                "act-183:section-48"
+            ]
+        },
+        {
+            "id": 75,
+            "rank": null,
+            "ids": [
+                "act-183:section-4",
+                "act-183:section-48",
+                "act-183:section-66",
+                "act-183:section-44",
+                "act-222:section-13"
+            ]
+        },
+        {
+            "id": 76,
+            "rank": null,
+            "ids": [
+                "act-183:section-64",
+                "act-183:section-65",
+                "act-183:section-50",
+                "act-183:section-16",
+                "act-183:section-48"
+            ]
+        },
+        {
+            "id": 77,
+            "rank": null,
+            "ids": [
+                "act-183:section-64",
+                "act-183:section-65",
+                "act-183:section-50",
+                "act-183:section-16",
+                "act-183:section-48"
+            ]
+        },
+        {
+            "id": 78,
+            "rank": null,
+            "ids": [
+                "act-183:section-64",
+                "act-183:section-65",
+                "act-183:section-50",
+                "act-183:section-16",
+                "act-183:section-48"
+            ]
+        },
+        {
+            "id": 79,
+            "rank": 1,
+            "ids": [
+                "act-183:section-3",
+                "act-183:section-48",
+                "act-183:section-66",
+                "act-183:section-44"
+            ]
+        },
+        {
+            "id": 80,
+            "rank": 4,
+            "ids": [
+                "act-183:section-64",
+                "act-183:section-65",
+                "act-183:section-50",
+                "act-183:section-16",
+                "act-183:section-48"
+            ]
+        },
+        {
+            "id": 81,
+            "rank": 1,
+            "ids": [
+                "rules-004:section-4",
+                "rules-004:section-12",
+                "rules-004:section-31",
+                "rules-004:section-27",
+                "rules-004:section-13"
+            ]
+        },
+        {
+            "id": 82,
+            "rank": null,
+            "ids": [
+                "rules-004:front-matter",
+                "rules-004:schedule-13",
+                "rules-004:schedule-4-2",
+                "rules-004:schedule-3-3",
+                "rules-004:section-12"
+            ]
+        },
+        {
+            "id": 83,
+            "rank": 2,
+            "ids": [
+                "rules-004:section-6",
+                "rules-004:section-20",
+                "rules-004:section-8",
+                "rules-004:section-12",
+                "rules-004:section-21"
+            ]
+        },
+        {
+            "id": 84,
+            "rank": null,
+            "ids": [
+                "rules-004:section-12",
+                "rules-004:section-31क",
+                "rules-004:section-13",
+                "rules-004:section-21",
+                "rules-004:section-6"
+            ]
+        },
+        {
+            "id": 85,
+            "rank": 2,
+            "ids": [
+                "rules-004:section-33",
+                "rules-004:section-32",
+                "rules-004:section-39",
+                "rules-004:section-37",
+                "rules-004:section-35"
+            ]
+        },
+        {
+            "id": 86,
+            "rank": null,
+            "ids": [
+                "rules-006:section-5",
+                "rules-006:section-7",
+                "rules-225:section-21",
+                "rules-010:section-18",
+                "rules-225:section-19"
+            ]
+        },
+        {
+            "id": 87,
+            "rank": 2,
+            "ids": [
+                "rules-006:section-5",
+                "rules-006:section-8",
+                "rules-225:section-145क",
+                "rules-006:section-6",
+                "rules-006:section-7"
+            ]
+        },
+        {
+            "id": 88,
+            "rank": 1,
+            "ids": [
+                "rules-260:section-4",
+                "rules-121:section-5",
+                "rules-032:section-24"
+            ]
+        },
+        {
+            "id": 89,
+            "rank": 1,
+            "ids": [
+                "rules-260:section-5",
+                "rules-086:section-7",
+                "rules-234:section-37",
+                "rules-176:section-5",
+                "rules-260:section-4"
+            ]
+        },
+        {
+            "id": 90,
+            "rank": 1,
+            "ids": [
+                "rules-260:section-3",
+                "rules-206:section-3",
+                "rules-062:section-3",
+                "rules-263:section-3",
+                "rules-176:section-3"
+            ]
+        }
+    ]
+}

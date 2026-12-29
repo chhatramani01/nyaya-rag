@@ -26,7 +26,7 @@ jobs:
         run: |
           docker compose up -d --no-build --wait --wait-timeout 135
           docker compose exec -T app php84 bin/check.php
-          sed "s|__DIR__.'/../src/init.php'|'/srv/app/src/init.php'|;s/putenv('REDIS_PORT=1')/putenv('REDIS_PORT=1')/" tests/cache.php | docker compose exec -T app php84
+          sed "s|__DIR__.'/../src/init.php'|'/srv/app/src/init.php'|" tests/cache.php | docker compose exec -T app php84
           python3 docker/smoke.py
       - name: Save image for private installation
         run: |
@@ -36,7 +36,7 @@ jobs:
           cp docker/{grants.sql,prepare.py,smoke.py} dist/docker/
           cp docs/CONTAINERS.md dist/README.md
           cd dist && sha256sum nyayarag-0.4.tar.gz | tee SHA256SUMS
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: NyayaRAG-0.4-Docker
           path: dist/

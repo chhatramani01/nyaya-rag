@@ -1,0 +1,365 @@
+{
+ "1": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "2": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "3": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "4": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "5": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "6": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "7": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "8": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "9": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "10": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "12": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "13": {
+  "direct": true,
+  "supported": true,
+  "correct": false,
+  "note": "The draft leaves out the required nature and immediacy of the threat."
+ },
+ "14": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "15": {
+  "direct": true,
+  "supported": false,
+  "correct": false,
+  "note": "It omits the express limitation that the right is subject to law."
+ },
+ "17": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "18": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "19": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "20": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "21": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "22": {
+  "direct": false,
+  "supported": true,
+  "correct": false,
+  "note": "The question asks for a provision. Restating the entitlement leaves the citation unanswered."
+ },
+ "23": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "24": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "25": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "26": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "27": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "28": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "29": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "30": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "31": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "33": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "34": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "35": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "36": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "39": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "40": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "41": {
+  "direct": true,
+  "supported": true,
+  "correct": false,
+  "note": "The answer narrows work of equal value to identical work."
+ },
+ "43": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "44": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "45": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "46": {
+  "direct": true,
+  "supported": false,
+  "correct": false,
+  "note": "The wage base and collective agreement qualification are material to the calculation."
+ },
+ "48": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "49": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "50": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "51": {
+  "direct": true,
+  "supported": true,
+  "correct": false,
+  "note": "The timing and conditions for substitute leave are missing."
+ },
+ "53": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "54": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "55": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "56": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": "The draft gives the percentage in digits. The Nepali source spells out the same value. The Ragas faithfulness judge scored it zero. The original score is retained for review."
+ },
+ "57": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "58": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "60": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "61": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "62": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "63": {
+  "direct": true,
+  "supported": false,
+  "correct": false,
+  "note": "The passage starts mid-clause. The compensation statement does not establish the requested producer duties."
+ },
+ "64": {
+  "direct": true,
+  "supported": false,
+  "correct": false,
+  "note": "A conditional warranty provision is presented as unconditional."
+ },
+ "65": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "69": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "71": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "88": {
+  "direct": true,
+  "supported": true,
+  "correct": true,
+  "note": ""
+ },
+ "90": {
+  "direct": true,
+  "supported": false,
+  "correct": false,
+  "note": "The website requirement depends on whether one exists. The draft adds publication duties."
+ },
+ "87": {
+  "note": "The original note matched the fee term inside the Nepali word for free. The new matcher excludes this prefix. See the separate retry."
+ }
+}

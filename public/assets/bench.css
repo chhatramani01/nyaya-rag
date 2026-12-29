@@ -1,0 +1,38 @@
+.bench .intro{padding:34px 38px;background-size:auto 100%;background-position:right center}
+.bench .intro p{max-width:51%}
+.bench h1{line-height:1.18;margin:.28em 0 .36em}
+.bench .metrics b{font-variant-numeric:tabular-nums}
+.bench .nav{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.bench .nav a{border-radius:20px;text-decoration:none;background:white;border:1px solid var(--edge);padding:7px 14px;font-size:13px}
+.bench .nav a:hover{background:#e0ebfc}
+.bench label{display:flex;gap:5px;flex-direction:column;font-size:12px;color:#3e5274;font-weight:550}
+.bench .tools{display:grid;grid-template-columns:minmax(110px,1fr) auto auto;gap:14px;margin:16px 0}
+.bench .tools input,.bench .tools select{min-width:0;width:100%;padding:11px 12px;min-height:45px;border-radius:8px;background:white;border:1px solid #ced8e8;font-size:14px}
+.bench .count{display:flex;gap:12px;align-items:center;font-size:13px;margin-bottom:20px}
+.bench .count button{background:transparent;padding:4px;border:none;cursor:pointer;color:#274f91;text-decoration:underline}
+.bench #count{margin-right:auto;color:#4e6289}
+.bench .pill{width:12px;height:12px;border-radius:6px;background:#c06a2e;flex-shrink:0}
+.bench .pill.good{background:#148362}
+.bench .pill.safe{background:#476da8}
+.bench .casebody{display:grid;grid-template-columns:1fr 1fr;gap:15px 30px}
+.bench .casebody section{min-width:0}
+.bench .casebody h3{font-size:12px;text-transform:uppercase;letter-spacing:1.3px;color:#425478;margin:18px 0 6px}
+.bench .casebody p{font-size:15px;margin:5px 0}
+.bench .casebody .output{background:#f0f6ff;padding:16px;border-radius:9px;line-height:1.95}
+.bench .casebody .candidate{background:#fff5e6;border-radius:9px;padding:15px}
+.bench .casebody .candidate h3{margin-top:0}
+.bench .casebody .subtle{color:#5b6f8d;font-size:13px;overflow-wrap:anywhere}
+.bench .casebody .review{font-size:14px;color:#455b7f}
+.bench [hidden]{display:none!important}
+.bench progress{max-width:100%}
+.bench .micro{font-size:13px;line-height:1.65;color:#506384}
+.bench .bar a{white-space:nowrap}
+@media(max-width:780px){
+.bench .intro{padding:24px;background:#142442}
+.bench .intro p{max-width:none}
+.bench .tools,.bench .casebody{grid-template-columns:1fr}
+.bench .tools{gap:8px}
+.bench .count{gap:5px;font-size:12px}
+.bench .metrics section{min-width:0}
+.bench .bar{gap:6px}
+}

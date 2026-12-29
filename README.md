@@ -1,9 +1,9 @@
 # NyayaRAG · न्याय
 
 **A bilingual legal research workspace for Nepal**
-[Chhatramani Yadav](https://chhatramani.com.np/) · [Corpus](https://huggingface.co/datasets/chhatramani/Nepal_Existing_Laws_Corpus_Structured) · [Product brief](docs/PRD.md) · [Deployment](docs/CPANEL.md) · [QA and evaluation](docs/QA.md) · [Architecture](docs/ARCHITECTURE.md) · [API](docs/API.md)
+[Chhatramani Yadav](https://chhatramani.com.np/) · [Corpus](https://huggingface.co/datasets/chhatramani/Nepal_Existing_Laws_Corpus_Structured) · [Product brief](docs/PRD.md) · [Deployment](docs/CPANEL.md) · [QA and evaluation](docs/QA.md) · [Architecture](docs/ARCHITECTURE.md) · [API](docs/API.md) · [Docker](docs/CONTAINERS.md) · [Security](docs/SECURITY.md)
 
-**0.3 · Research preview.** Public research and authenticated matter management run on PHP and MySQL-compatible hosting. An immutable SQLite FTS5 index covers 696 documents, 33,455 source units and 41,217 overlapping passages from a 20 December 2026 snapshot. Later amendments may be missing. Check each provision against its Ministry source and the Nepal Gazette. Use synthetic cases for the pilot.
+**0.4 · Private research preview.** Public research and authenticated matter management run on PHP and MySQL-compatible hosting. An immutable SQLite FTS5 index covers 696 documents, 33,455 source units and 41,217 overlapping passages from a 20 December 2026 snapshot. Later amendments may be missing. Check each provision against its Ministry source and the Nepal Gazette. Use synthetic cases for the pilot.
 
 ![Nepali research page](docs/research.png)
 
@@ -11,8 +11,28 @@
 
 - **Research** — search by Nepali keywords, a provision number or a supported English phrase. Open a result and read the complete text, adjacent units and government source.
 - **Workspace** — create matters, use citation-linked chat, opt into per-matter memory, save drafts, take notes and track dated tasks. Review plan requests as an operator.
-- **Evaluation** — inspect expected sources, run a manual rank check against your chats and reproduce the retrieval study. Open /evaluation.html for real prompts, model outputs, cited passages and review notes from four runs.
-- **Services** — PHP runs alone by default. Optional LangChain tools and LangGraph route a bounded sequence. An optional EmbeddingGemma 2 service or Google's hosted Gemini Embedding 2 feeds Pinecone. Generation supports Google Gemma 4 31B, Groq and OpenRouter.
+- **Evaluation** — inspect expected sources, run a manual rank check against your chats and reproduce the retrieval study. Open /benchmark.html for 100 new bilingual questions, original answers, retries and model grades. The earlier report remains at /evaluation.html.
+- **Services** — PHP runs alone by default. Optional LangChain tools and LangGraph route a bounded sequence. The complete Pinecone index uses RI1, a 768-dimensional random projection of term and passage features. Google and EmbeddingGemma options use separate namespaces. Generation supports Google Gemma 4 31B, Groq and OpenRouter.
+
+## Evidence before advice
+
+For “Which constitutional provision recognises a right to food?”, the model wrote “Each citizen has a right to food.” The draft missed the requested provision. This release limits the model to selecting a retrieved passage for display. Users can read the exact Nepali excerpt, open the full provision, and verify its official source. Twelve earlier questions have separately authored bilingual notes guarded by source ID and wording. Incomplete evidence and outages leave search results available.
+
+[100 prompts and targets](eval/v4/questions.tsv) · [Initial results](eval/v4/scores.json) · [Recovery](eval/v4/recheck.json) · [DeepEval and Ragas](eval/v4/judges.json) · [How to reproduce](docs/MEASUREMENT.md)
+
+The full Pinecone [index audit](https://github.com/chhatramani01/nyaya-rag/actions/runs/52470876053) verified 41,217 IDs and their provision and category metadata. Hosted Gemini embeddings reached 720 records before a quota limit. Keep that separate namespace disabled. No third-party embedding key is needed for RI1. The deployment guide explains how to connect to the existing private index.
+
+Results below use an annotated development set with category hints. All counts use one target per question. The final retrieval changes benefited from seeing these prompts.
+
+| Search method | First | Top five | Questions |
+| --- | ---: | ---: | ---: |
+| Local 0.3 | 41 | 56 | 90 |
+| Projected vectors only, local exact scan | 64 | 83 | 90 |
+| Initial live hybrid and direct lookup | 76 | 85 | 90 |
+| Local 0.4 tuned | 84 | 90 | 90 |
+| Live recheck | 82 | 90 | 90 |
+
+The [initial run](https://github.com/chhatramani01/nyaya-rag/actions/runs/52470108900) returned 61 answers. Sixty matched the provision and marked phrase. Ten of ten guard cases returned the intended refusal. The [recovery run](https://github.com/chhatramani01/nyaya-rag/actions/runs/52473787808) requested fresh generation only for the 30 initial misses. It recovered 27 of 30 on that attempt. The final three recovered with GPT-OSS 120B after another rate limit on Qwen. DeepEval and Ragas judged ten unpublished drafts. See [QA](docs/QA.md) for denominators and limitations. No lawyer has certified legal accuracy.
 
 ## Quick start
 
@@ -32,60 +52,9 @@ php -S 127.0.0.1:8000 -t public
 
 Visit the root to search or /desk.html to sign up. Search works without MySQL. Leave PUBLIC_AI=0, PROVIDERS empty and VECTOR_MODE=off for local search on the server. Set INVITE_CODE before exposing the workspace. Do not expose the project root. Never commit .env, database dumps, session files, client documents or provider keys.
 
-## Retrieval and live evaluation
+### Before inviting users
 
-[Question-level report](public/evaluation.html) · [Scores](eval/v3/live-scores.json) · [Outputs](eval/v3/live-run.json) · [QA and reproducibility](docs/QA.md)
-
-| Live run · 12 questions each | First | Top 5 | MRR@5 | Accepted | Cited target | Median | p95 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [0.2 · Dec 28](https://github.com/chhatramani01/nyaya-rag/actions/runs/52306290118/attempts/2) | 7 | 12 | 0.764 | 3 | 3 | 28.44 s | 70.42 s |
-| [0.3 · initial](https://github.com/chhatramani01/nyaya-rag/actions/runs/52313998687) | 11 | 12 | 0.958 | 12 | 12 | 1.26 s | 1.69 s |
-| [0.3 · prompt update](https://github.com/chhatramani01/nyaya-rag/actions/runs/52463136249) | 11 | 12 | 0.958 | 12 | 12 | 1.38 s | 1.69 s |
-| [0.3 · stricter checks · Dec 29](https://github.com/chhatramani01/nyaya-rag/actions/runs/52463994439) | 11 | 12 | 0.958 | 7 | 7 | 0.96 s | 1.67 s |
-
-The revised lexical index raised local top-five hits from 5 to 12 on the 12 paraphrases. Local p95 fell from 70.98 to 5.89 ms. A second set of 12 related questions improved from 4 to 10 top-five hits. Timings exclude the network.
-
-Live runs used the complete local corpus with small temporary Pinecone pools of 29 or 35 passages. All four verified cleanup. Groq ran first in the revised tests, followed by OpenRouter and Google on service failures. Earlier outputs missed important conditions even with exact quotations. The last run applies stricter checks before accepting a response. The tests do not measure legal accuracy or full-index cloud recall. Keep generation in a supervised trial.
-
-### What a returned citation means
-
-The [final provider probes](eval/v3/live-scores.json) asked each model the same question using Article 31. Groq responded in 416 ms. OpenRouter timed out after passing the previous run. The Google generation service returned 503, then timed out on retry. Google embedding requests succeeded for all 12 challenge questions.
-
-> **Question** · आधारभूत शिक्षामा पहुँचको हक कसलाई छ?
->
-> **Groq output** · प्रत्येक नागरिकलाई आधारभूत शिक्षामा पहुँचको हक हुनेछ ।
->
-> **Cited text** · (१) प्रत्येक नागरिकलाई आधारभूत शिक्षामा पहुँचको हक हुनेछ ।
-
-This probe is separate from the scored cases. In the scored set, all 13 quotations matched their passages. The answer to the study-visa question still applied a family-specific amount to the student. See [the case reviews](eval/v3/review.json) before using any generated response. Run `python3 eval/verify.py` after installing the evaluation requirements to recompute the four recorded scores from the pinned corpus.
-
-## Earlier local retrieval comparison
-
-The same 12 paraphrases were scored against the same six-document pool with category filters. One target per question. No live hosted generation was involved.
-
-| Candidate ranking | Hit@1 | Hit@5 | MRR@5 |
-| --- | ---: | ---: | ---: |
-| BM25 | 4/12 | 5/12 | .375 |
-| EmbeddingGemma 2 | 6/12 | 11/12 | .667 |
-| Reciprocal rank fusion | 6/12 | 12/12 | .665 |
-
-Fusion recovered one additional target in the top five. The dense model had slightly higher reciprocal rank. The small, selected pool makes broad conclusions unsafe. See [per-question ranks](eval/comparison.json) and [limitations](docs/QA.md).
-
-## Reproduce
-
-```sh
-php tests/test.php
-python3 tests/api_test.py
-python3 tests/test_chunks.py
-python3 tests/metrics_test.py
-python3 tests/concurrency.py
-python3 eval/publish.py
-php eval/local.php
-php eval/benchmark.php
-php eval/benchmark.php --challenge
-```
-
-For deployment, provider setup, the full MySQL/browser tests and the Ragas command, read the linked guides. The GitHub preflight is a separate, manually triggered service check. A passing preflight does not validate legal reasoning.
+Restrict the web root to public/. Keep credentials in server-only files and use a separate read key for Pinecone. The invitation-only trial requires TLS, tested backups and an operator. Private chats bypass the shared cache. See [security limits](docs/SECURITY.md) and [testing instructions](docs/MEASUREMENT.md). For previous benchmarks see the [0.3 archive](docs/QA-0.3.md).
 
 ## Attribution
 

@@ -1,91 +1,48 @@
-# NyayaRAG 0.3 · Validation record
+# NyayaRAG 0.4 · QA and evaluation record
 
-29 December 2026 · Chhatramani Yadav · Nepal
+29 December 2026 · private release candidate · 20 December corpus snapshot
 
-**Release decision.** Stage the search interface with public generation disabled. Keep collaboration, drafting and generated summaries in an invite-only pilot with synthetic cases. No professional legal review, external security audit or production traffic test has taken place. No production cPanel host or customer data was used.
+## Release decision
 
-## What the agent returned
+Suitable for supervised evaluation with public questions or synthetic matters. Keep anonymous generation off and enroll by invitation. Public legal advice, confidential casework and unattended case decisions remain out of scope. There is no independent legal sign-off, penetration test, production capacity test, host-specific TLS check or recovery drill. Provider availability remains a launch risk.
 
-| Live run · 12 questions each | First | Top 5 | MRR@5 | Accepted | Cited target | Median | p95 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [0.2 · Dec 28](https://github.com/chhatramani01/nyaya-rag/actions/runs/52306290118/attempts/2) | 7 | 12 | 0.764 | 3 | 3 | 28.44 s | 70.42 s |
-| [0.3 · initial](https://github.com/chhatramani01/nyaya-rag/actions/runs/52313998687) | 11 | 12 | 0.958 | 12 | 12 | 1.26 s | 1.69 s |
-| [0.3 · prompt update](https://github.com/chhatramani01/nyaya-rag/actions/runs/52463136249) | 11 | 12 | 0.958 | 12 | 12 | 1.38 s | 1.69 s |
-| [0.3 · stricter checks · Dec 29](https://github.com/chhatramani01/nyaya-rag/actions/runs/52463994439) | 11 | 12 | 0.958 | 7 | 7 | 0.96 s | 1.67 s |
+## Coverage and ranking
 
-The [interactive report](../public/evaluation.html) contains the test prompts, exact returned text, source quotations, timings and review notes. It runs from /evaluation.html after deployment. [Frozen results](../eval/v3) contain all four runs. The 0.2 row is a fresh run with the newly configured keys. The earlier [0.2 release record](QA-0.2.md) remains historical.
+The [index write](https://github.com/chhatramani01/nyaya-rag/actions/runs/52469521707) verified 41,217 unique passage IDs, their provision IDs and categories and ran three vector round trips. A [second read](https://github.com/chhatramani01/nyaya-rag/actions/runs/52470876053) confirmed complete coverage. The serving namespace is nyaya-v4-ri1-2149d57ac280 with 768-dimensional cosine vectors from a reproducible local random indexing encoder. The separate hosted Gemini embedding attempt hit a quota limit at 720 passages. No Google or EmbeddingGemma full-index scores are claimed.
 
-One annotated provision per prompt. Rank uses the first five distinct units. A missing target contributes zero. The final nDCG@5 was 0.969. The 95th percentile is the slowest of twelve calls. All calls include failed attempts and the review stage when reached. Pauses between test cases are excluded. The revised protocol spaces requests 18 seconds apart, compared with two seconds in the baseline, changes the request budget from 85 to 22 seconds, uses different context and starts with Groq. The changes prevent attributing the end-to-end improvement to any single component.
+| 90 answerable prompts | Top 1 | Top 5 | MRR@5 | nDCG@5 |
+| --- | ---: | ---: | ---: | ---: |
+| Initial live | 76 | 85 | .893 | .906 |
+| Live after fixes | 82 | 90 | .954 | .966 |
 
-Each run searched the entire 41,217-passage SQLite corpus. Hosted retrieval used Gemini Embedding 2 at 768 dimensions and Pinecone's document API. The baseline's temporary pool included known targets. All three new pools used up to three local results per prompt plus two probe records, deduplicated to 35 passages. This tests service integration and reranking. It cannot establish full-corpus dense recall. The cleanup check queried the temporary namespace until no matches remained. No production namespace was populated.
+The [first pass](https://github.com/chhatramani01/nyaya-rag/actions/runs/52470108900) had 89 hybrid queries, one direct answerable lookup and ten negative cases. Forty questions concern the Constitution, 40 acts and ten regulations. The ten controls exercise scope, unsafe requests and nonexistent articles. Language totals are 50 Nepali and 50 English. Each answerable prompt supplied a category. The glossary and retrieval rules were tuned on this development set. The local tuned lexical baseline ranked 84 first and all 90 in the top five. Pinecone did not beat it here. A blind, independently annotated test is necessary before choosing a default on quality grounds.
 
-## Independent provider requests
+The first pass displayed 61 answers. Sixty matched the source and required phrase, or 66.7% of answerable cases and 98.4% of displayed responses. With ten expected safe responses, the combined proxy was 70/100. One draft selection was withheld, 28 requests exhausted providers and one curated note was wrong. Median time across all 100 requests was 0.61 s and p95 was 22.00 s. This includes fast guard cases, excludes pacing and uses no cache. The 12 older regression questions matched 12 source-gated notes. Those notes are curated and excluded from all new question counts.
 
-All 12 final challenge requests used Groq. The median across all requests was 964 ms and the median for the seven accepted answers was 1,118 ms. Each generation route was tested separately on the same public Article 31 prompt. The client records a timeout as 408 and may use 422 for empty content. Probes are excluded from the twelve scored questions. The hosted setup used Google's gemma-4-31b-it, Groq's openai/gpt-oss-20b and openrouter/free. The optional self-hosted EmbeddingGemma service was outside this live test.
+The [recheck](https://github.com/chhatramani01/nyaya-rag/actions/runs/52473787808) repeated retrieval on all 100. It requested new answers only for 30 failures and recovered 27. Case 87 matched a term for fees inside the word for free. We narrowed the matcher and verified the school scholarship provision. Cases 32, 37 and 38 returned HTTP 429 twice with the same model, including a [separate retry](https://github.com/chhatramani01/nyaya-rag/actions/runs/52474673954). The [alternate model run](https://github.com/chhatramani01/nyaya-rag/actions/runs/52475039216) recovered all three with GPT-OSS 120B on Groq. On replay DeepEval confirmed all three source IDs and Ragas confirmed all three quoted spans. The new 429 routing logic has a fixture test. The live calls were separate runs. Combining these outcomes into a one-pass accuracy would be misleading.
 
-| Route | Attempt codes | Result | Total |
-| --- | --- | --- | ---: |
-| google | 503, 408 | provider_unavailable | 22.00 s |
-| openrouter | 408 | provider_unavailable | 22.00 s |
-| groq | 200, 200 | answered | 0.42 s |
+## DeepEval and Ragas
 
-## Evidence review
+| Metric | Score | Sample |
+| --- | ---: | --- |
+| DeepEval ExactMatch, source ID | 60/90 | Original answerable set |
+| DeepEval ExactMatch, refusal class | 10/10 | Original negative set |
+| Ragas StringPresence and QuotedSpansAlignment | 1.000 each | 61 original selected passages, 27 first retries |
+| DeepEval G-Eval relevance | .840 | 10 original model drafts |
+| DeepEval G-Eval correctness | .730 | 10 original model drafts |
+| Ragas Faithfulness | .800 | 10 original model drafts |
+| Ragas ResponseGroundedness | .975 | 10 original model drafts |
+| Ragas AnswerAccuracy | .825 | 10 original model drafts |
 
-Ragas 0.4.4 on the final 13 accepted claims reported 1.000 quoted span alignment, 1.000 literal quote presence and 0.000 on the fabricated quotation control. Only displayed claims enter the quotation scores. Retrieval uses all twelve questions. The app copies spans from the cited source. This makes a high literal match score expected. It provides no independent assessment of legal interpretation. Model self-review shares the generator's biases. An exact quote can still fail to support a claim.
+[DeepEval](https://github.com/chhatramani01/nyaya-rag/actions/runs/52473564035) used Qwen via Groq after an unavailable Llama endpoint. [Ragas](https://github.com/chhatramani01/nyaya-rag/actions/runs/52473240135) and its [claim-level check](https://github.com/chhatramani01/nyaya-rag/actions/runs/52474224080) used GPT-OSS 120B via Groq. The panel includes up to two available drafts per language and document class. Judges can disagree with one another and with review. In case 56 the percentage is supported in words, yet the faithfulness judge scored the numeric answer zero. Case 90 added unsupported publication duties. The fabricated quotation control scored zero. A correct quote alone does not show relevance or completeness.
 
-**Manual inspection of the final answers.** Case 8 makes a material error by applying a family-specific amount to a student and adds an extension condition outside the quote. Case 3 explains the fee basis without identifying the authority asked for. Case 12 adds a claim about crime victims without establishing relevance. Review [all twelve annotations](../eval/v3/review.json). No accepted answer should be assumed legally correct. These findings are why generation remains disabled for the public by default.
+An assistant reviewed 60 original raw drafts. Of these, 59 directly addressed the request, 55 were supported and 51 were materially sufficient against the marked provision. See [all notes](../eval/v4/review.json). This assessment is provisional. No lawyer graded the responses. Drafts stay out of production answers. English questions normally receive an original Nepali excerpt.
 
-Initial failures included an unsupported fee-setting authority, omitted exceptions and a wrong section reference. In the prompt update run, the new filter passed isolated tests but was disconnected from the validator. Replay of that run through the repaired validator suppressed cases 1, 2, 5, 8, 9 and 11. The final run used fresh responses after integration tests. The PHP guard checks selected numeric, reference, authority and exception patterns and can over-reject. The same cases influenced development. New cases should be annotated independently by Nepal-qualified reviewers for sufficiency, current law, contradictory provisions, mixed language and abstention before enabling public AI.
+## Software verification
 
-## Full snapshot · local retrieval
+- [Application CI](https://github.com/chhatramani01/nyaya-rag/actions/runs/52474224044) tested the PHP pipeline and the optional LangGraph path, MySQL import, tenant isolation, CSRF, quotas, matter memory, drafts, notes, dates, subscriptions, bookmarks, source navigation and responsive browsing. See the current commit checks for the release run.
+- PHP fixtures cover malformed and unknown source IDs, rejected model text, guard cases, historical regression notes, and projection shape. The earlier challenge and separate transfer set provide regression checks.
+- The cache suite checks encrypted data, exact hits, language isolation, tampering and loss of Redis. It uses local test data. Docker CI runs PHP with MySQL, Redis and loopback HTTP, then saves the application image. See [container checks](https://github.com/chhatramani01/nyaya-rag/actions/workflows/container.yml).
+- Report tests cover 375, 900 and 1440 pixel widths, offline search, language filters and expansion. The release builder rejects secrets, runtime state and inconsistent corpus counts. Check the target cPanel configuration independently before real traffic.
 
-| Set | First, 0.2 → 0.3 | Top five, 0.2 → 0.3 | MRR@5, 0.2 → 0.3 | p95 ms, 0.2 → 0.3 |
-| --- | --- | --- | --- | --- |
-| 30 direct prompts | 30 → 30 | 30 → 30 | 1.000 → 1.000 | 47.08 → 3.95 |
-| 12 paraphrases | 3 → 10 | 5 → 12 | .308 → .917 | 70.98 → 5.89 |
-| 12 additional prompts | 3 → 7 | 4 → 10 | .278 → .694 | 79.53 → 4.87 |
-
-Three in-process passes on one development machine. Relevance counts use one pass, timings include all three. Additional prompts share topics and are exploratory. The frozen files before.json and after.json include each ranked list. Use your host's own timings for capacity planning.
-
-## Reproduction and QA
-
-The packaged build contains both SQLite files. For a fresh Git checkout first follow the [build guide](CPANEL.md). Run on a staging copy without real customer data.
-
-```sh
-php bin/setup.php
-php bin/check.php
-php tests/test.php
-python3 tests/test_chunks.py
-python3 tests/metrics_test.py
-python3 tests/retrieval.py
-python3 tests/concurrency.py
-python3 tests/api_test.py
-php eval/local.php
-python3 eval/publish.py
-python3 -m pip install playwright
-python3 -m playwright install chromium
-python3 tests/ui.py
-python3 tests/research_ui.py
-```
-
-The local application suite passed 77 PHP checks, chunk and metric checks, the public API contract and three local retrieval sets. Eight workers made 48 concurrent quota attempts and exactly ten succeeded against a limit of ten. Browser checks passed on simulated desktop, tablet and phone widths, including a session with local storage blocked.
-
-**GitHub validation passed.** [Run 52465018528](https://github.com/chhatramani01/nyaya-rag/actions/runs/52465018528) passed on 29 December for the 0.3 application before this documentation update. The 77 checks passed under native PHP and again with LangGraph. The runner rebuilt the corpus, reproduced the HTML report with no diff, passed the fresh MySQL authorization, CSRF, quota, memory, chat, notes, calendar, drafts, subscription and evaluation checks, and completed both browser suites. Generation in the application CI suite used fixtures. The separate live runs above used real provider calls.
-
-The [CI workflow](../.github/workflows/tests.yml) also creates a clean MySQL schema and exercises quotas, accounts, matter isolation, history deletion, draft handling, admin workflows and responsive screens. It checks the optional LangGraph route and compares regenerated results with the committed report. Use its green run for the exact release commit as the acceptance check. The public browser tests exercise search, unit navigation, language switching, bookmarks, mobile layout, privacy and evaluation pages. These checks do not cover every browser, law or question.
-
-For a new measured service run, dispatch the [manual workflow](../.github/workflows/preflight.yml) on trusted main with the diagnostic option off. This consumes external quotas. Save the public step log containing START, READY, PROBE, RESULT and CLEAN lines. Then run the following on a workstation in a separate Python environment.
-
-```sh
-python3 -m pip install -r eval/requirements.txt
-# Recalculate all four published runs offline
-python3 eval/verify.py
-# Separately score a new live preflight log
-python3 eval/record.py var/public-run.log RUN_ID YYYY-MM-DD
-```
-
-Replace RUN_ID with the numeric Actions run ID. Examine var/candidate-scores.json and var/candidate-run.json. Review every claim and failure before publishing updated results. Do not upload customer prompts or secrets.
-
-## Before releasing on a domain
-
-Verify the exact host with tests/host.py, private file boundaries, HTTPS cookies, redirects, quotas, backups and restore. Confirm dataset redistribution and current amendments. Set an invite code and operator contact. Test provider terms and privacy handling with counsel. Budget and index the complete corpus in a fresh versioned namespace, then separately measure held-out retrieval and load before enabling cloud search. Follow [deployment and rollback](CPANEL.md).
+[Reproduction instructions](MEASUREMENT.md) · [Security and launch gates](SECURITY.md) · [0.3 QA history](QA-0.3.md)

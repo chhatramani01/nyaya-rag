@@ -2,6 +2,10 @@
 
 All requests are same-origin POST with application/json. Responses and errors are JSON with no-store. Do not send passwords in query strings or record bodies in access logs.
 
+## Changes in 0.4
+
+An answered response includes method=model_selected for a verbatim extract or method=editorial for a manually written note. In the former, claims[].text and claims[].quote are identical. English prompts can return a Nepali excerpt. A withheld answer has no claims. Policy blocks return guard=safety or scope and no sources. A missing article never falls back to a different article. The cache flag can be hit or miss on eligible public requests. Request limits still apply. Cache hits omit upstream timings. Raw draft text is never part of a public API or stored workspace answer.
+
 ## Public api.php
 
 | op | Input | Response |

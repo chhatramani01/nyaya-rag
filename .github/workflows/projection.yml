@@ -1,15 +1,12 @@
 name: Corpus projection
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [.github/workflows/projection.yml]
 permissions:
   contents: read
 concurrency: nyaya-v4-projection
 jobs:
   index:
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || startsWith(github.event.head_commit.message, 'Build full corpus'))
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 155
     steps:

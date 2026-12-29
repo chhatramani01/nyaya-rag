@@ -1,6 +1,10 @@
 # NyayaRAG · Product requirements
 
-**Owner** Chhatramani Yadav · **Release** 0.3, release candidate · **Audience** Nepal
+**Owner** Chhatramani Yadav · **Release** 0.4, research preview · **Audience** Nepal
+
+## Release scope
+
+The new default returns exact Nepali passages selected by an AI model. Editorial notes cover a limited set of frequently misunderstood provisions. Free-form draft answers stay out of application responses. The English interface accepts English questions and preserves the original Nepali quotation. The new evaluation screen labels unverified drafts and reports errors and safe abstentions separately. The authenticated workspace bypasses the optional Redis prompt cache.
 
 ## Product decision
 

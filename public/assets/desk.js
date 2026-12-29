@@ -288,12 +288,17 @@ function notebook(w){
 }
 async function evaluation(w){
  const scores=await call('evaluation'),r=scores.comparison;
+ const current=group('panel',make('small',t('नयाँ परीक्षण · ०.४','New study · 0.4')),
+ make('h3',t('१०० कानूनी प्रश्न','100 legal questions')),
+ note(t('प्रश्न, उत्तर, प्रमाण र त्रुटिहरू हेर्नुहोस् ।','Compare model drafts, original excerpts, target provisions and errors.')),
+ link(t('पूरा प्रतिवेदन खोल्नुहोस् ↗','Open evaluation report ↗'),'benchmark.html'));
+ w.append(current);
  const percent=n=>(100*n).toFixed(1)+'%';
  w.append(make('small','NyayaRAG · Retrieval lab'),make('h2',t('खोज गुणस्तर','Retrieval quality')),
  make('p',t('६ कागजातका ६६९ दफा र १२ प्रश्नमा स्थानीय परीक्षण। यो प्रत्यक्ष सेवाको तथ्याङ्क होइन।','Local comparison on 12 paraphrased questions and 669 sections across six documents. These are recorded experiments, not live account statistics.')));
  if(scores.hosted){
   const live=scores.hosted;
-  const summary=group('panel',make('small',t('प्रत्यक्ष परीक्षण','Hosted evaluation')),
+  const summary=group('panel',make('small',t('अघिल्लो परीक्षण · ०.३','Previous evaluation · 0.3')),
    make('h3',t('पाइनकोन र एआई प्रदायक','Pinecone and model providers')),
    note(live.date+' · '+live.documents+t(' परीक्षण अंश · ',' temporary passages · ')+live.questions+t(' प्रश्न',' questions')));
   for(const [label,value] of [
@@ -313,7 +318,7 @@ async function evaluation(w){
   }
   summary.append(rows);w.append(summary);
  }
- w.append(link(t('प्रश्न, उत्तर र स्रोत हेर्नुहोस् ↗','See prompts, outputs and sources ↗'),'evaluation.html'));
+ w.append(link(t('प्रश्न, उत्तर र स्रोत हेर्नुहोस् ↗','See prompts, outputs and sources ↗'),'benchmark.html'));
  const audit=data.entries.filter(e=>e.kind==='chat');
  if(audit.length){
   const inspect=make('details');

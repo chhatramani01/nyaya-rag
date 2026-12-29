@@ -47,6 +47,8 @@ class Cloud {
     public function generate(string $name,string $prompt): string {
         if (isset($this->unavailable[$name])) throw new ServiceFailure('Provider already failed');
         $retries=$name==='google'?max(0,min(2,(int)cfg('GOOGLE_RETRIES','1'))):0;
+        $alternate=$name==='groq'?trim(cfg('GROQ_FALLBACK_MODEL')):'';
+        $model=null;
         for ($i=0;;$i++) {
             try {
                 // Bound a stalled gateway so the next configured route has a chance to answer.
@@ -58,13 +60,18 @@ class Cloud {
                     $seconds=min(60,$this->deadline-microtime(true));
                     $this->callLimit=min(8500,(int)(1000*$seconds/($remaining+1)));
                 }
-                $s=$this->complete($name,$prompt);
+                $s=$this->complete($name,$prompt,$model);
                 if (trim($s)==='') throw new ServiceFailure('Empty model response',422);
                 $this->attempts[]=['provider'=>$name,'code'=>200];
                 return $s;
             } catch (ServiceFailure $e) {
                 $code=$e->getCode();
                 $this->attempts[]=['provider'=>$name,'code'=>$code];
+                if($code===429 && $model===null && $alternate!=='' &&
+                    $alternate!==cfg('GROQ_MODEL','openai/gpt-oss-20b') && $this->deadline-microtime(true)>2) {
+                    $model=$alternate;
+                    continue;
+                }
                 if ($i>=$retries || !in_array($code,[408,500,502,503,504],true)
                     || $this->deadline-microtime(true)<(count(providers())>1?16:10)) {
                     $this->unavailable[$name]=true;
@@ -76,7 +83,7 @@ class Cloud {
             }
         }
     }
-    private function complete(string $name, string $prompt): string {
+    private function complete(string $name, string $prompt, ?string $alternate=null): string {
         if ($name==='google') {
             $model=cfg('GOOGLE_MODEL','gemma-4-31b-it');
             $options=['temperature'=>0.1,'maxOutputTokens'=>2048];
@@ -91,7 +98,7 @@ class Cloud {
             return $s;
         }
         [$url,$model,$key] = match($name) {
-            'groq'=>['https://api.groq.com/openai/v1/chat/completions',cfg('GROQ_MODEL','openai/gpt-oss-20b'),'GROQ_API_KEY'],
+            'groq'=>['https://api.groq.com/openai/v1/chat/completions',$alternate??cfg('GROQ_MODEL','openai/gpt-oss-20b'),'GROQ_API_KEY'],
             'openrouter'=>['https://openrouter.ai/api/v1/chat/completions',cfg('OPENROUTER_MODEL','openrouter/free'),'OPENROUTER_API_KEY'],
         };
         $data=['model'=>$model,'messages'=>[['role'=>'user','content'=>$prompt]],'temperature'=>0.1,'max_tokens'=>1400];

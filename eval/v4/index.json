@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-29",
+  "schema": "Pinecone document API 2026-10",
+  "dimension": 768,
+  "metric": "cosine",
+  "snapshot": "2149d57ac280cdac87393b51a77f1c3d4ad263ee",
+  "passages": 41217,
+  "pop": {
+    "run": 52468675606,
+    "records": [
+      "2026-12-29T06:58:09.6250919Z INDEX target nyaya-v4-gemini-2149d57ac280 41217",
+      "2026-12-29T07:05:36.1712359Z INDEX retry 429 daily/monthly limit 2"
+    ]
+  },
+  "proj": {
+    "run": 52469521707,
+    "records": [
+      "2026-12-29T07:04:27.9134202Z INDEX target nyaya-v4-ri1-2149d57ac280 41217",
+      "2026-12-29T07:06:06.0409612Z CHECK verified IDs, provision IDs and categories 41217 41217",
+      "2026-12-29T07:06:06.5853653Z CHECK vector roundtrip 1 True",
+      "2026-12-29T07:06:07.1421522Z CHECK vector roundtrip 20609 True",
+      "2026-12-29T07:06:07.5459498Z CHECK vector roundtrip 41217 True",
+      "2026-12-29T07:06:07.5460390Z SUMMARY nyaya-v4-ri1-2149d57ac280 41217 verified"
+    ]
+  },
+  "cov2": {
+    "run": 52470876053,
+    "records": [
+      "2026-12-29T07:13:41.2220345Z CHECK verified gemini 720 of 41217 first missing c721",
+      "2026-12-29T07:13:41.2222237Z CHECK verified ri1 41217 of 41217 first missing None"
+    ]
+  }
+}

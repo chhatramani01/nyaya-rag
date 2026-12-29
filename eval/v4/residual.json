@@ -1,0 +1,69 @@
+[
+ {
+  "id": 32,
+  "retry": true,
+  "ms": 555,
+  "mode": "hybrid",
+  "status": "provider_unavailable",
+  "ids": [
+   76,
+   105,
+   134,
+   275,
+   279,
+   153
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   }
+  ],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 37,
+  "retry": true,
+  "ms": 324,
+  "mode": "hybrid",
+  "status": "provider_unavailable",
+  "ids": [
+   109,
+   105,
+   262,
+   129,
+   270,
+   268
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   }
+  ],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 38,
+  "retry": true,
+  "ms": 42,
+  "mode": "exact",
+  "status": "provider_unavailable",
+  "ids": [
+   157
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   }
+  ],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ }
+]

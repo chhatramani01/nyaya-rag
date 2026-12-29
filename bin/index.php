@@ -3,6 +3,11 @@ declare(strict_types=1);
 require __DIR__.'/../src/init.php';
 if (PHP_SAPI!=='cli') exit(1);
 $db=corpus();
+if(cfg('VECTOR_MODE')==='ri1'){
+    echo "RI1 uses python3 bin/project.py --write and the isolated nyaya-v4-ri1 snapshot.
+";
+    exit(($argv[1]??'')==='--write'?2:0);
+}
 $size=(int)$db->query('SELECT passages FROM meta')->fetchColumn();
 $ns=space($db);
 if (($argv[1]??'')!=='--write') {

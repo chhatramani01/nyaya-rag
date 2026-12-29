@@ -1,5 +1,13 @@
 # cPanel deployment · NyayaRAG
 
+## 0.4 deployment settings
+
+Use the bundled SQLite files together. Preserve the original APP_SECRET, private .env, MySQL data and state directory on upgrades. The database schema is unchanged. For a private hosted trial set VECTOR_MODE=ri1, PINECONE_NAMESPACE=nyaya-v4, PINECONE_HOST and PINECONE_API_KEY on the server. Set PROVIDERS=groq, GROQ_MODEL=qwen/qwen3.8-27b and GROQ_API_KEY to enable evidence selection. Set GROQ_FALLBACK_MODEL=openai/gpt-oss-120b for one alternate attempt on an HTTP 429 if the time budget allows. Leave it empty to disable. Add only approved fallback processors. Leave PUBLIC_AI=0, set an unpredictable INVITE_CODE and keep cookies secure. This namespace already contains 41,217 verified document IDs. Never run the old single-record indexer against it. The Gemini namespace is incomplete. Keep it disabled.
+
+Set ANSWER_MODE=evidence. Web requests always use evidence selection. Unchecked model drafts are confined to the CLI benchmark. Set CACHE_SECONDS=0 for regular cPanel. If private Redis on loopback is available, set REDIS_HOST=127.0.0.1, REDIS_PORT, a dedicated REDIS_PASSWORD and CACHE_SECONDS=180. This setting enables encrypted, exact public prompt results only. Without Redis the application uses SQLite for retrieval and skips prompt caching. Never expose Redis to the internet.
+
+For a fresh checkout or rollback test search, source links, bookmarks, benchmark.html and evaluation.html. The Docker bundle is a separate distribution for hosts with Docker Engine.
+
 ## 1. Prepare a private site
 
 Use a dedicated HTTPS subdomain with a custom document root. The account needs PHP 8.2 or newer, PDO MySQL, PDO SQLite with SQLite 3.35+ and FTS5, curl, mbstring, sessions, sodium, local file locks, MySQL 8 or compatible MariaDB, and space for the 208 MiB snapshot and 30 MiB retrieval index, database, backups and ZIP extraction. For a pilot allow at least 1 GiB of free disk, 192 MiB PHP memory and a 40 second request window. Confirm outbound HTTPS to each selected service. Provider limits vary. Use a private test subdomain or cPanel Directory Privacy.
@@ -36,6 +44,7 @@ Do not skip running the independent host checks and comparing corpus hashes befo
 | --- | --- |
 | PROVIDERS=google | Set GEMINI_API_KEY. Default GOOGLE_MODEL is gemma-4-31b-it. |
 | PROVIDERS=google,groq,openrouter | Opt in to fallback. Supply GROQ_API_KEY and OPENROUTER_API_KEY. Override models when unavailable. Confirm provider terms and quotas. |
+| VECTOR_MODE=ri1 | Full 768-dimensional corpus projection in the nyaya-v4 namespace. No Google embedding request. |
 | VECTOR_MODE=off | Local keyword search. AI generation still works if configured. |
 | VECTOR_MODE=gemini | Hosted gemini-embedding-2 via Google's API, output dimension 768. |
 | VECTOR_MODE=embeddinggemma | Separate EmbeddingGemma 2 HTTP service with EG_URL and EG_TOKEN. A Google API key alone does not start this model. |
@@ -68,6 +77,8 @@ Use an authenticated TLS reverse proxy with request limits and IP filtering for 
 ## 4. Pinecone and live verification
 
 Use the **nyaya-rag** Pinecone document index. For a new installation choose one dense vector field named **embedding**, cosine distance and **768 dimensions**, with no integrated model. The PHP API version is 2026-10. Each document includes _id, embedding, category and uid. The category and uid fields are filterable metadata. Previous vector API checkpoints will not be reused. Use a project-scoped key with write/query/delete permissions for indexing and tests. Supply the exact index host to PINECONE_HOST, not the console URL or the index name. Use read-only query credentials on the serving host when possible. An admin access token for creating keys is unnecessary.
+
+**The next steps are for a new embedding model or index. Skip bulk ingestion for the verified RI1 namespace.**
 
 1. The isolated GitHub preflight reads GEMINI_API_KEY, PINECONE_API_KEY and PINECONE_HOST from repository Actions secrets. Dispatch it manually. It uses the 12 public challenge questions, a temporary subset of Gemini Embedding 2 vectors, an education probe on each configured provider, model calls and verified cleanup. Generation order is Groq, OpenRouter, Google. This test measures availability and is green when retrieval and cleanup succeed and at least one answer is accepted. Review the actual coverage before deciding on deployment. Available GitHub secrets select the fallback providers. Only dispatch from trusted main. Leave the diagnostic box clear to test the full agent. Checking it disables rewriting and self-review for that benchmark job only. Exact quotation checks are always required. The transcript contains public benchmark outputs. Never insert customer prompts into the benchmark. It does not test the whole application.
 2. With real keys configured privately, run the PHP live test below for your chosen embedding mode. It writes two records into a random check namespace, polls for consistency, validates a quoted answer and requests deletion. If terminated early inspect the dedicated index for check namespaces. Each retry consumes quota.

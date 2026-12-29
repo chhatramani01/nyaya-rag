@@ -1,40 +1,52 @@
-# Architecture and research notes
-
-## Data path
+# System architecture · 0.4
 
 ```mermaid
 flowchart TD
-  U[Browser] --> P[PHP research and workspace]
-  P --> M[(MySQL accounts and matters)]
-  P --> O{Routing}
-  O --> N[PHP]
-  O --> G[LangGraph with LangChain tools]
-  G --> T[PHP retrieval tools]
-  N --> T
-  T --> L[(SQLite BM25)]
-  T --> E[Embedding service]
-  E --> V[(Pinecone)]
-  V --> F[Rank fusion]
-  L --> F
-  F --> R{Need another search?}
-  R -->|Once| W[Rewrite and retrieve]
-  W --> X[Inspect same-section exceptions]
-  R -->|No| X
-  X --> A[Generate structured claims]
-  A --> C{Quotes and review pass?}
-  C -->|Yes| D[Statements with sources]
-  C -->|No| H[Source excerpts only]
+  U[Browser] --> P[PHP API and request limits]
+  P --> M[(MySQL private workspace)]
+  P --> G{Scope and safety}
+  G -->|Blocked| H[No answer]
+  G -->|Public research| C{Redis result}
+  C -->|Hit| R[Source viewer]
+  C -->|Miss| F[PHP or LangGraph]
+  G -->|Private workspace| F
+  F --> L[Indexed lexical search]
+  F --> E[RI1 query projection]
+  E --> V[(Pinecone documents)]
+  L --> I[Merge and hydrate sources]
+  V --> I
+  I --> A{Source note available}
+  A -->|Yes| R
+  A -->|No| S[Model selects a passage]
+  S --> X{Valid selection}
+  X -->|Yes| R
+  X -->|No| H
 ```
 
-## Changes in 0.3
+## Source integrity and privacy
 
+The default public service provides offline research. A private workspace can send opt-in requests to approved model processors. Redis is optional and limited to public API research. The cache key is an HMAC over the exact prompt, language, category, online flag, corpus revision, policy, model, provider and retrieval configuration. Results carry an authenticated expiry with a 15-minute maximum. They are encrypted with a per-key secretbox key. Corrupt data, Redis downtime and timeouts fall back to live work. No fuzzy prompt matching or cross-account reuse. Bump the policy version in cacheIdentity when the prompt or corpus changes. Provider prompt billing is independent.
+
+The guard blocks selected injection and out-of-domain patterns. It is deliberately narrow. The model has no write tools, arbitrary network access or SQL. It sees a shortlist, returning an integer evidence choice and a draft. PHP checks the choice against the supplied keys. The web application drops model-authored prose and copies the selected source directly from the immutable database. The CLI can separately record drafts for public test cases. A zero or invalid choice yields no answer. Full text is a click away. For long materials an excerpt can end mid-clause. Scope, amendments and exception handling still need legal review.
+
+The 12 editorial notes are attached to specific provisions. The gate requires a topic match, a top-three retrieved source, the first chunk and an exact wording marker. A note is human-readable material written during development, without independent lawyer sign-off. It cannot replace review of the full provision. Never score these notes as out-of-sample model improvements.
+
+## Index and performance
+
+The verified serving namespace is nyaya-v4-ri1-2149d57ac280. RI1 is a 768-dimensional projection built with random indexing over field-weighted lexical postings. Each token has a deterministic signed projection and adds a weighted sum of its passage context projections. The document vector combines token vectors with capped term weights and inverse document frequency. The PHP side reconstructs the token vectors and normalizes the query without a separate embedding host. This encoder is specific to the current corpus and tokenizer. It does not share a coordinate space with a neural embedding model. It is less suited to vocabulary absent from the index.
+
+The corpus contains 696 documents, 33,455 source units and 41,217 passages. Both RI1 and the optional Gemini encoder use Pinecone's document API. Metadata includes provision ID and category. Full fetched ID coverage and checks of three self-queries are operational checks. They do not measure semantic recall. The Gemini path is separately namespaced and incomplete. Use bin/populate.py --write only with sufficient quota. For RI1 reproduction install NumPy and SciPy and run bin/project.py locally to build a diagnostic matrix, or pass --write for a resumable upload. Only missing IDs are written. Use a new prefix and encoder version for any changed embedding recipe. The recovery path rejects existing IDs with conflicting metadata. It does not validate every vector value.
+
+Named-law queries resolve a document title and filter candidate passages. Precomputed lower and upper row IDs limit SQLite FTS5 scans. The query still verifies title, category and any requested section. The new public benchmark supplies category filters. The 0.4 final range filter was replayed locally on all positive cases before packaging.
+
+## Historical 0.3 design
 The optional read-only SQLite index in var/retrieval.sqlite stores the top 400 posting weights per token per category. Build it from the pinned FTS5 instance vocabulary. Term frequency in each passage is length-normalized and saturated. Heading and law matches add 3.3 and 1.65 respectively. Lookup weights the results by clipped inverse document frequency and distinct term coverage. The server hydrates only the best 40 chunk IDs. Very common terms may miss a candidate beyond the per-category cutoff. A missing or mismatched index falls back to the earlier FTS query. Numbered Constitution lookups skip remote embeddings. The Nepali and English dictionary and topic rules are visible in src/search.php and do not use expected IDs.
 
 Weighted reciprocal rank fusion gives the first list weight 1 and the second 0.85 with rank offset 8. Rewrite is limited to sparse English signals, short follow-ups and missing results. The first three passages after expansion are split into numbered spans on newlines, sentence boundaries and a 500-character cap. A model can cite the span index. PHP restores the exact quote and rejects unknown spans or disagreeing text. Verbatim quotes from the older format are still accepted if present. The reviewer sees the cited sources and original question. Self-review can miss relevant exceptions in other passages. The user can inspect all six candidates.
 
 Before accepting a generated response, PHP also applies a narrow set of conservative checks for invented digits and references, list headings used alone, unsupported authority names and dropped qualifications. These checks operate on the cited text. They can reject a correct paraphrase or miss a material omission. A rejection returns the original search results. The release keeps public AI opt-in and lets the operator restrict the workspace with an invitation code.
 
-## Choices
+## Earlier design choices
 
 - **Source identity.** The [dataset](https://huggingface.co/datasets/chhatramani/Nepal_Existing_Laws_Corpus_Structured) is pinned to revision 2149d57ac280cdac87393b51a77f1c3d4ad263ee. The builder verifies the all.jsonl digest, unique IDs, count and FTS integrity before atomic replacement. Passage positions count Unicode code points. Chunk length is at most 1,400 with 160 overlap. Prefer newlines, sentence endings and whitespace. Never cross unit boundaries. A long clause can still be divided.
 - **Nepali retrieval.** [SQLite FTS5](https://www.sqlite.org/fts5.html) retains combining marks using L*, N* and M*. Normalize Devanagari digits for provision lookup. A small English glossary and Nepali suffix rules help lexical coverage. For broad questions, title and heading matches rerank the first 40 candidates. Explicit Constitution numbers bypass term matching.

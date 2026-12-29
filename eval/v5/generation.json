@@ -1,0 +1,602 @@
+[
+ {
+  "id": 1,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "संघीय कानूनमा छोडेको छ।"
+ },
+ {
+  "id": 2,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "In the Federal Parliament."
+ },
+ {
+  "id": 3,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "मिल्दैन।"
+ },
+ {
+  "id": 4,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "The President's."
+ },
+ {
+  "id": 5,
+  "model": "qwen/qwen3.8-27b",
+  "source": 0,
+  "answer": ""
+ },
+ {
+  "id": 6,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "The Government of Nepal sets the pay and benefits of the President and Vice President until the federal act is made."
+ },
+ {
+  "id": 7,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "नेपालको शासकीय स्वरूप बहुलवादमा आधारित बहुदलीय प्रतिस्पर्धात्मक संघीय लोकतान्त्रिक गणतन्त्रात्मक संसदीय शासन प्रणाली हो।"
+ },
+ {
+  "id": 8,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "The Government of Nepal determines the pay and other benefits of the Prime Minister and ministers until the relevant federal act is made."
+ },
+ {
+  "id": 9,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "संघीय संसदको प्रत्येक सदनका सदस्यले सदन वा त्यसको कुनै समितिको बैठकमा पहिलो पटक भाग लिनु अघि शपथ लिनुपर्नेछ।"
+ },
+ {
+  "id": 10,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "The Constitutional Bench of the Supreme Court finally decides whether a federal parliamentarian is disqualified."
+ },
+ {
+  "id": 11,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "संघीय संसदको काम कारबाही सञ्चालन तथा व्यवस्थापन गर्न सचिवालय रहने भनिएको छ।"
+ },
+ {
+  "id": 12,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "Schedules 5, 7, and 9 specify Parliament’s legislative competence."
+ },
+ {
+  "id": 13,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "सदनको स्वीकृति लिएर विधेयक फिर्ता लिन सक्छ।"
+ },
+ {
+  "id": 14,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "No, the Government of Nepal shall not borrow or give guarantees except as provided by federal law."
+ },
+ {
+  "id": 15,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "सेवानिवृत्त भएपछि कुनै पनि अड्डा अदालतमा बहस पैरवी, मेलमिलाप वा मध्यस्थता सम्बन्धी कार्य गर्न रोक्छ।"
+ },
+ {
+  "id": 16,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "The Chief Justice has the ultimate responsibility for effective judicial administration."
+ },
+ {
+  "id": 17,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "संघीय ऐनले निर्धारण गर्छ।"
+ },
+ {
+  "id": 18,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "The President."
+ },
+ {
+  "id": 19,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "प्रदेश सरकारले तोक्छ।"
+ },
+ {
+  "id": 20,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "Before taking part in the first meeting of the Provincial Assembly or any of its committees."
+ },
+ {
+  "id": 21,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "सर्वोच्च अदालतको संवैधानिक इजलासले निर्णय गर्नेछ।"
+ },
+ {
+  "id": 22,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "A provincial assembly may form committees or special committees as necessary in accordance with its rules of procedure."
+ },
+ {
+  "id": 23,
+  "model": "qwen/qwen3.8-27b",
+  "source": 0,
+  "answer": ""
+ },
+ {
+  "id": 24,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "No, no person may be made to work against their will."
+ },
+ {
+  "id": 25,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "प्रत्येक व्यक्तिले जन्मनासाथ व्यक्तिको रूपमा मान्यता पाउनेछ।"
+ },
+ {
+  "id": 26,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "The court resolves a disputed question of legal capacity."
+ },
+ {
+  "id": 27,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "हो, कानूनी व्यक्तिले कानूनको अधीनमा रही अर्को कुनै व्यक्तिको प्रतिनिधि (एजेन्ट) भई काम गर्न सक्छ।"
+ },
+ {
+  "id": 28,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "They are regarded as spouses for as long as the marital relationship remains in existence."
+ },
+ {
+  "id": 29,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "पति र पत्नीले आपसी समझदारीमा छुट्टै बासस्थान निर्धारण गरेको अवस्थामा।"
+ },
+ {
+  "id": 30,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "Spouses must arrange for one another to eat and receive medical treatment according to their dignity and capacity."
+ },
+ {
+  "id": 31,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "पति पत्नी दुवैले चाहेमा जहिलेसुकै पनि सम्बन्ध विच्छेद गर्न सक्नेछन्, त्यसैले कुनै निश्चित समय कुर्नुपर्दैन।"
+ },
+ {
+  "id": 32,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "A spouse should apply for divorce at the concerned District Court."
+ },
+ {
+  "id": 33,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "अदालतले दुवै पक्षलाई भरसक सम्झाई बुझाई मेलमिलाप गराउनु पर्नेछ।"
+ },
+ {
+  "id": 34,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "The court decides disputed maternity or paternity."
+ },
+ {
+  "id": 35,
+  "model": "qwen/qwen3.8-27b",
+  "source": 2,
+  "answer": "नजिकको हकवालाले अपुताली पाउनेछ।"
+ },
+ {
+  "id": 36,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "Movable or immovable"
+ },
+ {
+  "id": 37,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "अर्काको घर, जग्गा वा सार्वजनिक बाटोमा पानी झार्न पाइँदैन।"
+ },
+ {
+  "id": 38,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "At least one meter"
+ },
+ {
+  "id": 39,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "निजको मञ्जुरी लिनुपर्छ।"
+ },
+ {
+  "id": 40,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "No, you must not register another person's land in your own name."
+ },
+ {
+  "id": 41,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "होइन, कुनै व्यक्तिले आफ्नो निजी सम्पत्ति कसैको मञ्जुरी नलिई हस्तान्तरण गर्न सक्छ।"
+ },
+ {
+  "id": 42,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "No, a guardian or supervisor cannot gift or bequeath the property of the person under their care to anyone."
+ },
+ {
+  "id": 43,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "होइन, कानून बमोजिम गर्नुपर्ने वा कानूनले क्षम्य मानेको कामलाई कसूर मानिने छैन।"
+ },
+ {
+  "id": 44,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "No, a person cannot be prosecuted and punished more than once in court for the same offence."
+ },
+ {
+  "id": 45,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "होइन, कुनै व्यक्तिलाई सक्षम अदालत वा न्यायिक निकायबाट हुने कारबाहीमा स्वच्छ सुनुवाईबाट वञ्चित हुन पाइँदैन।"
+ },
+ {
+  "id": 46,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "No, an accused person cannot be compelled to testify against themselves."
+ },
+ {
+  "id": 47,
+  "model": "qwen/qwen3.8-27b",
+  "source": 2,
+  "answer": "होइन, कुनै कसूरको अभियोग लागेको व्यक्तिलाई त्यस्तो कसूर गरेको प्रमाणित नभएसम्म कसूरदार मानिने छैन।"
+ },
+ {
+  "id": 48,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "Below the age of ten years."
+ },
+ {
+  "id": 49,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "साधारण समझको व्यक्तिले गरेको मामुली किसिमको हानि वा नोक्सानीलाई कसूर मानिने छैन।"
+ },
+ {
+  "id": 50,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "No, intent is not examined for offences involving strict criminal liability."
+ },
+ {
+  "id": 51,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "समूहबाट कसूर भएकोमा सो समूहका सबै सदस्यलाई सजाय हुन्छ।"
+ },
+ {
+  "id": 52,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "Life imprisonment is calculated as 25 years, except in the circumstances mentioned in Section 41."
+ },
+ {
+  "id": 53,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "दश टनभन्दा बढी वजन भएको र अनुसूची–१ को खण्ड (क) मा लिखित सवारीलाई ठूलो सवारी भनिन्छ।"
+ },
+ {
+  "id": 54,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "A medium vehicle is defined as a vehicle weighing between 4 and 10 tons listed in Schedule 1, Section (b)."
+ },
+ {
+  "id": 55,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "चार टनभन्दा कम्ती वजन भएको र अनुसूची–१ को खण्ड (ग) मा लिखित सवारीलाई सानो सवारी भनिन्छ।"
+ },
+ {
+  "id": 56,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "No, a foreign-registered vehicle may not be driven in Nepal without permission."
+ },
+ {
+  "id": 57,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "होइन, चालक अनुमतिपत्र नभई कुनै पनि सवारी चलाउन हुँदैन।"
+ },
+ {
+  "id": 58,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "No, an owner may not let an unlicensed person drive their vehicle."
+ },
+ {
+  "id": 59,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "अन्तर्राष्ट्रिय चालक अनुमतिपत्रमा लेखिएका सवारीहरु नेपालभर चलाउन पाउनेछ।"
+ },
+ {
+  "id": 60,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "A conductor permit is needed to work as a conductor on public vehicles."
+ },
+ {
+  "id": 61,
+  "model": "qwen/qwen3.8-27b",
+  "source": 2,
+  "answer": "दर्ताको प्रमाणपत्रबाट हेर्नुपर्छ।"
+ },
+ {
+  "id": 62,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "A passenger public vehicle traveling a distance of more than four hours must take a half-hour break every four hours."
+ },
+ {
+  "id": 63,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "यात्रा गर्ने गन्तव्य स्थानसम्मको तोकिएको भाडा तिरी लिएको टिकट बोक्न भनिएको छ।"
+ },
+ {
+  "id": 64,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "No, smoking is not allowed in a public vehicle."
+ },
+ {
+  "id": 65,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "पेटी नभएको सडकमा हिँड्दा सो सडकको किनारा च्यापी हिँड्ने गर्नुपर्छ।"
+ },
+ {
+  "id": 66,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "No, a driver may not lend their licence to somebody else to drive."
+ },
+ {
+  "id": 67,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "नेपाली कामदार गएका वा जान सक्ने सम्भावना भएका विदेशी मुलुकसँग द्विपक्षीय श्रम सम्झौता गर्न सकिन्छ।"
+ },
+ {
+  "id": 68,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "The minimum age is 18 years."
+ },
+ {
+  "id": 69,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "होइन, इजाजतपत्र बिना वैदेशिक रोजगार व्यवसाय गर्न मिल्दैन।"
+ },
+ {
+  "id": 70,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "The approval of the Department is required."
+ },
+ {
+  "id": 71,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "विभागको स्वीकृति चाहिन्छ।"
+ },
+ {
+  "id": 72,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "The government may fix the minimum remuneration by publishing a notice in the Nepal Gazette."
+ },
+ {
+  "id": 73,
+  "model": "qwen/qwen3.8-27b",
+  "source": 3,
+  "answer": "शेयरधनीको दायित्व निजले खरिद गरेको वा खरिद गर्न कबुल गरेको शेयरको अधिकतम रकमसम्म मात्र सीमित रहनेछ।"
+ },
+ {
+  "id": 74,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "The company's registration number must appear in the documents."
+ },
+ {
+  "id": 75,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "लेखापरीक्षकले कार्यालय समयभित्र जुनसुकै बखत मागेमा पनि हिसाब किताब उपलब्ध गराउनुपर्छ।"
+ },
+ {
+  "id": 76,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "The appointing authority sets the auditor's pay, and the company pays it."
+ },
+ {
+  "id": 77,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "दफा ५ ले कसैले पनि बालबालिकालाई कानून विपरीत हुने गरी कुनै काममा लगाउन नहुने रोक लगाउँछ।"
+ },
+ {
+  "id": 78,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "No, a labour supplier may not charge the workers it supplies any kind of fee or commission."
+ },
+ {
+  "id": 79,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "कार्यस्थलमा दुर्घटना, चोटपटक, मृत्यु वा व्यवसायजन्य रोग भएमा रोजगारदाताले तुरुन्त कार्यालयमा सूचना दिनुपर्छ।"
+ },
+ {
+  "id": 80,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "The certificate must include the worker's period of employment and position."
+ },
+ {
+  "id": 81,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "मेलमिलापकर्ताको सूची प्रत्येक वर्ष अद्यावधिक गर्नुपर्छ।"
+ },
+ {
+  "id": 82,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "The mediator must give the parties a certificate stating that the dispute was not resolved through mediation."
+ },
+ {
+  "id": 83,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "देवानी मुद्दाको हकमा साठी दिनभित्र र फौज्दारी मुद्दाको हकमा तीस दिनभित्र समाधान गरिसक्नुपर्छ।"
+ },
+ {
+  "id": 84,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "The community may provide an office and staff to support mediation work."
+ },
+ {
+  "id": 85,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "मेलमिलापकर्ताले ऐनको दफा ४७ बमोजिम परिषद्ले बनाएको आचार संहिता पालना गर्नुपर्छ।"
+ },
+ {
+  "id": 86,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "The body hearing the case can delegate any of its powers to any body or officer as necessary."
+ },
+ {
+  "id": 87,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "विभागले इजाजतपत्रवालालाई जानकारी दिनुपर्छ।"
+ },
+ {
+  "id": 88,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "The applicant must attach details of their qualifications, training, and experience."
+ },
+ {
+  "id": 89,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "करार अवधि तीन वर्षसम्मको भएमा एक हजार पाँच सय रुपैयाँ र तीन वर्षभन्दा बढीको भएमा दुई हजार पाँच सय रुपैयाँ जम्मा गर्नुपर्छ।"
+ },
+ {
+  "id": 90,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "The monthly remuneration is equivalent to that of a gazetted First Class officer of the Government of Nepal."
+ },
+ {
+  "id": 91,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "अनुसूची-६ बमोजिमको ढाँचामा राख्नुपर्छ।"
+ },
+ {
+  "id": 92,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "The ministry may change schedules by publishing a notice in the Nepal Gazette."
+ },
+ {
+  "id": 93,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "निर्वाचन अधिकृतको कार्यालयमा प्रकाशित गर्नुपर्छ।"
+ },
+ {
+  "id": 94,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "A candidate may file an eligibility objection before the Election Officer on the date and time specified in the election schedule."
+ },
+ {
+  "id": 95,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "निर्वाचन अधिकृतले दिन्छ।"
+ },
+ {
+  "id": 96,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "The polling officer issues entry permits for the polling centre, and the election officer issues entry permits for the counting site."
+ },
+ {
+  "id": 97,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "खर्च विवरण निर्वाचन परिणाम घोषणा भएको तीस दिनभित्र सम्बन्धित जिल्ला वा क्षेत्रीय निर्वाचन कार्यालयमा बुझाउनुपर्छ।"
+ },
+ {
+  "id": 98,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "The duration of a trek permit is limited by the visa period of the relevant foreigner, ensuring it does not exceed that period."
+ },
+ {
+  "id": 99,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "फारामहरू आवश्यकता अनुसार अंग्रेजी भाषामा छाप्न मिल्छ।"
+ },
+ {
+  "id": 100,
+  "model": "qwen/qwen3.8-27b",
+  "source": 1,
+  "answer": "The government can alter the schedules by publishing a notice in the Nepal Gazette."
+ }
+]

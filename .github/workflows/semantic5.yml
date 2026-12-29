@@ -1,0 +1,44 @@
+name: All 100 · DeepEval and Ragas
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/semantic5.yml]
+permissions:
+  contents: read
+concurrency: nyaya-eval5
+jobs:
+  evaluate:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || startsWith(github.event.head_commit.message, 'Judge the frozen set'))
+    strategy:
+      fail-fast: false
+      matrix:
+        track: [primary, secondary]
+    runs-on: ubuntu-latest
+    timeout-minutes: 48
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Prepare local sources and isolated evaluation environments
+        run: |
+          python bin/corpus.py
+          python -m venv .venv-deep
+          .venv-deep/bin/pip install -q -r eval/deep-requirements.txt
+          python -m venv .venv-ragas
+          .venv-ragas/bin/pip install -q -r eval/requirements.txt
+      - name: DeepEval
+        id: deep
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          METRIC: ${{ matrix.track == 'primary' && 'correctness' || 'relevance' }}
+        run: .venv-deep/bin/python eval/semantic5.py "$METRIC"
+      - name: Ragas
+        if: success() || steps.deep.outcome == 'failure'
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          METRIC: ${{ matrix.track == 'primary' && 'faithfulness' || 'accuracy' }}
+        run: .venv-ragas/bin/python eval/semantic5.py "$METRIC"

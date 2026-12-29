@@ -1,0 +1,25 @@
+name: Populate legal corpus
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/populate.yml]
+permissions:
+  contents: read
+concurrency: nyaya-v4-index
+jobs:
+  index:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || startsWith(github.event.head_commit.message, 'Index snapshot v4'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 155
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: python3 bin/corpus.py
+      - name: Embed and verify corpus
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PINECONE_HOST: ${{ secrets.PINECONE_HOST }}
+          PINECONE_API_KEY: ${{ secrets.PINECONE_API_KEY }}
+        run: python3 bin/populate.py --write

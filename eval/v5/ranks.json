@@ -1,0 +1,1042 @@
+[
+ {
+  "id": 1,
+  "docs": [
+   17
+  ],
+  "mode": "instrument_exact",
+  "ms": 5,
+  "hash": "14a157c1f012f8a9ca12aea628c1715034d8206338ba8fa2ca1a20f3e89dfb17"
+ },
+ {
+  "id": 2,
+  "docs": [
+   74
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "c645873f0247c55be17b7c479955ecff64defb0a311d124602d48467cfa53c06"
+ },
+ {
+  "id": 3,
+  "docs": [
+   75
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "99c807af5fdc87abd14ab3f75653fe6fe76eab5e1853930d0ec6de1bfc988d47"
+ },
+ {
+  "id": 4,
+  "docs": [
+   90
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "3788a5652360a3b14fe7f1b6b24094dba7a0ad4d180ec87d977097a9e5dd7d40"
+ },
+ {
+  "id": 5,
+  "docs": [
+   88,
+   83,
+   94,
+   93,
+   366,
+   82
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 684,
+  "hash": "6a908f1d96ae27d884aab7328c04158f8e66f119da1586dc7821f7f64e811f66"
+ },
+ {
+  "id": 6,
+  "docs": [
+   93
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "c258d2536675452c486fa105c6a9e37d8b4e19ac50c225848180f43ccda87af3"
+ },
+ {
+  "id": 7,
+  "docs": [
+   95,
+   364,
+   277,
+   342,
+   377,
+   373
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 340,
+  "hash": "98d8a1757f72240aefc6e6a98358c20b2cb587789bb19f020a758b5d72b58de0"
+ },
+ {
+  "id": 8,
+  "docs": [
+   101
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "f0809f4c69fa84f2c0477bf531428494a092644ae544234d1448eff5f47eb177"
+ },
+ {
+  "id": 9,
+  "docs": [
+   111
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "372349d5eaf60293bc2c46a6246438b16aec4307f4a52872050ae7d465debab3"
+ },
+ {
+  "id": 10,
+  "docs": [
+   113
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "b05640e69c50e78070090c4f8095a6a254c375c0aaca905015ddcbbfdd52a4ee"
+ },
+ {
+  "id": 11,
+  "docs": [
+   134,
+   133,
+   136,
+   100,
+   360,
+   378
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 266,
+  "hash": "4468bfccc342b2b5a33dc92368fcbff3bd098407ffba88e07e6b9c7cdf227ae6"
+ },
+ {
+  "id": 12,
+  "docs": [
+   136
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "def71b155ee67c3fdfa6e6ffed47e80b62d7866adee90f7e74a29dc594001e44"
+ },
+ {
+  "id": 13,
+  "docs": [
+   141,
+   240,
+   138,
+   239,
+   137,
+   142
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 255,
+  "hash": "615a20c2339a232318ad7f659119f8d5e8c7e8da382f745fa395c9a33c333949"
+ },
+ {
+  "id": 14,
+  "docs": [
+   144
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "f2dab028854f0ab2057ac5d9469eef193e349661cfb52dbb6e7722ccaa59f9a6"
+ },
+ {
+  "id": 15,
+  "docs": [
+   166
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "cc2c73a4c37f07cd2fc7861151bab316c9e86d2aa4891b9c117f646bbf0877f8"
+ },
+ {
+  "id": 16,
+  "docs": [
+   167
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "f7e509d9fb5fe268f9907d4019fc6c77d1643625b6be7930a280f3164dbe89f9"
+ },
+ {
+  "id": 17,
+  "docs": [
+   189
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "1855c602591189f4fff705764f39b9b2ab08788b2f713c7222d24252856ef4e9"
+ },
+ {
+  "id": 18,
+  "docs": [
+   202
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "493e6f34386b62bc0f5fe414eb7fcce07cd79a315c228d2d01f91951f7f2f500"
+ },
+ {
+  "id": 19,
+  "docs": [
+   207
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "52287a8307b113efd4866915faaa0aaa6c58a267fea0ee03fbac8b1ec7148255"
+ },
+ {
+  "id": 20,
+  "docs": [
+   217
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "7bdfb25106f66b904648a08f037f226803acf3d4096d282cbe6a51b1c53a2308"
+ },
+ {
+  "id": 21,
+  "docs": [
+   219
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "37e2c2de741baae3aec262976e4036f5eb8bdf8bf2589fb0d6c93f0879382a6c"
+ },
+ {
+  "id": 22,
+  "docs": [
+   233
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "94589ea1156b8609ea3e0c395dad42c8a14fd4f8be294565c00583feb1cf9df5"
+ },
+ {
+  "id": 23,
+  "docs": [
+   15218,
+   15219,
+   15220,
+   15309,
+   15322,
+   15325
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 241,
+  "hash": "e35baaa17c10a30e164212bf3dc49967da73678055e2ba579f228d9864712b3e"
+ },
+ {
+  "id": 24,
+  "docs": [
+   14970
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "a2e42f97c21e6c3412d388e4ab0cac85e742c6d56f2e94ddd708043fa47edfc0"
+ },
+ {
+  "id": 25,
+  "docs": [
+   14976
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "db21df1db92b409482fe4bb4cc84c71b0cd2a9d7e16c5a2f734b92f679567dfa"
+ },
+ {
+  "id": 26,
+  "docs": [
+   14981
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "a22f3458de73ca7747cbe6eba3a97977d2dd0955f4aabe644f9a20cc5d5e0b7a"
+ },
+ {
+  "id": 27,
+  "docs": [
+   14997,
+   15098,
+   15416,
+   14995,
+   15071,
+   15094
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 378,
+  "hash": "0eaf6614494d66f728b90941e8797e35fb3acaef43c829d10d8f4449941c8917"
+ },
+ {
+  "id": 28,
+  "docs": [
+   15035
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "5b2a3f4cd1718e2ef19c7f647806d42592099445cd71c35277a191c1e88ae8c9"
+ },
+ {
+  "id": 29,
+  "docs": [
+   15037,
+   15035,
+   15036,
+   15167,
+   15129,
+   15047
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 248,
+  "hash": "bea71a3de535b49ee90f329186617980a924b87a40b2e1e2a0610045145dec87"
+ },
+ {
+  "id": 30,
+  "docs": [
+   15039
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "2764a0c9741ed037f56fe402dfd9446dcd5b7b40be1384e14821efac68f8590a"
+ },
+ {
+  "id": 31,
+  "docs": [
+   15043,
+   15044,
+   15049,
+   15045,
+   15048,
+   15691
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 207,
+  "hash": "a43a9dbe7fe6f80ec1ed79c2ad99ad06034ba51b2f55d9ac98e188cdb846b05c"
+ },
+ {
+  "id": 32,
+  "docs": [
+   15046
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "5710c21452c7639592a9a24923a5048622a32c684eb1b6a939d29cea03246f57"
+ },
+ {
+  "id": 33,
+  "docs": [
+   15047
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "461a40ca907426c826a7548d5de79f1fe2cf279dc8ca5507d6a11f85c5ed8132"
+ },
+ {
+  "id": 34,
+  "docs": [
+   15060
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "1fb3aa93f5392a69838c5d706502a700e709a389d6b7bbc23a00108d410eb3de"
+ },
+ {
+  "id": 35,
+  "docs": [
+   15198,
+   15196,
+   15199,
+   15200,
+   15197,
+   15424
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 220,
+  "hash": "05cb97d4bdae96ff316350b222ff829d20e48d776bdde83fd0481ddb5127bfb1"
+ },
+ {
+  "id": 36,
+  "docs": [
+   15212
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "32be07dde7d1a2c19a41029a133fae95dbccee97aad03a8c65c36c71d352f4ff"
+ },
+ {
+  "id": 37,
+  "docs": [
+   15242,
+   15250,
+   15252,
+   15254,
+   15255,
+   15346
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 182,
+  "hash": "f1110eee032887a7271d4a8d5fa194ed8334faf9bc71550d53e8bf11139e0f90"
+ },
+ {
+  "id": 38,
+  "docs": [
+   15244
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "22cf0bbee24cab0238a4a7617e7e82cdd9f159462a44903415352af721b73776"
+ },
+ {
+  "id": 39,
+  "docs": [
+   15248
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "b724c93bd85f820882c06b30aa3f7764605f16f8ca86a04c8e7371a11e3a2872"
+ },
+ {
+  "id": 40,
+  "docs": [
+   15257
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "a20b95675545b2df2c5d3d41f279f26f57c91476ccce7d6a6c3f9d1fdab968a1"
+ },
+ {
+  "id": 41,
+  "docs": [
+   15385,
+   15387,
+   15458,
+   15386,
+   15634,
+   15216
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 209,
+  "hash": "6877bdefe862641e35742cb4d6f2a03aca21c4b2e014d129026f3db7e7b73c64"
+ },
+ {
+  "id": 42,
+  "docs": [
+   15391
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "895925d53ecb3f7e01c9ad911ee5a9a6bc11c9d82fe6cca28b6405a5ad398ce3"
+ },
+ {
+  "id": 43,
+  "docs": [
+   14242
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "40b73b2157aa3074fff3ebd8546fb5a58ec4f4a3b5d6caa108b6f1e0b1ddc381"
+ },
+ {
+  "id": 44,
+  "docs": [
+   14245
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "c8b2b1c60d9d372d39a2e8829ff76ae1e841e976b9796d10c599884b48ef5eaf"
+ },
+ {
+  "id": 45,
+  "docs": [
+   14246,
+   14237,
+   14269,
+   14487,
+   14331,
+   14334
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 258,
+  "hash": "5a538349a10ec34f93a7fdefa25962adc64f5085b4bd7f1a8dc7c88406016d06"
+ },
+ {
+  "id": 46,
+  "docs": [
+   14247
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "04fe211c3320b4a20baefd2b82000f57dcacf13e9576bc294c8d16756deb99e6"
+ },
+ {
+  "id": 47,
+  "docs": [
+   14415,
+   14248,
+   14337,
+   14367,
+   14497,
+   14307
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 300,
+  "hash": "a9f1dbfcb0b7e070ea405b3f44e09c81e07de34f88a1ec184fff9fd3095145d3"
+ },
+ {
+  "id": 48,
+  "docs": [
+   14249
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "67ee09b57920a6340f39214ecdb5c31e78a4f032733ce4cea221d60d9f40695c"
+ },
+ {
+  "id": 49,
+  "docs": [
+   14264
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "65656fe4f5856c7fa7b50aa7df7225a4cd982dfd59ac77b469c0283de3b97451"
+ },
+ {
+  "id": 50,
+  "docs": [
+   14266
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "1d1f178416fe5e6cc44eaf8c7e060c814559e4f9cabd13e4b3d463d7a3a36933"
+ },
+ {
+  "id": 51,
+  "docs": [
+   14268
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "9d93d0ebd8c31c0a082b784e563f4f1ebc937728cf171a07252f4ab414363663"
+ },
+ {
+  "id": 52,
+  "docs": [
+   14281
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "cbf6dd53c2efdf3fc768f2510e9d788647c5c0c3e4514019f672f77da5ee1ac8"
+ },
+ {
+  "id": 53,
+  "docs": [
+   20973
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "bfeb5abbd43454a7ec6778e18e36ebce29d854a9d091644dc9142c819c6c95bc"
+ },
+ {
+  "id": 54,
+  "docs": [
+   20974
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "0cdb44e4a93b868c72bf74a4773f0f2ebb96e9004e38d91ee9ecdb664196fe07"
+ },
+ {
+  "id": 55,
+  "docs": [
+   20975,
+   20968,
+   21173,
+   21176,
+   20980,
+   20981
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 238,
+  "hash": "6912eaff40ac0aa030366f886832f2cf3ade535018975c8dd161057c8c52f93d"
+ },
+ {
+  "id": 56,
+  "docs": [
+   21000
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "1cade9293b8402193a72f47d602436ec32f713d8b2ec963a6c82aea1654993a9"
+ },
+ {
+  "id": 57,
+  "docs": [
+   21017
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "46aabdaa8ed8006314cd0c8fd18441a15816208791de6f18571d2cfd741c4b45"
+ },
+ {
+  "id": 58,
+  "docs": [
+   21018
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "cc1a49d7eb34498868f6525c192a4ad780f2b0e557a21468bc37329b61150b79"
+ },
+ {
+  "id": 59,
+  "docs": [
+   21025,
+   21027,
+   21024,
+   21020,
+   21026,
+   21035
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 233,
+  "hash": "245be85333178a59955cb947912661d0a8fcc7fab5d3eca32d4029f04bb9b07b"
+ },
+ {
+  "id": 60,
+  "docs": [
+   21035
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "7f5f5c33b0ddb7f755b75d2a035456c082446b91af4bdef0aebc1654f2ab5d4a"
+ },
+ {
+  "id": 61,
+  "docs": [
+   20976,
+   21074,
+   21079,
+   21095,
+   21087,
+   21088
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 245,
+  "hash": "0daba64e4b95fbf2719a7018b4af23f555f3c9fe8f7c600c3bed54cd2f6b8404"
+ },
+ {
+  "id": 62,
+  "docs": [
+   21075
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "59642e30f8e2c2166dd45d19f29b1caa691a6d3f6a08aef6b0d6dc3718272096"
+ },
+ {
+  "id": 63,
+  "docs": [
+   21077
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "9bf57373de724577cbac3fc2d7be941d04f9c7e74ecb418f867e6e827ecc15fa"
+ },
+ {
+  "id": 64,
+  "docs": [
+   21082
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "c8de153f3a75a92705a322d4dabdd7d82dcdb8be953ba28c95a6e18e9d6b3909"
+ },
+ {
+  "id": 65,
+  "docs": [
+   21108,
+   20988,
+   21116,
+   21102,
+   21095,
+   21089
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 265,
+  "hash": "49937a1087e5fad566ea678ff6fa0ea02e37a1b2ec1b523ce8f785b070e642f2"
+ },
+ {
+  "id": 66,
+  "docs": [
+   21113
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "c3fd0147c8e79d7112298c588f94a92f417990dd00ebdc42ab64fa7deae09080"
+ },
+ {
+  "id": 67,
+  "docs": [
+   19550,
+   19552,
+   19625,
+   19549,
+   19576,
+   19602
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 255,
+  "hash": "f2fc56fea29b6be49e5f4a779a2522a92f872507825e1d8873b678ab4ec58757"
+ },
+ {
+  "id": 68,
+  "docs": [
+   19554
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "f44c83903daf5afd7bbe5d1d4b38cc4d6aa15a559c25ee14c43ab560870de22c"
+ },
+ {
+  "id": 69,
+  "docs": [
+   19557,
+   19599,
+   19558,
+   19635,
+   19549,
+   19560
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 177,
+  "hash": "15fa6955825e493a3a6692690b324abca95471517d16803e3cd1aa5637bfc516"
+ },
+ {
+  "id": 70,
+  "docs": [
+   19564
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "13d6ea14106a739911870bc273d43e5d3f7decbd485a21a73a9b75d70ff41690"
+ },
+ {
+  "id": 71,
+  "docs": [
+   19569,
+   19568,
+   19576,
+   19600,
+   19634,
+   19585
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 244,
+  "hash": "70422990d7bd1a321bc4cc8ddcc0837ea020b49b7aea968fd6037b0a0fc4b28f"
+ },
+ {
+  "id": 72,
+  "docs": [
+   19576
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "3e6a7afb5c2163aff87fe63151fb06d50c60c13471cbccfe3814ee02fcf3162f"
+ },
+ {
+  "id": 73,
+  "docs": [
+   3695,
+   3549,
+   3495,
+   3630,
+   3688,
+   3524
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 185,
+  "hash": "cb379c1bef25a16223b43413d60b3e219d39681daa4c314cf1a50f0b2ebbc311"
+ },
+ {
+  "id": 74,
+  "docs": [
+   3605
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "1cd709ce50cb8f3ddc6bab6f4683d8c254af6eeacb8f68063307fc25cfdbef64"
+ },
+ {
+  "id": 75,
+  "docs": [
+   3646
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "19ae6b914cbb4712da06c37a814f7eddad03e3722faad27ece06ab867bd535f4"
+ },
+ {
+  "id": 76,
+  "docs": [
+   3651
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "08d596987327947c8a075b8d9c5fbc7b9ac307b923c28c1a839dd15be0be5d70"
+ },
+ {
+  "id": 77,
+  "docs": [
+   19951
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "54d41ad922ea6a4362425a360324d5d8e081df9e45b7f64e5604ab6734e32501"
+ },
+ {
+  "id": 78,
+  "docs": [
+   20016
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "23c544939f4927bd83fe2734dbbd576d2cc8c8699adb80768c087fe8a2a1919f"
+ },
+ {
+  "id": 79,
+  "docs": [
+   20030,
+   20132,
+   20004,
+   20019,
+   20003,
+   20103
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 202,
+  "hash": "66e740a7112b3cc3e2e16d79526a946b133d5835d9d5a90d61d25e25cb073def"
+ },
+ {
+  "id": 80,
+  "docs": [
+   20111
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "3408c8632a97ebe36cbd0e6c489d50f13cfbfb5cd7360c0c2e692d5bd93cd2a8"
+ },
+ {
+  "id": 81,
+  "docs": [
+   32832,
+   32828,
+   32834,
+   32833,
+   32825,
+   32855
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 180,
+  "hash": "5b8423133f4c8020f9bf2c58fa31c1e81dab77aa8e0218cd51669572e503fecc"
+ },
+ {
+  "id": 82,
+  "docs": [
+   32861
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "3f85de7d9d280490a66f8894533c2c954b64846c45f8240a2c174667b7fe3a33"
+ },
+ {
+  "id": 83,
+  "docs": [
+   32863
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "d14dc6dcea20a5e2251945d2691e222ef18a1edb1357e4e5fa8a5265a7d7ee78"
+ },
+ {
+  "id": 84,
+  "docs": [
+   32869
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "1882c391082ca7a8207b05d6362738525ce6f2426ad39c75ae1b32805813e37b"
+ },
+ {
+  "id": 85,
+  "docs": [
+   32882,
+   32833,
+   32881,
+   32841,
+   32834,
+   32843
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 217,
+  "hash": "b32e7ad74de371c46bd31539fbb21169b0a2543bf5e6cbf31167547749ddb4e3"
+ },
+ {
+  "id": 86,
+  "docs": [
+   32887
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "391a8b738860a7808bdf0e26134bebf9ffc77ad4835b33fda0b1c85f89e04bc3"
+ },
+ {
+  "id": 87,
+  "docs": [
+   35713,
+   35724,
+   35707,
+   35725,
+   35758,
+   35771
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 240,
+  "hash": "7544e449350bc7d2c9171bcefedf7244ad7fde2973f2610468611979c2103a95"
+ },
+ {
+  "id": 88,
+  "docs": [
+   35721
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "19ab0c024ef7da3d52e8f96b773b0db9bed15d209f33e2abc344a2e0e437371d"
+ },
+ {
+  "id": 89,
+  "docs": [
+   35736
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "7ea69fb71dfae6080082adf49811cf412ad84a411d0562cb7c66aa092bac4113"
+ },
+ {
+  "id": 90,
+  "docs": [
+   35753
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "87f787583378fff4a95e26b5f0d5d014b1d4e6f571122db91c5db567b57bd2c2"
+ },
+ {
+  "id": 91,
+  "docs": [
+   35775,
+   35772,
+   35753,
+   35724,
+   35723,
+   35755
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 405,
+  "hash": "3efe8f61d2d0de439c1a6cccf17fae4ab7a1d575422ba4167fba9133f50a9cab"
+ },
+ {
+  "id": 92,
+  "docs": [
+   35777
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "7645e3cd29da92931aa3ebbdaea5d8b33a212e6bda55df66a8ab66cb556f6baf"
+ },
+ {
+  "id": 93,
+  "docs": [
+   39634
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "790d3fb7d0348c04018a034221c0db4f11663b2576a7fd0d005932cac254a97e"
+ },
+ {
+  "id": 94,
+  "docs": [
+   39635
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "28acd63385fcaed5e3279d6f42888bbde41a027ee20e406f8b14c05909ac22b6"
+ },
+ {
+  "id": 95,
+  "docs": [
+   39642,
+   39639,
+   39637,
+   39634,
+   39660,
+   39633
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 195,
+  "hash": "5928c42f1002dc9abd2f802329590b0070bcbf5c15295c19ec11b8bc52f368fe"
+ },
+ {
+  "id": 96,
+  "docs": [
+   39667
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "a82e3b8df30a863c7ec7817c985f41e5e8ca36d47d12e450094762091f535a12"
+ },
+ {
+  "id": 97,
+  "docs": [
+   39671
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "8df34befdc59edf48e25665e84b840fafb5e4f567bf7d3cb71a5f4072302cf6a"
+ },
+ {
+  "id": 98,
+  "docs": [
+   23611
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "73fd8138526879767b7954f1c6d4acbef6e42b92c890b62dd58ca2bf4a90b67f"
+ },
+ {
+  "id": 99,
+  "docs": [
+   23624,
+   23574,
+   23593,
+   23585,
+   23600,
+   23578
+  ],
+  "mode": "scoped_hybrid",
+  "ms": 188,
+  "hash": "f6012df87013605e420d4de9dd9d5b78c7e95325bd768850425ae2215b5990ca"
+ },
+ {
+  "id": 100,
+  "docs": [
+   23625
+  ],
+  "mode": "instrument_exact",
+  "ms": 0,
+  "hash": "e8d42f9090ebb9dce070c24541325fca44ec0002cfab28e602426d0cea9a7650"
+ }
+]

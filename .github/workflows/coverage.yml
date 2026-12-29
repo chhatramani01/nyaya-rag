@@ -1,0 +1,30 @@
+name: Read-only snapshot audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/coverage.yml]
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || startsWith(github.event.head_commit.message, 'Read snapshot'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: python3 bin/corpus.py
+      - name: Verify metadata for every document
+        env:
+          PINECONE_HOST: ${{ secrets.PINECONE_HOST }}
+          PINECONE_API_KEY: ${{ secrets.PINECONE_API_KEY }}
+        run: |
+          PYTHONPATH=bin python3 - <<'PY'
+          from populate import missing,sqlite3
+          db=sqlite3.connect('var/corpus.sqlite')
+          rows=[dict(_id=f'c{i}',uid=u,category=t) for i,u,t in db.execute('SELECT c.id,c.uid,u.category FROM chunks c JOIN units u USING(uid) ORDER BY c.id')]
+          remain=missing('nyaya-v4-gemini-2149d57ac280',rows)
+          print('CHECK verified',len(rows)-len(remain),'of',len(rows),'first missing',remain[0]['_id'] if remain else None)
+          PY

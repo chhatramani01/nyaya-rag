@@ -28,10 +28,11 @@ try {
     $ip=hash_hmac('sha256',$_SERVER['REMOTE_ADDR']??'unknown',$secret);
     charge($state,'all:'.$ip,90,60);
     $db=corpus();
+    $publicAI=cfg('DB_NAME')==='' && (cfg('PUBLIC_AI','0')==='1' || cfg('API_TOKEN')!=='');
     $op=$input['op']??'ask';
     if ($op==='info') {
         respond(['timeout'=>webBudget(),'snapshot'=>$db->query('SELECT * FROM meta')->fetch(PDO::FETCH_ASSOC),
-            'providers'=>cfg('DB_NAME')?[]:providers(),'vectors'=>cfg('DB_NAME')?'off':cfg('VECTOR_MODE','off')]);
+            'providers'=>!$publicAI?[]:providers(),'vectors'=>!$publicAI?'off':cfg('VECTOR_MODE','off')]);
     }
     if ($op==='unit') {
         if (!is_string($input['uid']??null)) respond(['error'=>'invalid_id'],400);
@@ -51,9 +52,9 @@ try {
     if ($op!=='ask'||!is_string($q)||mb_strlen(trim($q))<2||mb_strlen($q)>600||
         !in_array($cat,['',...CATEGORIES],true)||!in_array($lang,['ne','en'],true)||!is_bool($online))
         respond(['error'=>'invalid_request'],422);
+    if($online && !$publicAI) respond(['error'=>'login_required'],401);
     charge($state,'ip:'.$ip,(int)cfg('PER_IP_MINUTE','10'),60);
     charge($state,'global',(int)cfg('GLOBAL_MINUTE','45'),60);
-    if ($online && cfg('DB_NAME')!=='') respond(['error'=>'login_required'],401);
     if ($online) charge($state,'ai',(int)cfg('DAILY_AI','100'),86400);
     $start=microtime(true);
     $result=ask($db,new Cloud($start+webBudget()),trim($q),$cat,$lang,$online);

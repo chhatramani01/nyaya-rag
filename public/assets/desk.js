@@ -1,6 +1,10 @@
 'use strict';
 const $=id=>document.getElementById(id);
-let en=localStorage.getItem('language')==='en', boot, matters=[], mid=0, data={}, page='chat', busy=false;
+function prefersEnglish(){
+ try{return localStorage.getItem('language')==='en'}
+ catch{return new URLSearchParams(location.search).get('lang')==='en'}
+}
+let en=prefersEnglish(), boot, matters=[], mid=0, data={}, page='chat', busy=false;
 const t=(n,e)=>en?e:n;
 const make=(tag,text,cls)=>{
  const x=document.createElement(tag);
@@ -49,7 +53,7 @@ async function call(op,fields={},pub=false){
  return v;
 }
 const act=(op,fields)=>call(op,{matter:mid,...fields});
-const switcher=()=>btn(t('EN','नेपाली'),()=>{localStorage.setItem('language',en?'ne':'en');location.reload()});
+const switcher=()=>btn(t('EN','नेपाली'),()=>{try{localStorage.setItem('language',en?'ne':'en');location.reload()}catch{location.search='?lang='+(en?'ne':'en')}});
 function login(create=false){
  const panel=make('form');
  const name=input('email',t('इमेल','Email')),pw=input('password',t('पासवर्ड','Password')),inv=input('password','Invitation code');
@@ -68,7 +72,8 @@ function login(create=false){
   try{await call(create?'signup':'login',{email:name.value,password:pw.value,invite:inv.value});await start()}
   catch(e){error(e)}finally{submit.disabled=false}
  };
- const pic=make('img');pic.src='assets/court.svg';pic.alt='';
+ panel.append(link(t('गोपनीयता र स्रोत','Privacy and sources'),'privacy.html'));
+ const pic=make('img');pic.src='assets/himalaya.svg';pic.alt='';
  $('app').replaceChildren(group('login',group('welcome',logo(),make('h1',t('प्रमाणमा आधारित कानूनी अनुसन्धान','Nepal’s laws, one matter at a time.')),pic),panel));
 }
 const tabs=()=>({chat:t('अनुसन्धान','Research chat'),draft:t('मस्यौदा','Draft studio'),files:t('टिपोट र काम','Notes & tasks'),memory:t('स्मृति','Memory'),eval:t('मूल्याङ्कन','RAG evaluation'),account:t('खाता','Account')});
@@ -123,7 +128,7 @@ function draw(){
  chat(work,compose);const latest=work.querySelector('.reply:last-child');if(latest)scroll.scrollTop=latest.getBoundingClientRect().top-scroll.getBoundingClientRect().top;
 }
 function hero(title,desc){
- const i=make('img');i.src='assets/court.svg';i.alt='';
+ const i=make('img');i.src='assets/himalaya.svg';i.alt='';
  return group('hero',group('',make('small',t('नेपाल · अनुसन्धान','Nepal · Research desk')),make('h1',title),make('p',desc)),i);
 }
 function tile(tag,label,fn){
@@ -305,6 +310,7 @@ async function evaluation(w){
   }
   summary.append(rows);w.append(summary);
  }
+ w.append(link(t('प्रश्न, उत्तर र स्रोत हेर्नुहोस् ↗','See prompts, outputs and sources ↗'),'evaluation.html'));
  const audit=data.entries.filter(e=>e.kind==='chat');
  if(audit.length){
   const inspect=make('details');
@@ -346,6 +352,15 @@ function account(w){
  note(t('प्रो योजनाको अनुरोध व्यवस्थापकले हेर्नेछन्। यहाँ रकम काटिँदैन।','Plan requests are reviewed by the operator. No payment is taken here.'))));
  if(!u.pro)w.append(u.requested?note(t('अनुरोध पठाइयो','Upgrade requested')):btn(t('प्रो अनुरोध','Request Pro'),async()=>{await call('upgrade');await start()},'primary'));
  w.append(btn(t('लगआउट','Sign out'),async()=>{await call('logout');location.reload()}));
+ w.append(link(t('गोपनीयता र स्रोत','Privacy and sources'),'privacy.html'));
+ if(!u.is_admin)w.append(group('panel',make('b',t('खाता मेटाउनुहोस्','Delete account')),
+   note(t('फाइल, संवाद र मस्यौदा स्थायी रूपमा मेटिनेछन्।','Permanently delete your matters, chats, drafts and account.')),
+   btn(t('खाता मेटाउनुहोस्','Delete account'),()=>{
+     const pw=input('password','Password');pw.autocomplete='current-password';
+     modal(t('स्थायी रूपमा मेटाउने?','Permanently delete your account?'),labeled(t('पासवर्ड','Current password'),pw),
+      note(t('यो कार्य उल्टाउन सकिँदैन।','This cannot be undone. Backups may remain until expiry.')),
+      btn(t('मेटाउनुहोस्','Delete permanently'),async()=>{await call('erase_account',{password:pw.value});location.reload()},'danger'));
+   },'danger')));
  if(u.is_admin)w.append(btn('Manage subscriptions',()=>admin()));
 }
 async function admin(next){

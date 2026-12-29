@@ -1,6 +1,6 @@
 # NyayaRAG · Product requirements
 
-**Owner** Chhatramani Yadav · **Release** 0.2, private pilot · **Audience** Nepal
+**Owner** Chhatramani Yadav · **Release** 0.3, release candidate · **Audience** Nepal
 
 ## Product decision
 

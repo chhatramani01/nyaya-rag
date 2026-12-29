@@ -20,6 +20,7 @@ try {
     $in=json_decode($raw,true,8,JSON_THROW_ON_ERROR);
     guard(is_array($in));
     $op=field($in,'op',30);
+    guard(strlen(cfg('APP_SECRET'))>=32,'setup_required',503);
     $client=hash_hmac('sha256',$_SERVER['REMOTE_ADDR']??'',cfg('APP_SECRET'));
     charge(state(),'workspace:'.$client,150,60);
     if (!is_dir(ROOT.'/var/sessions') && !mkdir(ROOT.'/var/sessions',0700) && !is_dir(ROOT.'/var/sessions')) throw new RuntimeException('Session storage');
@@ -45,6 +46,7 @@ try {
         $email=strtolower(field($in,'email',190));
         $pw=$in['password']??null;
         guard(filter_var($email,FILTER_VALIDATE_EMAIL)!==false && is_string($pw) && strlen($pw)>=12 && strlen($pw)<=72,'credentials');
+        charge(state(),'identity:'.hash_hmac('sha256',$email,cfg('APP_SECRET')),20,300);
         if ($op==='signup') {
             guard(cfg('INVITE_CODE')===''||hash_equals(cfg('INVITE_CODE'),field($in,'invite',200,0)),'invite',403);
             try {
@@ -62,6 +64,17 @@ try {
     }
     guard(isset($_SESSION['owner']),'login',401);
     $user=account($db,$_SESSION['owner']);
+    if ($op==='erase_account') {
+        guard(!$user['is_admin'],'forbidden',403);
+        charge(state(),'erase:'.$user['id'],5,300);
+        $pw=$in['password']??'';
+        $hash=rows($db,'SELECT pass_hash FROM users WHERE id=?',[$user['id']])[0]['pass_hash'];
+        guard(is_string($pw) && strlen($pw)<=72 && password_verify($pw,$hash),'credentials',401);
+        $stmt=$db->prepare('DELETE FROM users WHERE id=? AND is_admin=0');
+        $stmt->execute([$user['id']]);
+        guard($stmt->rowCount()===1,'forbidden',403);
+        $_SESSION=[];session_destroy();reply(['ok'=>true]);
+    }
     if ($op==='chat') {
         charge(state(),'chat:'.$client,(int)cfg('PER_IP_MINUTE','10'),60);
         charge(state(),'global',(int)cfg('GLOBAL_MINUTE','45'),60);

@@ -12,4 +12,5 @@ if (!is_file($root.'/.env')) {
     fwrite($f,$config); fclose($f);
 }
 if (!is_dir($root.'/var')) mkdir($root.'/var',0700);
+if (!is_link($root.'/var')) chmod($root.'/var',0700);
 echo "PHP prerequisites OK. Existing credentials preserved.\n";

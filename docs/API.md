@@ -12,7 +12,7 @@ All requests are same-origin POST with application/json. Responses and errors ar
 | contents | doc | Ordered provision headings |
 | unit | uid | Full text, source URL, inferred number marker, previous and next IDs |
 
-Use an empty category for all sources, or constitution, act, rules, ordinance, procedure, directive or records. Set API_TOKEN only for an API-only deployment with a server-side bearer client. With MySQL enabled, use authenticated chat for online requests.
+Use an empty category for all sources, or constitution, act, rules, ordinance, procedure, directive or records. Set API_TOKEN only for an API-only deployment with a server-side bearer client. Online public requests require PUBLIC_AI=1 or a valid configured API token on a host without MySQL. With MySQL enabled, use authenticated chat for online requests. The exact mode looks up a constitutional article by number locally. retrieval_ms times the initial search. timings contains aggregate HTTP milliseconds for each service type.
 
 ```sh
 curl -H 'Content-Type: application/json' --data '{"op":"ask","question":"धारा ३१","lang":"ne","online":false}' http://127.0.0.1:8000/api.php
@@ -26,7 +26,7 @@ Send {"op":"boot"} to begin. Boot includes the web pipeline timeout in seconds. 
 
 | Flow | Operations and fields |
 | --- | --- |
-| Account | signup with email, password, invite if required. login with email and password. logout |
+| Account | signup with email, password, invite if required. login with email and password. logout. erase_account with password permanently removes a non-admin account and associated records |
 | Matters | list, create with title, open or delete with matter ID |
 | Chat | chat with matter, question, lang, category, online |
 | Memory | memory with matter, text, remember. clear removes chat and memory |

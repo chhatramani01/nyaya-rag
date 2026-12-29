@@ -88,3 +88,79 @@ form{padding:15px 13px 12px}textarea{font-size:16px}select{max-width:133px;font-
 }
 .deskLink{background:var(--ink);color:white;text-decoration:none;border-radius:9px;padding:8px 12px;font-size:13px}
 @media(max-width:600px){.bar .wordmark{font-size:21px;gap:5px}.wordmark img{width:32px;height:32px}.tools{gap:5px}.deskLink{padding:6px 8px;font-size:12px}#help{display:none}#lang{min-width:36px;padding:5px}.bar{width:95%}}
+
+/* Shared palette and public research surface */
+:root{--ink:#162744;--brand:#203e6a;--muted:#586780;--paper:#f6f7fb;--edge:#dce2ed;--copper:#976125}
+button:hover{background:#e8eef8}button,select,a{touch-action:manipulation}
+.primary,.deskLink{background:#203f74}
+.portal header{background:white}
+.portal .bar,.portal footer{width:min(1180px,92%)}
+.portal .bar{min-height:74px}
+.wordmark{letter-spacing:-.9px;font-family:Georgia,serif}
+nav button.active{color:#1b4075;background:#edf2fa}
+.tools{align-items:center}.tools .deskLink{order:3;padding:10px 16px;background:#162744}.tools #help{order:-1}
+.portal main{width:min(980px,90%);padding-top:0}
+.portal .hero{width:100vw;margin-left:calc(50% - 50vw);overflow:hidden;background:#142442;color:white;min-height:345px}
+.portal .hero>div{width:min(980px,90%);max-width:none;margin:auto;padding:52px 0 123px}
+.portal .hero img{width:auto;height:100%;right:0;bottom:0}
+.portal .hero small{color:#ffd392;letter-spacing:1.8px;font-size:12px}
+.portal .hero small:before{background:#e4ab67}
+.portal .hero p{color:#e1e8f4;max-width:58%;font-size:16px}
+.portal .hero h1{font-size:clamp(42px,4.6vw,65px);letter-spacing:-1.6px;line-height:1.23;margin:14px 0 6px}
+.portal:lang(ne) .hero h1{font-size:clamp(38px,4vw,56px);letter-spacing:-1px}
+.portal #form{margin-top:-99px;box-shadow:0 10px 32px #0b1f4320,0 2px 5px #0b1f4308;border:1px solid #d3dcea;padding:24px 25px 16px}
+.portal #form:focus-within{border-color:#6e8ebd;box-shadow:0 0 0 4px #9fbbe34d,0 8px 28px #1028491a}
+.prompt{display:flex;gap:16px;align-items:start}
+.prompt>svg{width:24px;height:24px;color:#405b85;margin-top:3px}
+.prompt textarea::placeholder{color:#65748c}
+.prompt textarea{min-height:73px;resize:none;background:transparent}
+kbd{font-size:14px;border:1px solid var(--edge);background:#f7f8fb;color:#60708e;line-height:24px;text-align:center;min-width:24px;border-radius:5px}
+.portal .actions{border-color:var(--edge);padding-top:14px}
+.portal .actions label{padding:7px 10px;background:#f2f5fb;border-radius:8px}
+.portal .actions svg{width:17px}.portal select{font-weight:500}
+#examples h2{font-size:18px;margin-bottom:15px}
+.portal #examples{margin-top:38px}
+.card,.row,.panel{background:#fff;border-color:var(--edge);transition:box-shadow .18s,transform .18s,border-color .18s}
+.card:hover,.row:hover{border-color:#a0b6d4;box-shadow:0 6px 18px #1933590e;background:#fff;transform:translateY(-2px)}
+.portal .card{padding:19px 20px;gap:14px;line-height:1.65;font-size:16px;font-weight:550}
+.portal .card>svg{top:25px;width:18px}
+.subject,.badge{display:flex;align-items:center}
+.card .subject{gap:10px;color:#4f617e;font-size:13px}
+.badge{border-radius:10px;background:#e7edff;justify-content:center;width:35px;height:35px}
+.card .badge svg{position:static;width:20px;height:20px;color:#405ca4}
+.card:nth-child(2) .badge{background:#fdefda}.card:nth-child(2) .badge svg{color:#985217}
+.card:nth-child(3) .badge{background:#e0f2ef}.card:nth-child(3) .badge svg{color:#1b7165}
+.shelf,.saveStrip{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
+.shelf{margin-top:32px}#viewAll{font-size:13px;color:var(--brand);margin-bottom:15px}
+#shortcuts{display:flex;flex-wrap:wrap;gap:9px}
+#shortcuts button,.saveStrip button{padding:9px 15px;border-radius:30px;border:1px solid var(--edge);font-size:14px;background:#fff}
+#shortcuts button:hover,.saveStrip button:hover{background:#e8edf6}
+.saveStrip{justify-content:start;margin-bottom:18px}
+.portal #library,.portal #bookmarks{padding-top:45px}
+.queried .hero{display:none}.portal.queried #form{margin-top:24px}
+.queried textarea{min-height:50px}
+.portal #results .panel p{font-size:16px}
+.portal #results .summary{border-color:#9cb3da;background:#eff4fe}
+#detail h2{font-size:24px}#detail small{margin-bottom:9px}
+.portal footer a{color:#354f7f}
+@media(min-width:1650px){.portal .hero img{right:calc((100vw - 1650px)/2);mask-image:linear-gradient(to left,transparent,#000 18%)}}
+@media(max-width:1080px){.portal .hero img{right:-6%;mask-image:linear-gradient(to right,transparent 25%,#000 64%)}.portal .hero h1,.portal .hero p{max-width:56%}.portal .bar{width:96%}nav button{padding:9px}.tools{gap:5px}}
+@media(max-width:840px){.portal .hero img{right:-12%;mask-image:linear-gradient(to right,transparent 43%,#000 76%)}.bar nav{font-size:13px;gap:2px}.tools #help{display:none}.portal .hero p{font-size:14px}.portal .wordmark{font-size:22px}}
+@media(max-width:780px){.portal .bar{min-height:0}.portal .hero img{height:86%;right:-12%;top:0;mask-image:linear-gradient(to right,transparent 52%,#000 78%)}.portal .hero{min-height:300px}.portal .hero>div{padding:46px 0 115px}.portal .card{padding:14px;gap:6px}.portal .card>svg{top:19px}.shelf{margin-top:24px}.portal #examples{margin-top:24px}}
+@media(max-width:620px){
+ .portal .hero{display:block;min-height:310px}
+ .portal .hero>div{padding:29px 0 155px}
+ .portal .hero h1,.portal:lang(ne) .hero h1{font-size:clamp(29px,7.7vw,40px);max-width:none;margin:9px 0 5px}
+ .portal .hero p{max-width:88%;font-size:14px;margin:0}
+ .portal .hero img{position:absolute;width:106%;height:auto;right:0;top:auto;bottom:22px;mask-image:linear-gradient(to bottom,transparent,#000 29%)}
+ .portal .hero small{font-size:10px}.portal #form{padding:16px 14px 12px;margin-top:-70px;border-radius:16px}
+ .portal .actions label{padding:7px 5px}.portal #aibox{width:auto;order:0}
+ .prompt{gap:10px}.prompt>svg{width:18px;height:19px}kbd{display:none}
+ .portal .actions{padding-top:10px}.portal .primary{font-size:14px;padding:10px 13px}.portal #category{max-width:112px}
+ .portal .bar{row-gap:7px;width:93%}.tools .deskLink{padding:8px 10px}
+ .portal nav button{font-size:13px;gap:5px;padding:8px 2px}.portal nav svg{width:16px}
+ .portal textarea{min-height:63px}.portal .card{font-size:15px}
+ #examples h2{font-size:16px}.badge{width:29px;height:29px}
+ .portal .hero p{max-width:95%}
+}
+@media(max-width:365px){.portal .bar{width:97%}.portal nav svg{display:none}.portal .tools .deskLink{font-size:11px}.portal .wordmark{font-size:20px}.portal #aibox{order:2}.portal .actions{gap:5px}}

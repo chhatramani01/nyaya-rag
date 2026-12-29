@@ -42,6 +42,10 @@ if db.execute('SELECT COUNT(*) FROM chunks').fetchone()[0] != 41217:
     raise SystemExit('Incomplete index')
 db.close()
 files.append('var/corpus.sqlite')
+with sqlite3.connect(f"file:{root}/var/retrieval.sqlite?mode=ro",uri=True) as fast:
+    if fast.execute('PRAGMA integrity_check').fetchone()!=('ok',) or fast.execute('SELECT version,passages FROM meta').fetchone()!=(1,41217):
+        raise SystemExit('Missing or damaged retrieval index')
+files.append('var/retrieval.sqlite')
 with zipfile.ZipFile(dest, 'x', zipfile.ZIP_DEFLATED, compresslevel=6) as z:
     for f in files:
         z.write(root / f, 'nyaya-rag/' + f)

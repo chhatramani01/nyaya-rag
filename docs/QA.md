@@ -1,177 +1,89 @@
-# NyayaRAG · Pilot QA and reproducibility report
+# NyayaRAG 0.3 · Validation record
 
-**28 December 2026** · Chhatramani Yadav · Nepal
-**Decision** Suitable for a private deployment trial with synthetic cases. Live provider acceptance and professional legal review remain open. No public launch approval is implied.
+29 December 2026 · Chhatramani Yadav · Nepal
 
-## Live evaluation · 28 December 2026
+**Release decision.** Stage the search interface with public generation disabled. Keep collaboration, drafting and generated summaries in an invite-only pilot with synthetic cases. No professional legal review, external security audit or production traffic test has taken place. No production cPanel host or customer data was used.
 
-[First run](https://github.com/chhatramani01/nyaya-rag/actions/runs/52304940558) · [Retry](https://github.com/chhatramani01/nyaya-rag/actions/runs/52306290118) · [Measurements](../eval/hosted.json) · [Public result rows](../eval/run.json) · [Ragas](../eval/hosted-quotes.json)
+## What the agent returned
 
-The PHP application combined full-snapshot keyword retrieval with a temporary Pinecone pool of **29 passages**. The pool deliberately includes the labeled targets, two education examples and the top two keyword candidates per query, deduplicated by passage ID. This makes the experiment a test of integration and reranking under favorable conditions. It cannot estimate recall on a fully indexed corpus. The 41,217-passage cloud import was not performed.
+| Live run · 12 questions each | First | Top 5 | MRR@5 | Accepted | Cited target | Median | p95 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [0.2 · Dec 28](https://github.com/chhatramani01/nyaya-rag/actions/runs/52306290118/attempts/2) | 7 | 12 | 0.764 | 3 | 3 | 28.44 s | 70.42 s |
+| [0.3 · initial](https://github.com/chhatramani01/nyaya-rag/actions/runs/52313998687) | 11 | 12 | 0.958 | 12 | 12 | 1.26 s | 1.69 s |
+| [0.3 · prompt update](https://github.com/chhatramani01/nyaya-rag/actions/runs/52463136249) | 11 | 12 | 0.958 | 12 | 12 | 1.38 s | 1.69 s |
+| [0.3 · stricter checks · Dec 29](https://github.com/chhatramani01/nyaya-rag/actions/runs/52463994439) | 11 | 12 | 0.958 | 7 | 7 | 0.96 s | 1.67 s |
 
-The first 12-case pass found 5 targets first and 12 within the first five distinct provisions. Gemma returned service errors or reached its original call limit and yielded zero answers. The next run used minimal thinking, a longer single-provider call limit, explicit timeout classification and one bounded retry. Each run uploaded, polled, searched, filtered and deleted the temporary documents. A final search verified no remaining matches in each test namespace.
+The [interactive report](../public/evaluation.html) contains the test prompts, exact returned text, source quotations, timings and review notes. It runs from /evaluation.html after deployment. [Frozen results](../eval/v3) contain all four runs. The 0.2 row is a fresh run with the newly configured keys. The earlier [0.2 release record](QA-0.2.md) remains historical.
 
-| Retry metric | Measured value |
-| --- | ---: |
-| Hybrid retrieval | 12/12 |
-| Hit@1 · Hit@5 | 5/12 · 12/12 |
-| MRR@5 · nDCG@5 | 0.625 · 0.719 |
-| Accepted answers · accepted claims | 0/12 · 0 |
-| Answers citing the target | 0/12 |
-| Ragas ExactMatch on first source | 0.417 |
-| Ragas StringPresence · QuotedSpansAlignment | No samples · No samples |
-| Fabricated quotation control | 0.000 |
-| All requested text anchors present in returned target passages | 12/12 |
-| p95 elapsed per question | 85.00 s |
+One annotated provision per prompt. Rank uses the first five distinct units. A missing target contributes zero. The final nDCG@5 was 0.969. The 95th percentile is the slowest of twelve calls. All calls include failed attempts and the review stage when reached. Pauses between test cases are excluded. The revised protocol spaces requests 18 seconds apart, compared with two seconds in the baseline, changes the request budget from 85 to 22 seconds, uses different context and starts with Groq. The changes prevent attributing the end-to-end improvement to any single component.
 
-**Generation.** All 12 cases ended in provider_unavailable. No generated answer reached acceptance. Keep online generation disabled until a repeat run succeeds. Only Google was configured. The runner had no Groq or OpenRouter key. Both alternate routes passed simulated transport tests only. The independent education probe reported provider_unavailable. Its attempts are excluded from challenge measurements.
+Each run searched the entire 41,217-passage SQLite corpus. Hosted retrieval used Gemini Embedding 2 at 768 dimensions and Pinecone's document API. The baseline's temporary pool included known targets. All three new pools used up to three local results per prompt plus two probe records, deduplicated to 35 passages. This tests service integration and reranking. It cannot establish full-corpus dense recall. The cleanup check queried the temporary namespace until no matches remained. No production namespace was populated.
 
-**Generation attempts** — google 503 × 19 · google 408 × 6 · google 200 × 5. The five successful calls occurred during query rewriting. The remaining 25 calls failed or timed out. No case reached the reviewer. A status of 408 can also indicate a client deadline. Service failures are counted as unanswered. An abstention after quote validation or review is recorded separately. No semantic judge score is inferred from quote matches.
+## Independent provider requests
 
-**Scoring.** For a single expected ID, deduplicate the returned passages by provision, preserving order. A target outside the first five distinct IDs contributes zero. Rank r contributes 1/r for MRR and 1/log₂(r+1) for nDCG. p95 uses nearest rank across 12 requests, including failures and excluding inter-question sleeps. CLI permits 85 seconds per case. Web requests have a shorter budget. All live embeddings used Gemini Embedding 2 at 768 dimensions. The agent was configured for conditional reformulation, same-provision expansion, exact quote matching and model self-review.
+All 12 final challenge requests used Groq. The median across all requests was 964 ms and the median for the seven accepted answers was 1,118 ms. Each generation route was tested separately on the same public Article 31 prompt. The client records a timeout as 408 and may use 422 for empty content. Probes are excluded from the twelve scored questions. The hosted setup used Google's gemma-4-31b-it, Groq's openai/gpt-oss-20b and openrouter/free. The optional self-hosted EmbeddingGemma service was outside this live test.
 
-**Evidence review.** The [rubric](../eval/rubric.json) was written after inspecting retrieved text. It checks for specific Nepali phrases in passages with the target ID. It is a diagnostic, with no influence on retrieval. The [case worksheet](../eval/evidence.json) flags substantive issues for human review. The information-fee question may require an additional source to name the authority. The transit passage contains transcription defects. The school-fee question lacks the school type. Check scope and exceptions even when the expected ID appears first.
+| Route | Attempt codes | Result | Total |
+| --- | --- | --- | ---: |
+| google | 503, 408 | provider_unavailable | 22.00 s |
+| openrouter | 408 | provider_unavailable | 22.00 s |
+| groq | 200, 200 | answered | 0.42 s |
 
-| Case | Target ID | Rank ≤5 | Status | Provider | Claims | Cites target | Seconds |
-| ---: | --- | ---: | --- | --- | ---: | --- | ---: |
-| 1 | act-359:section-3 | 3 | provider_unavailable | — | 0 | — | 1.47 |
-| 2 | act-359:section-7 | 3 | provider_unavailable | — | 0 | — | 41.58 |
-| 3 | act-359:section-8 | 2 | provider_unavailable | — | 0 | — | 79.29 |
-| 4 | act-312:section-28 | 4 | provider_unavailable | — | 0 | — | 23.73 |
-| 5 | act-312:section-29 | 3 | provider_unavailable | — | 0 | — | 41.51 |
-| 6 | act-033:section-50 | 1 | provider_unavailable | — | 0 | — | 40.81 |
-| 7 | rules-004:section-10 | 1 | provider_unavailable | — | 0 | — | 45.09 |
-| 8 | rules-004:section-7 | 4 | provider_unavailable | — | 0 | — | 1.69 |
-| 9 | rules-006:section-5 | 1 | provider_unavailable | — | 0 | — | 35.81 |
-| 10 | constitution-000:section-18 | 1 | provider_unavailable | — | 0 | — | 41.65 |
-| 11 | constitution-000:section-28 | 1 | provider_unavailable | — | 0 | — | 59.69 |
-| 12 | constitution-000:section-30 | 2 | provider_unavailable | — | 0 | — | 85.00 |
+## Evidence review
 
-### Reproduce the full pipeline run without API keys
+Ragas 0.4.4 on the final 13 accepted claims reported 1.000 quoted span alignment, 1.000 literal quote presence and 0.000 on the fabricated quotation control. Only displayed claims enter the quotation scores. Retrieval uses all twelve questions. The app copies spans from the cited source. This makes a high literal match score expected. It provides no independent assessment of legal interpretation. Model self-review shares the generator's biases. An exact quote can still fail to support a claim.
 
-From a clean copy with the compiled index, run the commands below. The replay hydrates recorded passage IDs against the pinned corpus, checks source categories and re-verifies all accepted quotes. It fails if published ranks or counts differ. It does not call providers or regenerate text. The separate live workflow reruns external services and can produce different results.
+**Manual inspection of the final answers.** Case 8 makes a material error by applying a family-specific amount to a student and adds an extension condition outside the quote. Case 3 explains the fee basis without identifying the authority asked for. Case 12 adds a claim about crime victims without establishing relevance. Review [all twelve annotations](../eval/v3/review.json). No accepted answer should be assumed legally correct. These findings are why generation remains disabled for the public by default.
 
-```sh
-python3 eval/replay.py > var/retrieval.json
-python3 eval/evidence.py var/replay.json
-python3 -m venv .venv-eval
-.venv-eval/bin/pip install -r eval/requirements.txt
-.venv-eval/bin/python eval/ragas_eval.py --input var/replay.json > var/audit.json
-python3 eval/summary.py var/retrieval.json var/audit.json
-```
+Initial failures included an unsupported fee-setting authority, omitted exceptions and a wrong section reference. In the prompt update run, the new filter passed isolated tests but was disconnected from the validator. Replay of that run through the repaired validator suppressed cases 1, 2, 5, 8, 9 and 11. The final run used fresh responses after integration tests. The PHP guard checks selected numeric, reference, authority and exception patterns and can over-reject. The same cases influenced development. New cases should be annotated independently by Nepal-qualified reviewers for sufficiency, current law, contradictory provisions, mixed language and abstention before enabling public AI.
 
-## Separate generation diagnostic
+## Full snapshot · local retrieval
 
-[Generation diagnostic](https://github.com/chhatramani01/nyaya-rag/actions/runs/52308073018) · [Diagnostic rows](../eval/diagnostic/run.json) · [Quote scores](../eval/diagnostic/hosted-quotes.json)
+| Set | First, 0.2 → 0.3 | Top five, 0.2 → 0.3 | MRR@5, 0.2 → 0.3 | p95 ms, 0.2 → 0.3 |
+| --- | --- | --- | --- | --- |
+| 30 direct prompts | 30 → 30 | 30 → 30 | 1.000 → 1.000 | 47.08 → 3.95 |
+| 12 paraphrases | 3 → 10 | 5 → 12 | .308 → .917 | 70.98 → 5.89 |
+| 12 additional prompts | 3 → 7 | 4 → 10 | .278 → .694 | 79.53 → 4.87 |
 
-The third run isolates one generation step with transient retries. It disables query rewriting and model self-review for the test. Exact quote checks, local passage verification, live Google embeddings, Pinecone search and the same 12 public questions remain active. The application settings are unchanged. These answers have no second model review. Do not pool them with the full pipeline results.
+Three in-process passes on one development machine. Relevance counts use one pass, timings include all three. Additional prompts share topics and are exploratory. The frozen files before.json and after.json include each ranked list. Use your host's own timings for capacity planning.
 
-| Measurement | Diagnostic |
-| --- | ---: |
-| Hybrid retrieval | 12/12 |
-| Hit@1 · Hit@5 | 0.417 · 1.000 |
-| MRR@5 · nDCG@5 | 0.625 · 0.719 |
-| Accepted answers · claims | 1/12 · 1 |
-| Answers citing target | 1/12 |
-| Ragas StringPresence · QuotedSpansAlignment | 1.000 · 1.000 |
-| p95 elapsed per question | 81.08 s |
+## Reproduction and QA
 
-Calls recorded across the challenge — google 408 × 6 · google 503 × 8 · google 429 × 4 · google 200 × 1. The separate education probe reported provider_unavailable. Cleanup was verified. An exact match on a quote can still accompany an incomplete or incorrect answer.
-
-```sh
-python3 eval/replay.py --diagnostic --out var/diagnostic.json
-.venv-eval/bin/python eval/ragas_eval.py --input var/diagnostic.json
-```
-
-**Passage review for question 11.** Gemma cited the expected Constitution Article 28 on correspondence. The single generated statement kept the qualification “कानून बमोजिम बाहेक” and its quote matched passage 35 byte for byte. This checks fidelity to the supplied snapshot. It does not establish the law's current status or give a semantic score across the other questions. The answer took 30.979 seconds, exceeding the default web budget. The other eleven questions produced no accepted answer. The workflow's green diagnostic badge only means hybrid retrieval, one or more accepted answers and cleanup all worked. The full pipeline remains below release readiness.
-
-## Earlier findings
-
-A query about maternity leave initially ranked judicial remuneration provisions above the Labour Act because श्रम matched a substring inside पारिश्रमिक. Boundary-aware matching improved that lookup. An explicit request for Article 31 initially disappeared when a Nepali compound failed the text filter. The Constitution lookup now respects its unique article number. Tests include both examples. Authentication exposed an unwritable PHP session directory and the mobile menu closed on its own click. The application now stores sessions under private var/sessions and handles opening clicks separately.
-
-## Evidence from recorded runs
-
-| Experiment | Scope | Hit@1 | Hit@5 | MRR@5 |
-| --- | --- | ---: | ---: | ---: |
-| [Keyword development set](../eval/lexical.json) | 30 direct lookups, full snapshot | 30/30 | 30/30 | 1.000 |
-| [Keyword challenge](../eval/challenge-lexical.json) | 12 paraphrases, full snapshot | 3/12 | 5/12 | .308 |
-| [Dense development set](../eval/dense.json) | 12 Constitution topics, 308 first passages | 12/12 | 12/12 | 1.000 |
-| [BM25](../eval/comparison.json) | 12 paraphrases, six-document pool | 4/12 | 5/12 | .375 |
-| [EmbeddingGemma 2](../eval/comparison.json) | Same 12, same pool | 6/12 | 11/12 | .667 |
-| [Hybrid RRF](../eval/comparison.json) | Same 12, same pool | 6/12 | 12/12 | .665 |
-
-**What this tests.** One manually selected target unit per question. Hit@k counts the fraction with that unit in the first k. MRR@5 averages 1/rank for ranks 1 through 5 and zero for misses. The full-snapshot script takes the top six passages, deduplicates IDs and scores the first five distinct units. Filters restrict source category as specified in the cases. The comparable pool contains the Constitution, Consumer Protection Act, Labour Act, Right to Information Act, Immigration Rules and compulsory/free education rules. The six-document test ranks only the first passage of each of 669 sections, applies a category filter and uses exact dot product with normalized vectors. Its plain BM25 arm does not use the application's separate heading reranker. Dense and lexical lists truncate at 30 before fusion. The cloud index, agent rewrites and answer generation were not used in this comparison.
-
-**Interpretation.** Fusion helped candidate coverage without improving first place over dense retrieval. Example failure “Where can a buyer seek damages for a defective product?” put the target fourth in both dense and fused retrieval. The 30 development prompts contain close title matches and were used for tuning. The second set has only 12 manually authored paraphrases. It is neither an independent legal benchmark nor a measure of national coverage. Some questions have several defensible references. A target ID is a retrieval target, not an authoritative legal conclusion.
-
-**Ragas 0.4.4.** [Recorded audit](../eval/quotes.json) used the actual top-ranked unit's first 180 characters as an extractive baseline, not a generated answer. Ten of 12 questions produced a snippet. Ragas ExactMatch on first-source IDs gave 0.25 across all 12. StringPresence and QuotedSpansAlignment were 1.00 on the ten snippets. The deliberately fabricated control scored 0.00. This high quote score is expected by construction. It says nothing about whether the passage supports the user's requested conclusion. No Gemma faithfulness, relevance or hallucination score is claimed.
-
-## Executed QA
-
-| Area | Outcome | Scope |
-| --- | --- | --- |
-| Corpus | Pass | SHA-256 verified, 696 documents, 33,455 units, 41,217 passages, FTS5 integrity, chunk overlap, navigation checks |
-| PHP and LangGraph | Pass | 45 assertions with native routing and the same suite with LangChain 1.7.1, LangGraph 1.3.6. Provider traffic stubbed for graph branch tests |
-| Local embedding endpoint | Prior run | Real google/embeddinggemma-2 text encoder, 768 values via PHP HTTP client, 308- and 669-candidate runs |
-| Public HTTP API | Pass | Search, categories, article detail, contents, invalid JSON shape, length, method, ID, unsupported article and 429 |
-| MySQL-compatible data model | Pass on MariaDB 11.8.9 | Schema creation, two-account access isolation, unauthenticated denial, CSRF, login, wrong password, logout, memory, draft and note edits, task date validation, completion, clear, deletion, admin grants and expiry reset |
-| Usage and encryption | Pass | Quota exhaustion, randomized encryption, cross-account decryption rejection |
-| Public browser | Pass | Headless Chromium at 1280, 390 and 360 pixels. English/Nepali examples, reading citations, law filter, opening contents, responsive width |
-| Workspace browser | Pass | Desktop login, create matter, source chat, source reader, six draft templates, wording check, RTF and text download, draft save, memory save, rank scoring, 375 px mobile menu |
-| Google embeddings and Pinecone | Pass | Two temporary runs, 29 documents per run, category filtering and verified cleanup |
-| Generation | 0/12 answered | See provider results above |
-| Local Apache HTTPS | Pass | Apache 2.4.72, PHP 8.4.29, private path blocking, headers, Secure / HttpOnly / SameSite cookies and live article lookup against the local corpus |
-| Throttling under contention | Pass | 8 PHP workers made 48 attempts. 10 admitted and 38 limited |
-| Metrics and replay | Pass | Published numbers regenerated from actual result IDs. Negative controls for bad quotes and invalid references |
-| Other providers | Partial | Groq and OpenRouter request adapters and fallback simulated. No live account verification |
-| Semantic judge | Partial | Ragas Faithfulness and ContextRelevance objects instantiated. Requires live responses and a separately selected judge |
-| Environment | Pending | Target cPanel account, production TLS and PHP limits, physical phones, visual print/PDF inspection, load and restore drills, security and legal review |
-
-## Runbook
-
-Use a clean development copy with PHP 8.2+, Python 3.12 and no live user records. Never run destructive test fixtures against production. The workspace tests create fake accounts and require a database ending in _test. Import database.sql first and export DB_HOST, DB_PORT, DB_NAME, DB_USER and DB_PASSWORD for the test database.
+The packaged build contains both SQLite files. For a fresh Git checkout first follow the [build guide](CPANEL.md). Run on a staging copy without real customer data.
 
 ```sh
 php bin/setup.php
+php bin/check.php
+php tests/test.php
 python3 tests/test_chunks.py
 python3 tests/metrics_test.py
+python3 tests/retrieval.py
 python3 tests/concurrency.py
-php tests/test.php
 python3 tests/api_test.py
-GRAPH_PYTHON="$PWD/.venv-graph/bin/python" php tests/test.php
-php tests/quota.php
-python3 tests/workspace.py
-# Install Python Playwright and Chromium on the test machine
+php eval/local.php
+python3 eval/publish.py
 python3 -m pip install playwright
 python3 -m playwright install chromium
 python3 tests/ui.py
-UI_TEST=1 python3 tests/workspace.py
-php eval/benchmark.php
-php eval/benchmark.php --challenge
-# With the local EmbeddingGemma endpoint configured
-php eval/benchmark.php --embeddinggemma
-php eval/compare.php
-python3 -m venv .venv-eval
-.venv-eval/bin/pip install -r eval/requirements.txt
-.venv-eval/bin/python eval/ragas_eval.py
+python3 tests/research_ui.py
 ```
 
-## Additional live tests
+The local application suite passed 77 PHP checks, chunk and metric checks, the public API contract and three local retrieval sets. Eight workers made 48 concurrent quota attempts and exactly ten succeeded against a limit of ten. Browser checks passed on simulated desktop, tablet and phone widths, including a session with local storage blocked.
 
-Use test keys and public challenge examples only. These commands consume external provider quota. Keep all results in var until reviewed. The PHP tool reads .env or process settings. For the Python judge, inject GEMINI_API_KEY and JUDGE_MODEL as environment variables via a secret manager. Choose a supported structured-output judge different from the generator when possible. The adapter uses Google's [OpenAI-compatible endpoint](https://ai.google.dev/gemini-api/docs/openai).
+The [CI workflow](../.github/workflows/tests.yml) also creates a clean MySQL schema and exercises quotas, accounts, matter isolation, history deletion, draft handling, admin workflows and responsive screens. It checks the optional LangGraph route and compares regenerated results with the committed report. Use its green run for the exact release commit as the acceptance check. The public browser tests exercise search, unit navigation, language switching, bookmarks, mobile layout, privacy and evaluation pages. These checks do not cover every browser, law or question.
+
+For a new measured service run, dispatch the [manual workflow](../.github/workflows/preflight.yml) on trusted main with the diagnostic option off. This consumes external quotas. Save the public step log containing START, READY, PROBE, RESULT and CLEAN lines. Then run the following on a workstation in a separate Python environment.
 
 ```sh
-php bin/live.php --confirm-temporary-write
-# After all passages have been indexed
-php eval/benchmark.php --pinecone
-php eval/live.php --allow-provider-calls
-python3 eval/report.py var/live.json
-.venv-eval/bin/python eval/ragas_eval.py --input var/live.json
-.venv-eval/bin/python eval/judge.py --allow-judge-calls > var/semantic.json
+python3 -m pip install -r eval/requirements.txt
+# Recalculate all four published runs offline
+python3 eval/verify.py
+# Separately score a new live preflight log
+python3 eval/record.py var/public-run.log RUN_ID YYYY-MM-DD
 ```
 
-Inspect status, provider, steps, citations and mode for every row. Record abstentions, rate limits and vector outages separately. The semantic judge reports counts alongside averages. Missing or failed judgments must not be presented as passes. Never publish user chat logs.
+Replace RUN_ID with the numeric Actions run ID. Examine var/candidate-scores.json and var/candidate-run.json. Review every claim and failure before publishing updated results. Do not upload customer prompts or secrets.
 
-## Reviewer worksheet
+## Before releasing on a domain
 
-For every evaluated response, independently label source correctness, entailment of each claim, missing exceptions, outdated amendments, Nepali clarity and appropriate abstention. A critical contradiction, unsupported deadline, invented authority or ungrounded recommendation blocks release for that workflow. Preserve disagreements for adjudication and report uncertainty with sample size. See [Ragas faithfulness](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/) and [quoted spans](https://docs.ragas.io/en/stable/quoted_spans_metric/).
+Verify the exact host with tests/host.py, private file boundaries, HTTPS cookies, redirects, quotas, backups and restore. Confirm dataset redistribution and current amendments. Set an invite code and operator contact. Test provider terms and privacy handling with counsel. Budget and index the complete corpus in a fresh versioned namespace, then separately measure held-out retrieval and load before enabling cloud search. Follow [deployment and rollback](CPANEL.md).

@@ -6,8 +6,12 @@
 <meta name="description" content="Search Nepal's Constitution, acts and regulations in Nepali or English. Inspect exact passages and open Ministry source documents.">
 <link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/app.css"><script src="assets/app.js" defer></script>
 </head>
-<body>
+<body class="portal">
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="savedIcon" viewBox="0 0 24 24"><path d="M6 4Q6 3 7 3H17Q18 3 18 4V21L12 17 6 21Z"/></symbol>
+<symbol id="scale" viewBox="0 0 24 24"><path d="M12 2v19M6 21h12M3 6l9-2 9 2M5 6l-4 9h8l-4-9M19 6l-4 9h8l-4-9M1 15q4 5 8 0m6 0q4 5 8 0"/></symbol>
+<symbol id="case" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M8 7V3h8v4M2 12q10 4 20 0M12 13v3"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></symbol>
 <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
 <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></symbol>
 <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
@@ -16,24 +20,28 @@
 </svg>
 <header><div class="bar">
 <a class="wordmark" href="./"><img src="assets/mark.svg" width="39" height="39" alt="">NyayaRAG</a>
-<nav><button id="home" class="active"><svg><use href="#search"/></svg><span data-t="research"></span></button><button id="browse"><svg><use href="#book"/></svg><span data-t="library"></span></button></nav>
-<div class="tools"><a class="deskLink" href="desk.html" data-t="workspace"></a><button id="lang">EN</button><button id="help" aria-label="About NyayaRAG"><svg><use href="#info"/></svg></button></div></div></header>
+<nav><button id="home" class="active"><svg><use href="#search"/></svg><span data-t="research"></span></button><button id="browse"><svg><use href="#book"/></svg><span data-t="library"></span></button><button id="saved"><svg><use href="#savedIcon"/></svg><span data-t="saved"></span></button></nav>
+<div class="tools"><button id="lang">EN</button><a class="deskLink" href="desk.html" data-t="workspace"></a><button id="help" aria-label="About NyayaRAG"><svg><use href="#info"/></svg></button></div></div></header>
 <main>
 <section id="research">
-<div class="hero"><div><small data-t="kicker"></small><h1 data-t="title"></h1><p data-t="sub"></p></div><img src="assets/court.svg" alt=""></div>
+<div class="hero"><div><small data-t="kicker"></small><h1 data-t="title"></h1><p data-t="sub"></p></div><img src="assets/himalaya.svg" alt=""></div>
 <form id="form">
-<textarea required maxlength="600" id="question" rows="3"></textarea>
+<div class="prompt"><svg><use href="#search"/></svg>
+<textarea required maxlength="600" id="question" rows="2"></textarea><kbd>/</kbd></div>
 <div class="actions"><label><svg><use href="#book"/></svg><select id="category"></select></label>
 <label id="aibox" hidden><input id="online" type="checkbox"><span data-t="ai"></span></label>
 <button class="primary" type="submit" id="submit"><span data-t="go"></span><svg><use href="#arrow"/></svg></button></div>
 </form>
 <p id="privacy" hidden></p>
-<section id="examples"><h2 data-t="examples"></h2><div id="cards"></div></section>
+<section id="examples"><h2 data-t="examples"></h2><div id="cards"></div>
+<div class="shelf"><h2 data-t="quick"></h2><button id="viewAll" data-t="viewAll"></button></div>
+<div id="shortcuts"></div></section>
 <div id="results" aria-live="polite"></div>
 </section>
 <section id="library" hidden><small data-t="kicker"></small><h1 data-t="library"></h1><input id="filter" type="search"><div id="laws"></div></section>
+<section id="bookmarks" hidden><small data-t="storage"></small><h1 data-t="saved"></h1><div id="savedList"></div></section>
 <p id="error" role="alert"></p>
 </main>
-<footer><div><span id="stats"></span><button id="about" data-t="notice"></button></div><div><span>© Chhatramani Yadav</span><a href="https://huggingface.co/datasets/chhatramani/Nepal_Existing_Laws_Corpus_Structured" target="_blank" rel="noopener noreferrer">Hugging Face ↗</a></div></footer>
+<footer><div><span id="stats"></span><a href="privacy.html" data-t="privacyLabel"></a><a href="evaluation.html" data-t="evaluation"></a><button id="about" data-t="notice"></button></div><div><span>© Chhatramani Yadav</span><a href="https://huggingface.co/datasets/chhatramani/Nepal_Existing_Laws_Corpus_Structured" target="_blank" rel="noopener noreferrer">Hugging Face ↗</a></div></footer>
 <dialog id="reader"><div class="cap"><b id="caption"></b><button id="close" aria-label="Close">×</button></div><div id="detail"></div></dialog>
 </body></html>

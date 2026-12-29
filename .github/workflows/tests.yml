@@ -7,10 +7,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Install runtime
@@ -25,6 +25,7 @@ jobs:
           php bin/setup.php
           python tests/test_chunks.py
           python bin/corpus.py
+          python bin/accelerate.py
           find src public bin tests eval -name '*.php' -print0 | xargs -0 -n1 php -l
           node --check public/assets/app.js
           node --check public/assets/desk.js
@@ -32,6 +33,9 @@ jobs:
           GRAPH_PYTHON="$(command -v python)" php tests/test.php
           python tests/api_test.py
           python tests/metrics_test.py
+          python tests/retrieval.py
+          python eval/publish.py
+          git diff --exit-code -- public/evaluation.html
           python tests/concurrency.py
           python eval/replay.py
           python eval/replay.py --diagnostic --out var/diagnostic.json
@@ -58,4 +62,5 @@ jobs:
           python -m playwright install --with-deps chromium
           php tests/quota.php
           python tests/ui.py
+          python tests/research_ui.py
           python tests/workspace.py

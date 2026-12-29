@@ -75,9 +75,13 @@ function workspace(PDO $db,array $u,array $in): array {
     }
     if ($op==='create') {
         $name=field($in,'title',120);
+        $db->beginTransaction();
+        rows($db,'SELECT id FROM users WHERE id=? FOR UPDATE',[$owner]);
         guard(count(rows($db,'SELECT id FROM matters WHERE owner=?',[$owner]))<($u['pro']?100:5),'matter_limit',409);
         executeSql($db,'INSERT INTO matters(owner,title,memory) VALUES(?,?,?)',[$owner,encryptField($owner,$name),encryptField($owner,'')]);
-        return ['id'=>(int)$db->lastInsertId()];
+        $id=(int)$db->lastInsertId();
+        $db->commit();
+        return compact('id');
     }
     if ($op==='upgrade') {
         executeSql($db,'UPDATE users SET requested=1 WHERE id=?',[$owner]);
@@ -99,8 +103,8 @@ function workspace(PDO $db,array $u,array $in): array {
         $reports=[];
         foreach (['lexical','dense','challenge-lexical','comparison','quotes'] as $key)
             $reports[$key]=json_decode(file_get_contents(ROOT.'/eval/'.$key.'.json'),true);
-        if (is_file(ROOT.'/eval/hosted.json')) {
-            $reports['hosted']=json_decode(file_get_contents(ROOT.'/eval/hosted.json'),true,flags:JSON_THROW_ON_ERROR);
+        if (is_file(ROOT.'/eval/v3/live-scores.json')) {
+            $reports['hosted']=json_decode(file_get_contents(ROOT.'/eval/v3/live-scores.json'),true,flags:JSON_THROW_ON_ERROR);
         }
         return $reports;
     }

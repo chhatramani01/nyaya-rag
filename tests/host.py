@@ -38,9 +38,9 @@ def check(path, codes=(200,), obj=None):
             return res.headers, json.loads(res.read())
         return res.headers, res.read()
 
-for path in ('/.env', '/database.sql', '/src/init.php', '/var/corpus.sqlite', '/.htaccess', '/.git/config', '/eval/run.json', '/assets/'):
+for path in ('/.env', '/database.sql', '/src/init.php', '/var/corpus.sqlite', '/var/retrieval.sqlite', '/.htaccess', '/.git/config', '/eval/run.json', '/assets/'):
     check(path, (403, 404))
-for path in ('/', '/desk.html', '/assets/desk.js', '/assets/inter.woff2', '/assets/notosansdevanagari.woff2'):
+for path in ('/', '/desk.html','/privacy.html','/evaluation.html', '/assets/desk.js', '/assets/inter.woff2', '/assets/notosansdevanagari.woff2'):
     headers, body = check(path)
     assert body
     if path.endswith('.woff2'):

@@ -2,7 +2,7 @@
 
 ## 1. Prepare a private site
 
-Use a dedicated HTTPS subdomain with a custom document root. The account needs PHP 8.2 or newer, PDO MySQL, PDO SQLite with SQLite 3.35+ and FTS5, curl, mbstring, sessions, sodium, local file locks, MySQL 8 or compatible MariaDB, and space for the 208 MiB index, database, backups and ZIP extraction. For a pilot allow at least 1 GiB of free disk, 192 MiB PHP memory and a 40 second request window. Confirm outbound HTTPS to each selected service. Provider limits vary. Use a private test subdomain or cPanel Directory Privacy.
+Use a dedicated HTTPS subdomain with a custom document root. The account needs PHP 8.2 or newer, PDO MySQL, PDO SQLite with SQLite 3.35+ and FTS5, curl, mbstring, sessions, sodium, local file locks, MySQL 8 or compatible MariaDB, and space for the 208 MiB snapshot and 30 MiB retrieval index, database, backups and ZIP extraction. For a pilot allow at least 1 GiB of free disk, 192 MiB PHP memory and a 40 second request window. Confirm outbound HTTPS to each selected service. Provider limits vary. Use a private test subdomain or cPanel Directory Privacy.
 
 1. Upload the ZIP to your account home outside public_html. Extract it. Enable **Show Hidden Files**. Use a layout like /home/USER/nyaya-rag/ with public, src, docs, var and bin beneath it.
 2. Point the subdomain document root **only** to /home/USER/nyaya-rag/public. Never put the full archive, .env, private code, SQLite files, source JSON, tests or backups under a reachable URL. If your plan forces public_html, put only the contents of public in that subdomain's directory and update both API entry points to require the absolute private path to src/init.php. Keep assets beside index.html. Apache must allow the directives in public/.htaccess. If Options is disallowed, disable directory listing in cPanel and remove only the Options line.
@@ -15,14 +15,22 @@ Use a dedicated HTTPS subdomain with a custom document root. The account needs P
 ```sh
 cd /home/USER/nyaya-rag
 php bin/setup.php
+# Configure .env and MySQL, then run this read-only check
+php bin/check.php
 php tests/test.php
 # Replace the example with your verified operator address after registering.
 php bin/admin.php operator@example.org
 ```
 
-A source checkout needs a separate corpus build. Run python3 bin/corpus.py on a workstation and place the output at var/corpus.sqlite. The private ZIP includes it. No Python, daemon or Composer is needed for the default web path.
+A source checkout needs a separate corpus build. Run `python3 bin/corpus.py` then `python3 bin/accelerate.py` on a workstation. Deploy var/corpus.sqlite and var/retrieval.sqlite together. The private ZIP includes both. No Python, daemon or Composer is needed for the default web path.
 
 ## 2. Configure providers deliberately
+
+**Recommended initial launch.** Leave PUBLIC_AI=0, VECTOR_MODE=off and PROVIDERS empty. Public visitors can still use both languages, article links, bookmarks and the complete local law search without spending API quota. Use a private invitation code to restrict signup. Do not launch the workspace until your privacy notice, data retention rules, operator contact, incident procedures and account recovery process are ready. Protect the admin account at the hosting layer. The included privacy page describes product behavior and needs operator-specific review.
+
+For an internal evaluation with all three approved processors set PROVIDERS=groq,openrouter,google. Keep AGENT_REWRITE=1 and REVIEW_CLAIMS=1. The Google-first order remains supported. For a standalone public research site with no workspace database, PUBLIC_AI=1 explicitly permits anonymous online requests. Do not enable anonymous generation without abuse controls, quota alerts and independent legal review. A configured API_TOKEN similarly opts an API-only deployment into online capability for bearer clients. GitHub secrets cannot automatically reach cPanel.
+
+Do not skip running the independent host checks and comparing corpus hashes before switching the document root. Preserve the existing APP_SECRET on upgrades. No new tables are required for 0.2 upgrades. Deploy both databases, code, assets and reports together. Check that the privacy and evaluation links open, then test real PHP timeouts with non-sensitive trial prompts.
 
 | Setting | Use |
 | --- | --- |
@@ -40,7 +48,7 @@ Never use real client data during provider testing. Review Google, Groq and Open
 
 Set PROVIDERS=google,groq or PROVIDERS=google,openrouter and supply the matching keys on the host. Set PROVIDERS=google,groq,openrouter only if you approve disclosure to both alternate services. Google has one retry by default on 408, 500, 502, 503 and 504 responses. GOOGLE_RETRIES accepts 0 through 2. The request budget can skip retries. A quota error goes to the next provider immediately. The default Groq model is openai/gpt-oss-20b and OpenRouter uses openrouter/free. Confirm available models in each provider console. Costs and free quotas depend on the account. Provider failover cannot replace Google's embedding endpoint. If embeddings are unavailable the search reports a lexical fallback.
 
-If the generator supplies an unsupported statement or the reviewer votes against it, the answer stays suppressed. If review service transport fails, the next provider must regenerate and review from scratch. Requests in the live benchmark allow more time than a shared hosting web request. Both web endpoints use AI_TIMEOUT_SECONDS=22 by default, with a range of 5–90 seconds. For hosts with a confirmed request window of at least 60 seconds, try 45 for a private trial. The browser allows an additional 10–12 seconds for network overhead. Host and proxy deadlines take precedence. Longer timeouts occupy PHP workers and cannot resolve an upstream outage. The preflight allows 85 seconds per case to diagnose slow providers. The Gemma 4 adapter uses minimal thinking. When there are additional providers left, each attempt gets a share of the remaining time up to 8.5 seconds. This also limits a stalled Groq attempt before OpenRouter. Keep the provider list limited to services you actually configure. Repeat latency tests after deployment.
+When the PHP guard flags a statement or the reviewer votes against it, the answer stays suppressed. The checks can miss errors. If review service transport fails, the next provider must regenerate and review from scratch. The 0.3 live benchmark and both web endpoints use AI_TIMEOUT_SECONDS=22 by default, with a range of 5–90 seconds. For hosts with a confirmed request window of at least 60 seconds, try 45 for a private trial. The browser allows an additional 10–12 seconds for network overhead. Host and proxy deadlines take precedence. Longer timeouts occupy PHP workers and cannot resolve an upstream outage. The Gemma 4 adapter uses minimal thinking. When there are additional providers left, each attempt gets a share of the remaining time up to 8.5 seconds. This also limits a stalled Groq attempt before OpenRouter. Keep the provider list limited to services you actually configure. Repeat latency tests after deployment.
 
 ## 3. Optional EmbeddingGemma 2 service
 
@@ -61,7 +69,7 @@ Use an authenticated TLS reverse proxy with request limits and IP filtering for 
 
 Use the **nyaya-rag** Pinecone document index. For a new installation choose one dense vector field named **embedding**, cosine distance and **768 dimensions**, with no integrated model. The PHP API version is 2026-10. Each document includes _id, embedding, category and uid. The category and uid fields are filterable metadata. Previous vector API checkpoints will not be reused. Use a project-scoped key with write/query/delete permissions for indexing and tests. Supply the exact index host to PINECONE_HOST, not the console URL or the index name. Use read-only query credentials on the serving host when possible. An admin access token for creating keys is unnecessary.
 
-1. The isolated GitHub preflight reads GEMINI_API_KEY, PINECONE_API_KEY and PINECONE_HOST from repository Actions secrets. Dispatch it manually. It uses the 12 public challenge questions, a temporary subset of Gemini Embedding 2 vectors, one education probe, model calls and cleanup. Available GitHub secrets select the fallback providers. Only dispatch from trusted main. Leave the diagnostic box clear to test the full agent. Checking it disables rewriting and self-review for that benchmark job only. Exact quotation checks are always required. The transcript contains public benchmark outputs. Never insert customer prompts into the benchmark. It does not test the whole application.
+1. The isolated GitHub preflight reads GEMINI_API_KEY, PINECONE_API_KEY and PINECONE_HOST from repository Actions secrets. Dispatch it manually. It uses the 12 public challenge questions, a temporary subset of Gemini Embedding 2 vectors, an education probe on each configured provider, model calls and verified cleanup. Generation order is Groq, OpenRouter, Google. This test measures availability and is green when retrieval and cleanup succeed and at least one answer is accepted. Review the actual coverage before deciding on deployment. Available GitHub secrets select the fallback providers. Only dispatch from trusted main. Leave the diagnostic box clear to test the full agent. Checking it disables rewriting and self-review for that benchmark job only. Exact quotation checks are always required. The transcript contains public benchmark outputs. Never insert customer prompts into the benchmark. It does not test the whole application.
 2. With real keys configured privately, run the PHP live test below for your chosen embedding mode. It writes two records into a random check namespace, polls for consistency, validates a quoted answer and requests deletion. If terminated early inspect the dedicated index for check namespaces. Each retry consumes quota.
 3. Review costs before bulk ingestion. The index has 41,217 passages. Run a small batch. Repeating the command resumes the cursor stored in var/state.sqlite on that indexing machine. Choose a pacing interval in milliseconds that fits your quota. An identical ID replaces its own record. Never reset a cursor unless you intend to reprocess records.
 4. Finish the whole snapshot with a scheduled CLI command or workstation. Keep serving traffic on the old index until verification. Use the exact same model, namespace prefix and snapshot on both machines. A partial index can return misleading hits. Never mix embedding spaces even when dimensions agree.
@@ -95,7 +103,7 @@ Use a workstation with Python 3.11+ for the following optional check. Run this o
 python tests/host.py https://YOUR-TEST-SUBDOMAIN
 ```
 
-To build your own ZIP, use a clean source checkout outside your server. Run `python bin/corpus.py`, then `python bin/release.py ../NyayaRAG-local.zip`. Only Git-tracked files and the checked snapshot are packaged. Keep custom configuration private.
+To build your own ZIP, use a clean source checkout outside your server. Run `python bin/corpus.py`, `python bin/accelerate.py`, then `python bin/release.py ../NyayaRAG-local.zip`. Only Git-tracked files and the two indexes are packaged. Keep custom configuration private.
 
 ## 7. Operations
 

@@ -10,7 +10,7 @@ if n != audit['questions'] or metrics['answered'] != audit['answered']:
 
 print('## NyayaRAG · public challenge')
 print()
-print('This test seeds a temporary vector pool with targets and distractors. '
+print('This test uses a small temporary vector pool drawn from local candidates and two probe passages. '
       'It uses the full local keyword index. A matched quotation does not establish legal accuracy.')
 print()
 print('| Measure | Result |')

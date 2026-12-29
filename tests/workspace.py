@@ -72,6 +72,14 @@ try:
     assert not a.call('boot')['user']['pro']
     assert a.call('evaluation')['comparison']['candidates']==669
     a.call('delete',matter=m);a.call('open',404,matter=m)
+    c=Client()
+    c.login('signup')
+    c.call('create',title='Temporary account')
+    c.call('erase_account',401,password='invalid')
+    c.call('erase_account',password=c.pwd)
+    assert c.call('boot')['user'] is None
+    c.call('login',401,email=c.email,password=c.pwd)
+    b.call('erase_account',403,password=b.pwd)
     print('MySQL, authorization, CSRF, memory, chat, notes, dates, drafts, subscription and evaluation checks passed')
     if os.getenv('UI_TEST'):
         from playwright.sync_api import sync_playwright
@@ -116,8 +124,8 @@ try:
             click('Memory');page.fill('.work textarea','Public test');page.check('.work input');click('Save settings')
             page.wait_for_selector('.compose textarea')
             click('RAG evaluation');page.wait_for_selector('table')
-            if Path('eval/hosted.json').exists():
-                measured=json.loads(Path('eval/hosted.json').read_text())
+            if Path('eval/v3/live-scores.json').exists():
+                measured=json.loads(Path('eval/v3/live-scores.json').read_text())
                 expected=measured['cases'][0]['expected']
                 assert str(measured['documents'])+' temporary passages' in page.inner_text('.work')
                 assert 'MRR@5 '+format(measured['mrr5'],'.3f') in page.inner_text('.work')

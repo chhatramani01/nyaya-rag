@@ -1,0 +1,14 @@
+[
+ ["Which article protects senior citizens?", "constitution", "constitution-000:section-41"],
+ ["महिलाको हक कहाँ उल्लेख छ?", "constitution", "constitution-000:section-38"],
+ ["Where is social security protected?", "constitution", "constitution-000:section-43"],
+ ["संविधानमा भाषासँगै संस्कृतिबारे के छ?", "constitution", "constitution-000:section-32"],
+ ["श्रमिकको तलबबाट रकम कट्टा गर्न पाइन्छ?", "act", "act-312:section-38"],
+ ["What does Nepal’s labour law say about weekly days off?", "act", "act-312:section-40"],
+ ["कर्मचारीको वार्षिक तलब वृद्धि सम्बन्धी प्रावधान कुन हो?", "act", "act-312:section-36"],
+ ["खरिद गरेको सामान फिर्ता दिन पाइन्छ?", "act", "act-033:section-14"],
+ ["What are the seller's obligations under consumer law?", "act", "act-033:section-11"],
+ ["भिसाको म्याद थप्न कहाँ निवेदन दिने?", "rules", "rules-004:section-27"],
+ ["Is there a business visa?", "rules", "rules-004:section-9"],
+ ["नेपाल प्रवेश गर्दा कागजात देखाउनुपर्छ?", "rules", "rules-004:section-18"]
+]

@@ -1,0 +1,716 @@
+[
+  {
+    "case": 0,
+    "ms": 939,
+    "attempts": [
+      {
+        "provider": "groq",
+        "code": 200
+      }
+    ],
+    "sources": [
+      {
+        "uid": "act-359:section-3",
+        "id": 22567
+      },
+      {
+        "uid": "act-327:section-10ख",
+        "id": 20807
+      },
+      {
+        "uid": "act-127:section-12",
+        "id": 7914
+      },
+      {
+        "uid": "act-359:section-27",
+        "id": 22592
+      },
+      {
+        "uid": "act-354:section-15",
+        "id": 22325
+      },
+      {
+        "uid": "act-359:section-7",
+        "id": 22572
+      }
+    ],
+    "status": "unverified",
+    "claims": [],
+    "provider": "groq",
+    "steps": [
+      "retrieve",
+      "answer"
+    ],
+    "mode": "hybrid",
+    "retrieval_ms": 467.3,
+    "engine": "PHP",
+    "timings": {
+      "embed": 287,
+      "pinecone": 172,
+      "llm": 471
+    }
+  },
+  {
+    "case": 1,
+    "ms": 677,
+    "attempts": [
+      {
+        "provider": "groq",
+        "code": 200
+      }
+    ],
+    "sources": [
+      {
+        "uid": "act-359:section-7",
+        "id": 22571
+      },
+      {
+        "uid": "act-359:section-7",
+        "id": 22572
+      },
+      {
+        "uid": "act-359:section-27",
+        "id": 22592
+      },
+      {
+        "uid": "act-359:section-3",
+        "id": 22567
+      },
+      {
+        "uid": "act-359:section-8",
+        "id": 22573
+      },
+      {
+        "uid": "act-327:section-10ख",
+        "id": 20807
+      }
+    ],
+    "status": "unverified",
+    "claims": [],
+    "provider": "groq",
+    "steps": [
+      "retrieve",
+      "expand",
+      "answer"
+    ],
+    "mode": "hybrid",
+    "retrieval_ms": 311.2,
+    "engine": "PHP",
+    "timings": {
+      "embed": 219,
+      "pinecone": 84,
+      "llm": 365
+    }
+  },
+  {
+    "case": 2,
+    "ms": 1118,
+    "attempts": [
+      {
+        "provider": "groq",
+        "code": 200
+      },
+      {
+        "provider": "groq",
+        "code": 200
+      }
+    ],
+    "sources": [
+      {
+        "uid": "act-359:section-8",
+        "id": 22573
+      },
+      {
+        "uid": "act-359:section-27",
+        "id": 22592
+      },
+      {
+        "uid": "act-024:section-48",
+        "id": 2452
+      },
+      {
+        "uid": "act-359:section-3",
+        "id": 22567
+      },
+      {
+        "uid": "act-359:section-7",
+        "id": 22571
+      },
+      {
+        "uid": "act-359:section-7",
+        "id": 22572
+      }
+    ],
+    "status": "answered",
+    "claims": [
+      {
+        "text": "सूचना माग गर्दा निवेदकले तोकिएको दस्तुर सम्बन्धित निकायमा बुझाउनु पर्नेछ, र दस्तुर तोक्दा सूचना उपलब्ध गराउँदा लाग्ने वास्तविक लागतको आधारमा तोकिनेछ।",
+        "source": 1,
+        "quote": "(२) उपदफा (१) बमोजिम दस्तुर तोक्दा सूचना उपलब्ध गराउँदा लाग्ने वास्तविक लागतको आधारमा तोकिनेछ ।"
+      }
+    ],
+    "provider": "groq",
+    "steps": [
+      "retrieve",
+      "answer"
+    ],
+    "mode": "hybrid",
+    "retrieval_ms": 459.2,
+    "engine": "PHP",
+    "timings": {
+      "embed": 341,
+      "pinecone": 111,
+      "llm": 657
+    }
+  },
+  {
+    "case": 3,
+    "ms": 908,
+    "attempts": [
+      {
+        "provider": "groq",
+        "code": 200
+      },
+      {
+        "provider": "groq",
+        "code": 200
+      }
+    ],
+    "sources": [
+      {
+        "uid": "act-312:section-28",
+        "id": 19975
+      },
+      {
+        "uid": "act-312:section-17",
+        "id": 19963
+      },
+      {
+        "uid": "act-184:section-9",
+        "id": 10766
+      },
+      {
+        "uid": "act-312:section-30",
+        "id": 19977
+      },
+      {
+        "uid": "act-312:section-29",
+        "id": 19976
+      },
+      {
+        "uid": "act-312:section-19",
+        "id": 19965
+      }
+    ],
+    "status": "answered",
+    "claims": [
+      {
+        "text": "कर्मचारीलाई प्रतिदिन आठ घण्टा भन्दा बढी काममा लगाउन पाइँदैन।",
+        "source": 1,
+        "quote": "(१) रोजगारदाताले श्रमिकलाई प्रतिदिन आठ घण्टा र एक हप्तामा अठ्चालीस घण्टाभन्दा बढी समय हुने गरी काममा लगाउन पाइने छैन ।"
+      },
+      {
+        "text": "प्रशिक्षार्थीलाई पनि प्रतिदिन आठ घण्टा र साप्ताहिक रूपमा अठ्चालीस घण्टाभन्दा बढी काममा लगाउन सकिँदैन।",
+        "source": 2,
+        "quote": "(१) दफा १६ मा जुनसुकै कुरा लेखिएको भए तापनि यस परिच्छेद बमोजिम प्रशिक्षार्थीलाई काममा लगाउँदा दैनिक आठ घण्टा र साप्ताहिक रूपमा अठ्चालीस घण्टाभन्दा बढी समय काममा लगाउन हुँदैन ।"
+      }
+    ],
+    "provider": "groq",
+    "steps": [
+      "retrieve",
+      "answer"
+    ],
+    "mode": "hybrid",
+    "retrieval_ms": 247.8,
+    "engine": "PHP",
+    "timings": {
+      "embed": 214,
+      "pinecone": 25,
+      "llm": 658
+    }
+  },
+  {
+    "case": 4,
+    "ms": 812,
+    "attempts": [
+      {
+        "provider": "groq",
+        "code": 200
+      }
+    ],
+    "sources": [
+      {
+        "uid": "act-312:section-29",
+        "id": 19976
+      },
+      {
+        "uid": "act-312:section-30",
+        "id": 19977
+      },
+      {
+        "uid": "act-312:section-28",
+        "id": 19975
+      },
+      {
+        "uid": "act-312:section-17",
+        "id": 19963
+      },
+      {
+        "uid": "act-312:section-145",
+        "id": 20105
+      },
+      {
+        "uid": "act-312:section-61",
+        "id": 20009
+      }
+    ],
+    "status": "unverified",
+    "claims": [],
+    "provider": "groq",
+    "steps": [
+      "retrieve",
+      "answer"
+    ],
+    "mode": "hybrid",
+    "retrieval_ms": 344.8,
+    "engine": "PHP",
+    "timings": {
+      "embed": 209,
+      "pinecone": 127,
+      "llm": 466
+    }
+  },
+  {
+    "case": 5,
+    "ms": 1313,
+    "attempts": [
+      {
+        "provider": "groq",
+        "code": 200
+      },
+      {
+        "provider": "groq",
+        "code": 200
+      }
+    ],
+    "sources": [
+      {
+        "uid": "act-033:section-50",
+        "id": 3242
+      },
+      {
+        "uid": "act-033:section-3",
+        "id": 3187
+      },
+      {
+        "uid": "act-290:section-38",
+        "id": 18909
+      },
+      {
+        "uid": "act-224:section-561",
+        "id": 15538
+      },
+      {
+        "uid": "act-033:section-4",
+        "id": 3189
+      },
+      {
+        "uid": "act-199:section-59",
+        "id": 11834
+      }
+    ],
+    "status": "answered",
+    "claims": [
+      {
+        "text": "उपभोक्ताले दोषपूर्ण उत्पादनको कारणले भएको हानि वा नोक्सानीको क्षतिपूर्ति दाबी अदालतमा गर्न सक्नेछन्।",
+        "source": 1,
+        "quote": "सोही व्यक्तिबाट क्षतिपूर्ति भराई पाउन अदालत समक्ष त्यसरी हानि, नोक्सानी पुगेको मितिले छ महिनाभित्र उजुरी गर्न सक्नेछ ।"
+      },
+      {
+        "text": "उपभोक्तालाई गुणस्तरीय वस्तु वा सेवा प्राप्त गर्ने अधिकार छ, जसमा दोषपूर्ण उत्पादनबाट भएको हानि विरुद्ध क्षतिपूर्ति पाउने अधिकार पनि समावेश छ।",
+        "source": 2,
+        "quote": "(छ) वस्तु वा सेवाको प्रयोगबाट भएको हानि, नोक्सानी विरुद्ध क्षतिपूर्ति पाउने अधिकार,"
+      }
+    ],
+    "provider": "groq",
+    "steps": [
+      "retrieve",
+      "answer"
+    ],
+    "mode": "hybrid",
+    "retrieval_ms": 436.4,
+    "engine": "PHP",
+    "timings": {
+      "embed": 277,
+      "pinecone": 152,
+      "llm": 875
+    }
+  },
+  {
+    "case": 6,
+    "ms": 1077,
+    "attempts": [
+      {
+        "provider": "groq",
+        "code": 200
+      },
+      {
+        "provider": "groq",
+        "code": 200
+      }
+    ],
+    "sources": [
+      {
+        "uid": "rules-004:section-10",
+        "id": 23585
+      },
+      {
+        "uid": "rules-004:section-12",
+        "id": 23588
+      },
+      {
+        "uid": "rules-004:section-12",
+        "id": 23589
+      },
+      {
+        "uid": "rules-004:section-10क",
+        "id": 23586
+      },
+      {
+        "uid": "rules-004:section-11",
+        "id": 23587
+      },
+      {
+        "uid": "rules-004:section-7",
+        "id": 23579
+      }
+    ],
+    "status": "answered",
+    "claims": [
+      {
+        "text": "नेपालबाट अर्को मुलुक जानको लागि हवाई टिकटसहित रात बिताउने वा आकस्मिक रूपमा नेपाल विमानस्थलमा अवतरण गर्ने विदेशीलाई एक दिनको अन्तरिम (ट्रान्जिट) भिसा दिइनेछ।",
+        "source": 1,
+        "quote": "(१) नपालको विमानस्थल भई कुन अर्को मुलुक जान गरी हवाई टिकटसहित ेैे रात विताउने गरी नेपालमा प्रवेश गरेका विदेशीलाई वा कुनै कारणवश आकस्मिक रुपमा नेपालको विमानस्थलमा अवतरण गरेको बायुयानमा यात्रा गरिरहेको विदेशीलाई एक दिनका लागि अन्तरिम भिसा दिइनेछ ।"
+      }
+    ],
+    "provider": "groq",
+    "steps": [
+      "retrieve",
+      "answer"
+    ],
+    "mode": "hybrid",
+    "retrieval_ms": 399,
+    "engine": "PHP",
+    "timings": {
+      "embed": 256,
+      "pinecone": 136,
+      "llm": 676
+    }
+  },
+  {
+    "case": 7,
+    "ms": 1344,
+    "attempts": [
+      {
+        "provider": "groq",
+        "code": 200
+      },
+      {
+        "provider": "groq",
+        "code": 200
+      }
+    ],
+    "sources": [
+      {
+        "uid": "rules-004:section-7",
+        "id": 23579
+      },
+      {
+        "uid": "rules-004:section-7",
+        "id": 23580
+      },
+      {
+        "uid": "rules-004:section-11",
+        "id": 23587
+      },
+      {
+        "uid": "rules-004:section-10क",
+        "id": 23586
+      },
+      {
+        "uid": "rules-004:section-12",
+        "id": 23588
+      },
+      {
+        "uid": "rules-004:section-12",
+        "id": 23589
+      }
+    ],
+    "status": "answered",
+    "claims": [
+      {
+        "text": "विदेशीलाई नेपालमा अध्ययन गर्न नेपाल सरकारको स्वीकृति प्राप्त गरी अध्ययन भिसा लिनुपर्छ।",
+        "source": 1,
+        "quote": "(१) नेपाल सरकारको स्वीकृति प्राप्त गरी नेपालको कुनै शिक्षण संस्थामा अध्ययन, अध्यापन वा अनुसन्धान गर्न आउने विदेशीहरू, तिनका परिवारलाई अध्ययन भिसा दिइने छ ।"
+      },
+      {
+        "text": "अध्ययन भिसा प्राप्त गर्नको लागि वार्षिक न्यूनतम दुई हजार अमेरिकी डलर वा सो बराबरको नेपाली मुद्रा खर्च गर्न सक्ने आधिकारिक स्रोतको प्रमाण र वैदेशिक मुद्रा रसीद आवश्यक हुन्छ।",
+        "source": 1,
+        "quote": "(संवत्२०८१ साल चैत मसान्तसम्म भएका संशोधन मिलाइएको) हजार अमेरिकी डलर वा सो बराबरको नेपाली मुद्रा र निजका परिवारको हकमा वार्षिक न्यूनतम दुई हजार अमेरिकी डलर वा सो वरावरको नेपाली मुद्रा खर्च गर्न सक्ने आधिकारिक स्रोत वा सो वरावरको वैदेशिक मुद्राको सटही रसिद वा सो बराबरको नेपाली मुद्रा स्थानीय वैंकमा मौज्दात रहेको कागजात पेश गरेको आधारमा मात्र अध्ययन भिसा दिइनेछ ।"
+      },
+      {
+        "text": "अध्ययन भिसा एक वर्षको लागि दिइन्छ, र यदि आवश्यक परेमा अध्ययन तथा अनुसन्धान प्रगति विवरणको आधारमा म्याद थप गर्न सकिन्छ।",
+        "source": 1,
+        "quote": "(३) अध्ययन भिसा एक पटकमा एक वर्षको लागि दिइनेछ ।"
+      }
+    ],
+    "provider": "groq",
+    "steps": [
+      "retrieve",
+      "expand",
+      "answer"
+    ],
+    "mode": "hybrid",
+    "retrieval_ms": 466,
+    "engine": "PHP",
+    "timings": {
+      "embed": 281,
+      "pinecone": 177,
+      "llm": 875
+    }
+  },
+  {
+    "case": 8,
+    "ms": 786,
+    "attempts": [
+      {
+        "provider": "groq",
+        "code": 200
+      }
+    ],
+    "sources": [
+      {
+        "uid": "rules-006:section-5",
+        "id": 23702
+      },
+      {
+        "uid": "rules-225:section-145क",
+        "id": 36233
+      },
+      {
+        "uid": "rules-225:section-26क",
+        "id": 36072
+      },
+      {
+        "uid": "rules-225:section-47क",
+        "id": 36097
+      },
+      {
+        "uid": "rules-225:section-7",
+        "id": 36019
+      },
+      {
+        "uid": "rules-225:section-145क",
+        "id": 36234
+      }
+    ],
+    "status": "unverified",
+    "claims": [],
+    "provider": "groq",
+    "steps": [
+      "retrieve",
+      "answer"
+    ],
+    "mode": "hybrid",
+    "retrieval_ms": 539.9,
+    "engine": "PHP",
+    "timings": {
+      "embed": 368,
+      "pinecone": 165,
+      "llm": 245
+    }
+  },
+  {
+    "case": 9,
+    "ms": 1667,
+    "attempts": [
+      {
+        "provider": "groq",
+        "code": 200
+      },
+      {
+        "provider": "groq",
+        "code": 200
+      }
+    ],
+    "sources": [
+      {
+        "uid": "constitution-000:section-24",
+        "id": 31
+      },
+      {
+        "uid": "constitution-000:section-18",
+        "id": 24
+      },
+      {
+        "uid": "constitution-000:section-17",
+        "id": 23
+      },
+      {
+        "uid": "constitution-000:section-17",
+        "id": 21
+      },
+      {
+        "uid": "constitution-000:section-31",
+        "id": 38
+      },
+      {
+        "uid": "constitution-000:section-51",
+        "id": 59
+      }
+    ],
+    "status": "answered",
+    "claims": [
+      {
+        "text": "राज्यले कुनै पनि व्यक्तिलाई उत्पत्ति, जात, जाति वा शारीरिक अवस्थाको आधारमा भेदभाव गर्न सक्दैन।",
+        "source": 1,
+        "quote": "(१) कुनै पनि व्यक्तिलाई निजको उत्पत्ति, जात, जाति, समुदाय, पेशा, व्यवसाय वा शारीरिक अवस्थाको आधारमा कुनै पनि निजी तथा सार्वजनिक स्थानमा कुनै प्रकारको छुवाछूत वा भेदभाव गरिने छैन ।"
+      },
+      {
+        "text": "राज्यले नागरिकहरूका बीच उत्पत्ति, धर्म, वर्ण, जात, जाति, लिंग, आर्थिक अवस्था, भाषा, क्षेत्र, वैचारिक आस्था वा यस्तै अन्य आधारमा भेदभाव गर्ने छैन।",
+        "source": 2,
+        "quote": "(२) सामान्य कानूनको प्रयोगमा उत्पत्ति, धर्म, वर्ण, जात, जाति, लिंग, शारीरिक अवस्था, अपांगता, स्वास्थ्य स्थिति, वैवाहिक स्थिति, गर्भावस्था, आर्थिक अवस्था, भाषा वा क्षेत्र, वैचारिक आस्था वा यस्तै अन्य कुनै आधारमा भेदभाव गरिने छैन ।"
+      }
+    ],
+    "provider": "groq",
+    "steps": [
+      "retrieve",
+      "answer"
+    ],
+    "mode": "hybrid",
+    "retrieval_ms": 388.7,
+    "engine": "PHP",
+    "timings": {
+      "embed": 293,
+      "pinecone": 91,
+      "llm": 1276
+    }
+  },
+  {
+    "case": 10,
+    "ms": 686,
+    "attempts": [
+      {
+        "provider": "groq",
+        "code": 200
+      }
+    ],
+    "sources": [
+      {
+        "uid": "constitution-000:section-28",
+        "id": 35
+      },
+      {
+        "uid": "constitution-000:section-167",
+        "id": 202
+      },
+      {
+        "uid": "constitution-000:section-71",
+        "id": 92
+      },
+      {
+        "uid": "constitution-000:section-17",
+        "id": 23
+      },
+      {
+        "uid": "constitution-000:section-172",
+        "id": 208
+      },
+      {
+        "uid": "constitution-000:section-31",
+        "id": 38
+      }
+    ],
+    "status": "unverified",
+    "claims": [],
+    "provider": "groq",
+    "steps": [
+      "retrieve",
+      "answer"
+    ],
+    "mode": "hybrid",
+    "retrieval_ms": 419,
+    "engine": "PHP",
+    "timings": {
+      "embed": 244,
+      "pinecone": 170,
+      "llm": 266
+    }
+  },
+  {
+    "case": 11,
+    "ms": 989,
+    "attempts": [
+      {
+        "provider": "groq",
+        "code": 200
+      },
+      {
+        "provider": "groq",
+        "code": 200
+      }
+    ],
+    "sources": [
+      {
+        "uid": "constitution-000:section-30",
+        "id": 37
+      },
+      {
+        "uid": "constitution-000:section-21",
+        "id": 28
+      },
+      {
+        "uid": "constitution-000:section-22",
+        "id": 29
+      },
+      {
+        "uid": "constitution-000:section-24",
+        "id": 31
+      },
+      {
+        "uid": "constitution-000:section-273",
+        "id": 338
+      },
+      {
+        "uid": "constitution-000:section-39",
+        "id": 46
+      }
+    ],
+    "status": "answered",
+    "claims": [
+      {
+        "text": "प्रदूषणबाट पीडितले कानून बमोजिम क्षतिपूर्ति पाउन सक्छन्।",
+        "source": 1,
+        "quote": "(२) वातावरणीय प्रदूषण वा ह्रासबाट हुने क्षतिबापत पीडितलाई प्रदूषकबाट कानून बमोजिम क्षतिपूर्ति पाउने हक हुुनेछ ।"
+      },
+      {
+        "text": "अपराध पीडितको रूपमा पनि क्षतिपूर्ति पाउने हक छ।",
+        "source": 2,
+        "quote": "(२) अपराध पीडितलाई कानून बमोजिम सामाजिक पुनःस्थापना र क्षतिपूर्ति सहितको न्याय पाउने हक हुनेछ ।"
+      }
+    ],
+    "provider": "groq",
+    "steps": [
+      "retrieve",
+      "answer"
+    ],
+    "mode": "hybrid",
+    "retrieval_ms": 473.7,
+    "engine": "PHP",
+    "timings": {
+      "embed": 361,
+      "pinecone": 108,
+      "llm": 513
+    }
+  }
+]

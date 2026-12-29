@@ -18,6 +18,7 @@ p=subprocess.Popen(['php','-S',f'127.0.0.1:{port}','-t','public'],env=env,stderr
 try:
     time.sleep(.4)
     call(None,405)
+    call({'question':'Article 31','online':True},401)
     assert call({'op':'info'})['timeout']==45
     assert call({'op':'info'})['snapshot']['docs']==696
     assert len(call({'op':'laws'})['laws'])==696

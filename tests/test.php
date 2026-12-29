@@ -21,6 +21,11 @@ putenv('AI_TIMEOUT_SECONDS=500'); check(webBudget()===90,'web timeout upper boun
 putenv('AI_TIMEOUT_SECONDS=invalid'); check(webBudget()===22,'web timeout invalid fallback');
 putenv('AI_TIMEOUT_SECONDS');
 $db=corpus();
+$fixture=[['passage'=>'पहिलो वाक्य यहाँ छ । अर्को वाक्य यहाँ छ ।']];
+$c=['text'=>'Statement','source'=>1,'span'=>2];
+check(validateClaims(json(['claims'=>[$c]]),$fixture)[0]['quote']==='अर्को वाक्य यहाँ छ ।','hydrate selected span');
+foreach([0,3,'2',null] as $bad)check(validateClaims(json(['claims'=>[['span'=>$bad]+$c]]),$fixture)===[],'reject invalid span');
+check(validateClaims(json(['claims'=>[['quote'=>'fabricated quote']+$c]]),$fixture)===[],'reject span conflict');
 $fake=new Stub();
 putenv('PROVIDERS=google,groq,openrouter');
 putenv('VECTOR_MODE=off');
@@ -48,6 +53,8 @@ check($fake->generate('openrouter','test')==='test' && $fake->requests[2][1]['mo
 putenv('VECTOR_MODE=gemini');
 $vec=array_fill(0,768,.04);
 $fake->queue=[['embedding'=>['values'=>$vec]],['matches'=>[['_id'=>'c'.$r['sources'][0]['id'],'uid'=>$r['sources'][0]['uid']],['_id'=>'stale']]]];
+check(retrieve($db,$fake,'Article 31','',true)['mode']==='exact' && count($fake->queue)===2,'skip remote vector for article');
+putenv('EXACT_LOOKUP=0');
 $hybrid=retrieve($db,$fake,'Article 31','',true);
 check($hybrid['mode']==='hybrid' && count($hybrid['sources'])===1,'hybrid RRF deduplication');
 check($fake->requests[4][1]['filter']['category']['$eq']==='constitution','namespace filter');
@@ -131,3 +138,38 @@ putenv('VECTOR_MODE=off');
 $result=ask($db,$unavailable,'Article 31','constitution','ne',true);
 check($result['status']==='provider_unavailable' && !$result['claims']
     && $result['sources'][0]['uid']==='constitution-000:section-31','show primary source if all providers fail');
+
+foreach([
+ ['निकायले शुल्क तोक्छ।','लागतका आधारमा दस्तुर तोकिनेछ ।'],
+ ['अदालतमा ९० दिनभित्र निवेदन दिन सकिन्छ।','एक महिनाभित्र निवेदन दिन सकिनेछ ।'],
+ ['व्यक्तिगत विवरण गोप्य हुन्छ।','कानून बमोजिम बाहेक गोपनीयता कायम हुन्छ ।'],
+ ['धारा ९९ अनुसार हक छ।','प्रत्येक नागरिकलाई यो अधिकार हुन्छ ।'],
+ ['सबै शुल्क निषेध छन्।','देहायका शीर्षकमा शुल्क लिन हुँदैन:-']
+] as [$t,$span]){
+    check(riskInSummary($t,$span),'reject unsupported authority, number, qualification or list');
+    $candidate=['source'=>1,'text'=>$t,'span'=>1];
+    check(validateClaims(json(['claims'=>[$candidate]]),[['passage'=>$span]])===[],'reject unsafe summary during span validation');
+}
+check(!riskInSummary('कानून बमोजिम बाहेक गोपनीयता कायम हुन्छ।','कानून बमोजिम बाहेक गोपनीयता कायम हुन्छ ।'),'retain exceptions');
+
+// Re-run captured responses through the same validator used for live requests.
+$rejected=[];
+foreach(json_decode(file_get_contents(ROOT.'/eval/v3/interim-run.json'),true) as $item){
+    $sources=[];
+    foreach($item['sources'] as $ref){
+        $sources[]=rows($db,'SELECT passage FROM chunks WHERE id=? AND uid=?',[$ref['id'],$ref['uid']])[0];
+    }
+    if(!validateClaims(json(['claims'=>$item['claims']]),$sources))$rejected[]=$item['case']+1;
+}
+check($rejected===[1,2,5,8,9,11],'replay earlier model failures through integrated validator');
+$accepted=0;
+foreach(json_decode(file_get_contents(ROOT.'/eval/v3/live-run.json'),true) as $item){
+    $sources=[];
+    foreach($item['sources'] as $ref){
+        $sources[]=rows($db,'SELECT passage FROM chunks WHERE id=? AND uid=?',[$ref['id'],$ref['uid']])[0];
+    }
+    $claims=validateClaims(json(['claims'=>$item['claims']]),$sources);
+    check($claims===$item['claims'] && (bool)$claims===($item['status']==='answered'),'final live case '.($item['case']+1).' matches integrated checks');
+    $accepted+=(int)(bool)$claims;
+}
+check($accepted===json_decode(file_get_contents(ROOT.'/eval/v3/live-scores.json'),true)['answered'],'final coverage matches release scores');

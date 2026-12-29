@@ -1,0 +1,735 @@
+{
+    "cases": {
+        "n": 30,
+        "hit1": 30,
+        "hit5": 30,
+        "mrr5": 1,
+        "p50": 1.027,
+        "p95": 3.947,
+        "rows": [
+            {
+                "q": "Article 17",
+                "cat": "",
+                "gold": "constitution-000:section-17",
+                "ids": [
+                    "constitution-000:section-17"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "नेपालको संविधान धारा ३१",
+                "cat": "",
+                "gold": "constitution-000:section-31",
+                "ids": [
+                    "constitution-000:section-31"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "धारा २८ गोपनीयता",
+                "cat": "",
+                "gold": "constitution-000:section-28",
+                "ids": [
+                    "constitution-000:section-28"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "उपभोक्ता संरक्षण ऐन दफा ३",
+                "cat": "",
+                "gold": "act-033:section-3",
+                "ids": [
+                    "act-033:section-3",
+                    "act-249:section-3",
+                    "act-013:section-3",
+                    "act-253:section-3",
+                    "act-205:section-3",
+                    "act-075:section-3"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "श्रम ऐन दफा ४५",
+                "cat": "",
+                "gold": "act-312:section-45",
+                "ids": [
+                    "act-312:section-45"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "अध्यागमन नियमावली नियम ६",
+                "cat": "",
+                "gold": "rules-004:section-6",
+                "ids": [
+                    "rules-004:section-6"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "समानताको हक",
+                "cat": "constitution",
+                "gold": "constitution-000:section-18",
+                "ids": [
+                    "constitution-000:section-18",
+                    "constitution-000:section-50",
+                    "constitution-000:section-51",
+                    "constitution-000:section-267",
+                    "constitution-000:section-253"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "स्वच्छ वातावरणको हक",
+                "cat": "constitution",
+                "gold": "constitution-000:section-30",
+                "ids": [
+                    "constitution-000:section-30",
+                    "constitution-000:schedule-5",
+                    "constitution-000:section-20",
+                    "constitution-000:section-35",
+                    "constitution-000:section-51"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "गोपनीयताको हक",
+                "cat": "constitution",
+                "gold": "constitution-000:section-28",
+                "ids": [
+                    "constitution-000:section-28",
+                    "constitution-000:section-167",
+                    "constitution-000:section-71",
+                    "constitution-000:section-172",
+                    "constitution-000:section-80",
+                    "constitution-000:section-17"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "सूचनाको हक",
+                "cat": "constitution",
+                "gold": "constitution-000:section-27",
+                "ids": [
+                    "constitution-000:section-27",
+                    "constitution-000:section-51",
+                    "constitution-000:section-249",
+                    "constitution-000:section-103",
+                    "constitution-000:section-187"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "आवासको हक",
+                "cat": "constitution",
+                "gold": "constitution-000:section-37",
+                "ids": [
+                    "constitution-000:section-37",
+                    "constitution-000:section-28",
+                    "constitution-000:section-42",
+                    "constitution-000:section-249",
+                    "constitution-000:section-25"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "शिक्षा सम्बन्धी हक",
+                "cat": "constitution",
+                "gold": "constitution-000:section-31",
+                "ids": [
+                    "constitution-000:section-31",
+                    "constitution-000:section-42",
+                    "constitution-000:section-38",
+                    "constitution-000:schedule-9",
+                    "constitution-000:section-39",
+                    "constitution-000:schedule-6"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "Right to education",
+                "cat": "constitution",
+                "gold": "constitution-000:section-31",
+                "ids": [
+                    "constitution-000:section-31",
+                    "constitution-000:section-51",
+                    "constitution-000:section-287",
+                    "constitution-000:section-40",
+                    "constitution-000:section-42"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "Freedom of religion",
+                "cat": "constitution",
+                "gold": "constitution-000:section-26",
+                "ids": [
+                    "constitution-000:section-26",
+                    "constitution-000:section-17",
+                    "constitution-000:section-4",
+                    "constitution-000:section-50",
+                    "constitution-000:preamble"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "What protects privacy?",
+                "cat": "constitution",
+                "gold": "constitution-000:section-28",
+                "ids": [
+                    "constitution-000:section-28",
+                    "constitution-000:section-167",
+                    "constitution-000:section-71",
+                    "constitution-000:section-172",
+                    "constitution-000:section-80",
+                    "constitution-000:section-17"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "Right to equality",
+                "cat": "constitution",
+                "gold": "constitution-000:section-18",
+                "ids": [
+                    "constitution-000:section-18",
+                    "constitution-000:section-50",
+                    "constitution-000:section-51",
+                    "constitution-000:section-267",
+                    "constitution-000:section-253"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "Who has the right to live in a clean environment?",
+                "cat": "constitution",
+                "gold": "constitution-000:section-30",
+                "ids": [
+                    "constitution-000:section-30",
+                    "constitution-000:schedule-5",
+                    "constitution-000:section-20",
+                    "constitution-000:section-35",
+                    "constitution-000:section-51"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "Which provision covers children's rights?",
+                "cat": "constitution",
+                "gold": "constitution-000:section-39",
+                "ids": [
+                    "constitution-000:section-39",
+                    "constitution-000:section-43",
+                    "constitution-000:section-248",
+                    "constitution-000:section-51",
+                    "constitution-000:section-18"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "श्रम ऐन प्रसूति बिदा",
+                "cat": "act",
+                "gold": "act-312:section-45",
+                "ids": [
+                    "act-312:section-45",
+                    "act-170:section-25",
+                    "act-032:section-26",
+                    "act-032:section-27",
+                    "act-170:section-26",
+                    "act-312:section-51"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "श्रम ऐन बिरामी बिदा",
+                "cat": "act",
+                "gold": "act-312:section-44",
+                "ids": [
+                    "act-312:section-44",
+                    "act-170:section-24",
+                    "act-032:section-23",
+                    "act-312:section-51",
+                    "act-312:section-49",
+                    "act-106:section-14-2"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "बाँधा श्रममा लगाउन नहुने",
+                "cat": "act",
+                "gold": "act-312:section-4",
+                "ids": [
+                    "act-312:section-4",
+                    "act-312:section-164",
+                    "act-182:section-31",
+                    "act-312:section-151",
+                    "act-312:section-120",
+                    "act-312:section-105क"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "वंशजको नाताले नेपाली नागरिकता प्राप्ति",
+                "cat": "act",
+                "gold": "act-117:section-3",
+                "ids": [
+                    "act-117:section-3",
+                    "act-117:section-5",
+                    "act-117:section-7क",
+                    "act-117:section-10"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "पारिवारिक गोपनीयता",
+                "cat": "act",
+                "gold": "act-306:section-4",
+                "ids": [
+                    "act-306:section-4",
+                    "act-306:section-15",
+                    "act-306:section-12",
+                    "act-306:section-19",
+                    "act-306:section-3",
+                    "act-306:section-7"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "सूचनाको हक सम्बन्धी ऐन सार्वजनिक निकायको दायित्व",
+                "cat": "act",
+                "gold": "act-359:section-4",
+                "ids": [
+                    "act-359:section-4",
+                    "act-359:section-5",
+                    "act-359:section-27",
+                    "act-306:section-25",
+                    "act-296:section-20",
+                    "act-359:section-2"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "Labour Act maternity leave",
+                "cat": "act",
+                "gold": "act-312:section-45",
+                "ids": [
+                    "act-312:section-45",
+                    "act-170:section-25",
+                    "act-032:section-26",
+                    "act-032:section-27",
+                    "act-170:section-26",
+                    "act-312:section-51"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "पर्यटक भिसा",
+                "cat": "rules",
+                "gold": "rules-004:section-6",
+                "ids": [
+                    "rules-004:section-6",
+                    "rules-004:section-8",
+                    "rules-004:section-12",
+                    "rules-004:section-21",
+                    "rules-004:section-24"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "अध्ययन भिसा",
+                "cat": "rules",
+                "gold": "rules-004:section-7",
+                "ids": [
+                    "rules-004:section-7",
+                    "rules-004:section-12",
+                    "rules-004:section-10क",
+                    "rules-004:section-24",
+                    "rules-004:section-31क"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "खाद्य निरीक्षकको नियुक्ति",
+                "cat": "rules",
+                "gold": "rules-049:section-5",
+                "ids": [
+                    "rules-049:section-5",
+                    "rules-049:section-6",
+                    "rules-049:section-7",
+                    "rules-049:section-8",
+                    "rules-049:section-9"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "माध्यमिक तहसम्मको शिक्षामा शुल्क लिन नहुने",
+                "cat": "rules",
+                "gold": "rules-006:section-5",
+                "ids": [
+                    "rules-006:section-5",
+                    "rules-225:section-43",
+                    "rules-225:section-40",
+                    "rules-225:section-42",
+                    "rules-225:section-46",
+                    "rules-225:section-45"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "Immigration study visa",
+                "cat": "rules",
+                "gold": "rules-004:section-7",
+                "ids": [
+                    "rules-004:section-7",
+                    "rules-004:section-12",
+                    "rules-004:section-10क",
+                    "rules-004:section-24",
+                    "rules-004:section-31क"
+                ],
+                "rank": 1
+            }
+        ]
+    },
+    "challenge": {
+        "n": 12,
+        "hit1": 10,
+        "hit5": 12,
+        "mrr5": 0.9166666666666666,
+        "p50": 1.982,
+        "p95": 5.888,
+        "rows": [
+            {
+                "q": "Can a public office withhold sensitive records under the right to information act?",
+                "cat": "act",
+                "gold": "act-359:section-3",
+                "ids": [
+                    "act-359:section-3",
+                    "act-327:section-10ख",
+                    "act-127:section-12",
+                    "act-354:section-15",
+                    "act-090:section-93",
+                    "act-306:section-13"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "सरकारी कार्यालयबाट सूचना माग्ने निवेदन कसरी दिने?",
+                "cat": "act",
+                "gold": "act-359:section-7",
+                "ids": [
+                    "act-359:section-7",
+                    "act-359:section-27",
+                    "act-306:section-28",
+                    "act-354:section-18",
+                    "act-359:section-3"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "मैले सूचना लिँदा तिर्नुपर्ने शुल्क कसले तोक्छ?",
+                "cat": "act",
+                "gold": "act-359:section-8",
+                "ids": [
+                    "act-359:section-8",
+                    "act-024:section-48",
+                    "act-359:section-27",
+                    "act-224:section-441",
+                    "act-024:section-45",
+                    "act-024:section-46"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "कर्मचारीलाई दैनिक कति घण्टा काममा लगाउन पाइन्छ?",
+                "cat": "act",
+                "gold": "act-312:section-28",
+                "ids": [
+                    "act-312:section-17",
+                    "act-312:section-28",
+                    "act-184:section-9",
+                    "act-312:section-19",
+                    "act-312:section-22",
+                    "act-312:section-145"
+                ],
+                "rank": 2
+            },
+            {
+                "q": "श्रमिकलाई थप समय काम गर्न कर लगाउन मिल्छ?",
+                "cat": "act",
+                "gold": "act-312:section-29",
+                "ids": [
+                    "act-312:section-29",
+                    "act-312:section-30",
+                    "act-312:section-28",
+                    "act-312:section-145",
+                    "act-312:section-61",
+                    "act-312:section-86"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "Where can a buyer seek damages for a defective product?",
+                "cat": "act",
+                "gold": "act-033:section-50",
+                "ids": [
+                    "act-033:section-50",
+                    "act-033:section-3",
+                    "act-290:section-38",
+                    "act-224:section-561",
+                    "act-033:section-4",
+                    "act-199:section-59"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "नेपाल हुँदै अर्को मुलुक जान कुन भिसा लिने?",
+                "cat": "rules",
+                "gold": "rules-004:section-10",
+                "ids": [
+                    "rules-004:section-10",
+                    "rules-004:section-12",
+                    "rules-004:section-6",
+                    "rules-004:section-31क",
+                    "rules-004:schedule-3"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "नेपालमा पढ्न आउने विदेशीले कस्तो भिसा लिनुपर्छ?",
+                "cat": "rules",
+                "gold": "rules-004:section-7",
+                "ids": [
+                    "rules-004:section-7",
+                    "rules-004:section-11",
+                    "rules-004:section-10क",
+                    "rules-004:section-31",
+                    "rules-004:section-5",
+                    "rules-004:section-21"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "विद्यालयले माध्यमिक शिक्षाको शुल्क लिन पाउँछ कि पाउँदैन?",
+                "cat": "rules",
+                "gold": "rules-006:section-5",
+                "ids": [
+                    "rules-006:section-5",
+                    "rules-225:section-145क",
+                    "rules-225:section-26क",
+                    "rules-225:section-47क",
+                    "rules-225:section-7"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "Can the state discriminate on the basis of caste?",
+                "cat": "constitution",
+                "gold": "constitution-000:section-18",
+                "ids": [
+                    "constitution-000:section-24",
+                    "constitution-000:section-18",
+                    "constitution-000:section-17",
+                    "constitution-000:section-51",
+                    "constitution-000:section-19"
+                ],
+                "rank": 2
+            },
+            {
+                "q": "मेरो व्यक्तिगत पत्राचार सुरक्षित राख्ने हक छ?",
+                "cat": "constitution",
+                "gold": "constitution-000:section-28",
+                "ids": [
+                    "constitution-000:section-28",
+                    "constitution-000:section-167",
+                    "constitution-000:section-71",
+                    "constitution-000:section-172",
+                    "constitution-000:section-80",
+                    "constitution-000:schedule-1"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "प्रदूषणबाट पीडितले क्षतिपूर्ति पाउन सक्छन्?",
+                "cat": "constitution",
+                "gold": "constitution-000:section-30",
+                "ids": [
+                    "constitution-000:section-30",
+                    "constitution-000:section-21",
+                    "constitution-000:section-22",
+                    "constitution-000:section-273",
+                    "constitution-000:section-24",
+                    "constitution-000:section-39"
+                ],
+                "rank": 1
+            }
+        ]
+    },
+    "transfer": {
+        "n": 12,
+        "hit1": 7,
+        "hit5": 10,
+        "mrr5": 0.6944444444444443,
+        "p50": 1.743,
+        "p95": 4.87,
+        "rows": [
+            {
+                "q": "Which article protects senior citizens?",
+                "cat": "constitution",
+                "gold": "constitution-000:section-41",
+                "ids": [
+                    "constitution-000:section-41",
+                    "constitution-000:section-11",
+                    "constitution-000:section-18",
+                    "constitution-000:section-51",
+                    "constitution-000:schedule-8"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "महिलाको हक कहाँ उल्लेख छ?",
+                "cat": "constitution",
+                "gold": "constitution-000:section-38",
+                "ids": [
+                    "constitution-000:section-253",
+                    "constitution-000:section-252",
+                    "constitution-000:section-38",
+                    "constitution-000:section-254"
+                ],
+                "rank": 3
+            },
+            {
+                "q": "Where is social security protected?",
+                "cat": "constitution",
+                "gold": "constitution-000:section-43",
+                "ids": [
+                    "constitution-000:section-43",
+                    "constitution-000:section-51",
+                    "constitution-000:section-42",
+                    "constitution-000:section-266",
+                    "constitution-000:section-41",
+                    "constitution-000:schedule-7"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "संविधानमा भाषासँगै संस्कृतिबारे के छ?",
+                "cat": "constitution",
+                "gold": "constitution-000:section-32",
+                "ids": [
+                    "constitution-000:section-296",
+                    "constitution-000:section-301",
+                    "constitution-000:section-1",
+                    "constitution-000:section-274",
+                    "constitution-000:section-58"
+                ],
+                "rank": null
+            },
+            {
+                "q": "श्रमिकको तलबबाट रकम कट्टा गर्न पाइन्छ?",
+                "cat": "act",
+                "gold": "act-312:section-38",
+                "ids": [
+                    "act-040:section-12",
+                    "act-312:section-38",
+                    "act-312:section-145",
+                    "act-312:section-61"
+                ],
+                "rank": 2
+            },
+            {
+                "q": "What does Nepal’s labour law say about weekly days off?",
+                "cat": "act",
+                "gold": "act-312:section-40",
+                "ids": [
+                    "act-312:section-40",
+                    "act-312:section-151",
+                    "act-312:section-120",
+                    "act-312:section-105क",
+                    "act-184:section-24",
+                    "act-312:section-23"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "कर्मचारीको वार्षिक तलब वृद्धि सम्बन्धी प्रावधान कुन हो?",
+                "cat": "act",
+                "gold": "act-312:section-36",
+                "ids": [
+                    "act-312:section-36",
+                    "act-315:section-51",
+                    "act-096:section-38",
+                    "act-312:section-66",
+                    "act-312:section-111",
+                    "act-141:section-49"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "खरिद गरेको सामान फिर्ता दिन पाइन्छ?",
+                "cat": "act",
+                "gold": "act-033:section-14",
+                "ids": [
+                    "act-275:section-17",
+                    "act-033:section-14",
+                    "act-290:section-13",
+                    "act-224:section-490",
+                    "act-227:section-23ग",
+                    "act-224:section-667"
+                ],
+                "rank": 2
+            },
+            {
+                "q": "What are the seller's obligations under consumer law?",
+                "cat": "act",
+                "gold": "act-033:section-11",
+                "ids": [
+                    "act-033:section-11",
+                    "act-290:section-22",
+                    "act-033:section-3",
+                    "act-056:section-24",
+                    "act-033:section-22"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "भिसाको म्याद थप्न कहाँ निवेदन दिने?",
+                "cat": "rules",
+                "gold": "rules-004:section-27",
+                "ids": [
+                    "rules-004:section-27",
+                    "rules-004:section-12",
+                    "rules-004:section-10क",
+                    "rules-004:section-4",
+                    "rules-004:section-7"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "Is there a business visa?",
+                "cat": "rules",
+                "gold": "rules-004:section-9",
+                "ids": [
+                    "rules-004:section-9",
+                    "rules-004:section-12",
+                    "rules-004:section-21",
+                    "rules-004:section-6",
+                    "rules-004:section-28"
+                ],
+                "rank": 1
+            },
+            {
+                "q": "नेपाल प्रवेश गर्दा कागजात देखाउनुपर्छ?",
+                "cat": "rules",
+                "gold": "rules-004:section-18",
+                "ids": [
+                    "rules-047:section-23",
+                    "rules-280:section-21",
+                    "rules-152:section-9",
+                    "rules-152:section-8",
+                    "rules-280:section-22",
+                    "rules-226:section-8"
+                ],
+                "rank": null
+            }
+        ]
+    }
+}

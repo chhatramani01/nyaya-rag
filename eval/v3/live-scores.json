@@ -1,0 +1,281 @@
+{
+  "run_id": "52463994439",
+  "date": "2026-12-29",
+  "providers": [
+    "groq",
+    "openrouter",
+    "google"
+  ],
+  "cleanup": "verified",
+  "documents": 35,
+  "probes": [
+    {
+      "name": "google",
+      "ms": 22002,
+      "attempts": [
+        {
+          "provider": "google",
+          "code": 503
+        },
+        {
+          "provider": "google",
+          "code": 408
+        }
+      ],
+      "answer": {
+        "status": "provider_unavailable",
+        "claims": [],
+        "provider": null
+      }
+    },
+    {
+      "name": "openrouter",
+      "ms": 22001,
+      "attempts": [
+        {
+          "provider": "openrouter",
+          "code": 408
+        }
+      ],
+      "answer": {
+        "status": "provider_unavailable",
+        "claims": [],
+        "provider": null
+      }
+    },
+    {
+      "name": "groq",
+      "ms": 416,
+      "attempts": [
+        {
+          "provider": "groq",
+          "code": 200
+        },
+        {
+          "provider": "groq",
+          "code": 200
+        }
+      ],
+      "answer": {
+        "claims": [
+          {
+            "text": "प्रत्येक नागरिकलाई आधारभूत शिक्षामा पहुँचको हक हुनेछ ।",
+            "source": 1,
+            "quote": "(१) प्रत्येक नागरिकलाई आधारभूत शिक्षामा पहुँचको हक हुनेछ ।"
+          }
+        ],
+        "provider": "groq",
+        "status": "answered"
+      }
+    }
+  ],
+  "ragas": {
+    "questions": 12,
+    "answered": 7,
+    "claims": 13,
+    "top_source_exact": 0.9166666666666666,
+    "quoted_span_alignment": 1.0,
+    "exact_quote_presence": 1.0,
+    "negative_control": 0.0,
+    "mode": "live"
+  },
+  "questions": 12,
+  "answered": 7,
+  "claims": 13,
+  "citing_target": 7,
+  "target_share_among_answers": 1.0,
+  "hybrid": 12,
+  "hit1": 0.9166666666666666,
+  "hit5": 1.0,
+  "mrr5": 0.9583333333333334,
+  "ndcg5": 0.9692441461309548,
+  "p95_ms": 1667,
+  "status": {
+    "unverified": 5,
+    "answered": 7
+  },
+  "cases": [
+    {
+      "expected": "act-359:section-3",
+      "first": "act-359:section-3",
+      "rank": 1,
+      "status": "unverified",
+      "provider": "groq",
+      "mode": "hybrid",
+      "ms": 939,
+      "claims": 0,
+      "cites_target": false,
+      "steps": [
+        "retrieve",
+        "answer"
+      ]
+    },
+    {
+      "expected": "act-359:section-7",
+      "first": "act-359:section-7",
+      "rank": 1,
+      "status": "unverified",
+      "provider": "groq",
+      "mode": "hybrid",
+      "ms": 677,
+      "claims": 0,
+      "cites_target": false,
+      "steps": [
+        "retrieve",
+        "expand",
+        "answer"
+      ]
+    },
+    {
+      "expected": "act-359:section-8",
+      "first": "act-359:section-8",
+      "rank": 1,
+      "status": "answered",
+      "provider": "groq",
+      "mode": "hybrid",
+      "ms": 1118,
+      "claims": 1,
+      "cites_target": true,
+      "steps": [
+        "retrieve",
+        "answer"
+      ]
+    },
+    {
+      "expected": "act-312:section-28",
+      "first": "act-312:section-28",
+      "rank": 1,
+      "status": "answered",
+      "provider": "groq",
+      "mode": "hybrid",
+      "ms": 908,
+      "claims": 2,
+      "cites_target": true,
+      "steps": [
+        "retrieve",
+        "answer"
+      ]
+    },
+    {
+      "expected": "act-312:section-29",
+      "first": "act-312:section-29",
+      "rank": 1,
+      "status": "unverified",
+      "provider": "groq",
+      "mode": "hybrid",
+      "ms": 812,
+      "claims": 0,
+      "cites_target": false,
+      "steps": [
+        "retrieve",
+        "answer"
+      ]
+    },
+    {
+      "expected": "act-033:section-50",
+      "first": "act-033:section-50",
+      "rank": 1,
+      "status": "answered",
+      "provider": "groq",
+      "mode": "hybrid",
+      "ms": 1313,
+      "claims": 2,
+      "cites_target": true,
+      "steps": [
+        "retrieve",
+        "answer"
+      ]
+    },
+    {
+      "expected": "rules-004:section-10",
+      "first": "rules-004:section-10",
+      "rank": 1,
+      "status": "answered",
+      "provider": "groq",
+      "mode": "hybrid",
+      "ms": 1077,
+      "claims": 1,
+      "cites_target": true,
+      "steps": [
+        "retrieve",
+        "answer"
+      ]
+    },
+    {
+      "expected": "rules-004:section-7",
+      "first": "rules-004:section-7",
+      "rank": 1,
+      "status": "answered",
+      "provider": "groq",
+      "mode": "hybrid",
+      "ms": 1344,
+      "claims": 3,
+      "cites_target": true,
+      "steps": [
+        "retrieve",
+        "expand",
+        "answer"
+      ]
+    },
+    {
+      "expected": "rules-006:section-5",
+      "first": "rules-006:section-5",
+      "rank": 1,
+      "status": "unverified",
+      "provider": "groq",
+      "mode": "hybrid",
+      "ms": 786,
+      "claims": 0,
+      "cites_target": false,
+      "steps": [
+        "retrieve",
+        "answer"
+      ]
+    },
+    {
+      "expected": "constitution-000:section-18",
+      "first": "constitution-000:section-24",
+      "rank": 2,
+      "status": "answered",
+      "provider": "groq",
+      "mode": "hybrid",
+      "ms": 1667,
+      "claims": 2,
+      "cites_target": true,
+      "steps": [
+        "retrieve",
+        "answer"
+      ]
+    },
+    {
+      "expected": "constitution-000:section-28",
+      "first": "constitution-000:section-28",
+      "rank": 1,
+      "status": "unverified",
+      "provider": "groq",
+      "mode": "hybrid",
+      "ms": 686,
+      "claims": 0,
+      "cites_target": false,
+      "steps": [
+        "retrieve",
+        "answer"
+      ]
+    },
+    {
+      "expected": "constitution-000:section-30",
+      "first": "constitution-000:section-30",
+      "rank": 1,
+      "status": "answered",
+      "provider": "groq",
+      "mode": "hybrid",
+      "ms": 989,
+      "claims": 2,
+      "cites_target": true,
+      "steps": [
+        "retrieve",
+        "answer"
+      ]
+    }
+  ]
+}

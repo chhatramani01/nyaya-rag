@@ -3,7 +3,7 @@
 **A bilingual legal research workspace for Nepal**
 [Chhatramani Yadav](https://chhatramani.com.np/) · [Corpus](https://huggingface.co/datasets/chhatramani/Nepal_Existing_Laws_Corpus_Structured) · [Product brief](docs/PRD.md) · [Deployment](docs/CPANEL.md) · [QA and evaluation](docs/QA.md) · [Architecture](docs/ARCHITECTURE.md) · [API](docs/API.md)
 
-**0.2 · Private pilot.** Public research and authenticated matter management run on PHP and MySQL-compatible hosting. An immutable SQLite FTS5 index covers 696 documents, 33,455 source units and 41,217 overlapping passages from a 20 December 2026 snapshot. Later amendments may be missing. Check each provision against its Ministry source and the Nepal Gazette. Use synthetic cases for the pilot.
+**0.3 · Research preview.** Public research and authenticated matter management run on PHP and MySQL-compatible hosting. An immutable SQLite FTS5 index covers 696 documents, 33,455 source units and 41,217 overlapping passages from a 20 December 2026 snapshot. Later amendments may be missing. Check each provision against its Ministry source and the Nepal Gazette. Use synthetic cases for the pilot.
 
 ![Nepali research page](docs/research.png)
 
@@ -11,7 +11,7 @@
 
 - **Research** — search by Nepali keywords, a provision number or a supported English phrase. Open a result and read the complete text, adjacent units and government source.
 - **Workspace** — create matters, use citation-linked chat, opt into per-matter memory, save drafts, take notes and track dated tasks. Review plan requests as an operator.
-- **Evaluation** — inspect expected sources, run a manual rank check against your chats and reproduce the retrieval study. The included data represent historical runs.
+- **Evaluation** — inspect expected sources, run a manual rank check against your chats and reproduce the retrieval study. Open /evaluation.html for real prompts, model outputs, cited passages and review notes from three runs.
 - **Services** — PHP runs alone by default. Optional LangChain tools and LangGraph route a bounded sequence. An optional EmbeddingGemma 2 service or Google's hosted Gemini Embedding 2 feeds Pinecone. Generation supports Google Gemma 4 31B, Groq and OpenRouter.
 
 ## Quick start
@@ -22,27 +22,30 @@ Use PHP 8.2+ with curl, mbstring, sodium, sessions, PDO MySQL and PDO SQLite wit
 php bin/setup.php
 # Source checkout only
 python3 bin/corpus.py
+python3 bin/accelerate.py
 # Create a blank database and import database.sql with phpMyAdmin or the MySQL CLI.
 # Set DB_NAME, DB_HOST, DB_USER, DB_PASSWORD in .env.
+php bin/check.php
 # For local HTTP only, set COOKIE_SECURE=0. Keep 1 on HTTPS.
 php -S 127.0.0.1:8000 -t public
 ```
 
-Visit the root to search or /desk.html to sign up. Without MySQL, public search still works. Do not expose the project root. Never commit .env, database dumps, session files, client documents or provider keys.
+Visit the root to search or /desk.html to sign up. Search works without MySQL. Leave PUBLIC_AI=0, PROVIDERS empty and VECTOR_MODE=off for local search on the server. Set INVITE_CODE before exposing the workspace. Do not expose the project root. Never commit .env, database dumps, session files, client documents or provider keys.
 
-## Live integration results
+## Retrieval and live evaluation
 
-[Recorded run](https://github.com/chhatramani01/nyaya-rag/actions/runs/52306290118) · [Case scores](eval/hosted.json) · [Reproduce offline](docs/QA.md)
+[Question-level report](public/evaluation.html) · [Scores](eval/v3/live-scores.json) · [Outputs](eval/v3/live-run.json) · [QA and reproducibility](docs/QA.md)
 
-The PHP adapter uses the Pinecone 2026-10 document API with a dense field named `embedding`. It checks write counts, filters by category and verifies each source ID against the local snapshot. Google Gemma 4 31B gets one bounded retry on transient errors. A configured Groq or OpenRouter provider can take over on service failure. A rejected claim stays rejected.
+| Live run · 12 questions each | First | Top 5 | MRR@5 | Accepted | Cited target | Median | p95 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [0.2 · Dec 28](https://github.com/chhatramani01/nyaya-rag/actions/runs/52306290118/attempts/2) | 7 | 12 | 0.764 | 3 | 3 | 28.44 s | 70.42 s |
+| [0.3 · initial](https://github.com/chhatramani01/nyaya-rag/actions/runs/52313998687) | 11 | 12 | 0.958 | 12 | 12 | 1.26 s | 1.69 s |
+| [0.3 · prompt update](https://github.com/chhatramani01/nyaya-rag/actions/runs/52463136249) | 11 | 12 | 0.958 | 12 | 12 | 1.38 s | 1.69 s |
+| [0.3 · stricter checks · Dec 29](https://github.com/chhatramani01/nyaya-rag/actions/runs/52463994439) | 11 | 12 | 0.958 | 7 | 7 | 0.96 s | 1.67 s |
 
-| Public questions | Hybrid | Hit@1 | Hit@5 | MRR@5 | Accepted answers | Cited target |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 12 | 12/12 | 5/12 | 12/12 | 0.625 | 0/12 | 0/12 |
+The revised lexical index raised local top-five hits from 5 to 12 on the 12 paraphrases. Local p95 fell from 70.98 to 5.89 ms. A second set of 12 related questions improved from 4 to 10 top-five hits. Timings exclude the network.
 
-Both runs used the complete local keyword index and a temporary pool of 29 vectors seeded with known targets and distractors. Both verified cleanup. All 12 requests ended with a provider outage before an answer could be verified. Keep online generation disabled until a repeat run succeeds. The runner had no Groq or OpenRouter key. Both alternate routes passed simulated transport tests only.
-
-A separate [diagnostic](docs/QA.md#separate-generation-diagnostic) accepted 1/12 responses with exact quotation checks while query rewriting and model self-review were disabled. It is excluded from the full pipeline figures.
+Live runs used the complete local corpus with small temporary Pinecone pools of 29 or 35 passages. All four verified cleanup. Groq ran first in the revised tests, followed by OpenRouter and Google on service failures. Earlier outputs missed important conditions even with exact quotations. The last run applies stricter checks before accepting a response. The tests do not measure legal accuracy or full-index cloud recall. Keep generation in a supervised trial.
 
 ## Earlier local retrieval comparison
 
@@ -64,7 +67,8 @@ python3 tests/api_test.py
 python3 tests/test_chunks.py
 python3 tests/metrics_test.py
 python3 tests/concurrency.py
-python3 eval/replay.py
+python3 eval/publish.py
+php eval/local.php
 php eval/benchmark.php
 php eval/benchmark.php --challenge
 ```

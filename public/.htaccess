@@ -9,3 +9,7 @@ DirectoryIndex index.html
  Header always set X-Frame-Options DENY
  Header always set Content-Security-Policy "default-src 'self'; base-uri 'none'; frame-ancestors 'none'; object-src 'none'; form-action 'self'"
 </IfModule>
+<IfModule mod_headers.c>
+ Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+ Header always set Cross-Origin-Opener-Policy "same-origin"
+</IfModule>

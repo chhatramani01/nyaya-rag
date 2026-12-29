@@ -1,0 +1,40 @@
+body{display:block}
+main{width:min(1060px,91%);padding-top:34px}
+header>.bar{display:flex;justify-content:space-between;width:min(1060px,91%)}
+header a{text-decoration:none}
+.intro{border-radius:19px;padding:38px;background:#142442 url(himalaya.svg) right center / auto 100% no-repeat;color:#fff}
+.intro small{color:#f9cb84}
+.intro p{color:#e4eaf6;max-width:55%;margin:0}
+.intro h1{font-size:clamp(32px,4vw,48px);letter-spacing:-1px;max-width:63%}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
+.metrics section{background:white;padding:21px;border:1px solid var(--edge);border-radius:13px}
+.metrics b{display:block;font:500 32px Georgia,serif}
+.metrics span,.rank{font-size:13px;color:#526687}
+h2{font-size:22px;margin:34px 0 14px;letter-spacing:-.35px}
+.scrolltable{overflow:auto;border-radius:14px;border:1px solid var(--edge);background:white}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;white-space:nowrap}
+td,th{padding:12px 14px;border-bottom:1px solid var(--edge);font-variant-numeric:tabular-nums}
+th{background:#ecf0f8;color:#455574;font-size:12px;font-weight:650}
+tr:last-child td{border:0}
+details{margin:9px 0;background:white;border-radius:14px;border:1px solid var(--edge);padding:0 20px 0}
+summary{padding:16px 0;cursor:pointer;display:flex;align-items:center;gap:12px;font-weight:550;line-height:1.7}
+summary:after{content:'+';font-size:20px;margin-left:auto}
+details[open]>summary:after{content:'−'}
+summary .key{color:#74859f;font-size:12px}
+.flag{background:#fff0d7;color:#8a4d18;font-size:12px;padding:3px 9px;border-radius:7px;white-space:nowrap}
+.ok{color:#185844;background:#e0f2ec}
+article{padding:10px 0 16px;border-top:1px solid var(--edge);overflow-wrap:anywhere}
+article b{font-size:14px}
+article p{color:var(--ink);font-size:16px;line-height:1.85}
+article p.comment,.callout{padding:12px 16px;font-size:14px;border-radius:8px;color:#75512f;background:#fcf0df}
+article a{font-size:13px}
+blockquote{white-space:pre-line}
+.rank{margin:6px 0 14px;overflow-wrap:anywhere}
+section p a{display:inline}
+@media(max-width:800px){.metrics{grid-template-columns:1fr 1fr}.intro{background:#142442;padding:23px}.intro h1,.intro p{max-width:none}.metrics section{padding:14px}.metrics b{font-size:26px}details{padding:0 13px}summary{flex-wrap:wrap;gap:7px}summary strong{width:100%;order:3;font-weight:550}h2{font-size:19px}.bar .wordmark{font-size:22px}.bar a:last-child{font-size:13px}}
+@media print{summary:after{display:none}details::details-content{content-visibility:visible}article{break-inside:avoid}.intro,.intro p,.intro small{background:none;color:black}.scrolltable{overflow:visible}td,th{padding:4px}}
+.comparison{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:14px;margin-bottom:15px}
+.comparison section{padding:19px;background:white;border:1px solid var(--edge);border-radius:14px}
+.comparison label{display:grid;grid-template-columns:2em 1fr 3.2em;align-items:center;gap:1em;font-size:14px;color:#435877;margin-top:.75em;font-variant-numeric:tabular-nums}
+.comparison progress{width:100%;accent-color:#92a3b8;height:14px}
+.comparison label:last-child progress{accent-color:#245997}

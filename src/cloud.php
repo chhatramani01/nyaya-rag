@@ -5,6 +5,7 @@ class ServiceFailure extends RuntimeException {}
 class Cloud {
     /** Only provider names and status codes. Never store credentials or prompt text. */
     public array $attempts=[];
+    public array $timings=[];
     private array $unavailable=[];
     private int $callLimit=25000;
     public function __construct(private float $deadline=INF) {}
@@ -19,7 +20,11 @@ class Cloud {
             CURLOPT_POSTFIELDS=>json($payload), CURLOPT_FOLLOWLOCATION=>false, CURLOPT_SSL_VERIFYPEER=>true,
             CURLOPT_SSL_VERIFYHOST=>2,
         ]);
+        $start=hrtime(true);
         $body = curl_exec($ch);
+        $stage=str_contains($url,':embedContent')||str_ends_with($url,'/embed')?'embed':
+            (str_contains($url,'.pinecone.io/')?'pinecone':'llm');
+        $this->timings[$stage]=($this->timings[$stage]??0)+(int)round((hrtime(true)-$start)/1e6);
         $status = curl_getinfo($ch,CURLINFO_RESPONSE_CODE);
         if ($body===false && curl_errno($ch)===CURLE_OPERATION_TIMEDOUT)
             throw new ServiceFailure('Provider timeout',408);
@@ -88,8 +93,16 @@ class Cloud {
             'groq'=>['https://api.groq.com/openai/v1/chat/completions',cfg('GROQ_MODEL','openai/gpt-oss-20b'),'GROQ_API_KEY'],
             'openrouter'=>['https://openrouter.ai/api/v1/chat/completions',cfg('OPENROUTER_MODEL','openrouter/free'),'OPENROUTER_API_KEY'],
         };
-        $reply = $this->post($url,['Authorization: Bearer '.$this->key($key)],
-            ['model'=>$model,'messages'=>[['role'=>'user','content'=>$prompt]],'temperature'=>0.1,'max_tokens'=>2300]);
+        $data=['model'=>$model,'messages'=>[['role'=>'user','content'=>$prompt]],'temperature'=>0.1,'max_tokens'=>1400];
+        if ($name==='groq' && str_starts_with($model,'openai/gpt-oss-')) {
+            $data['reasoning_effort']='low';
+            $data['response_format']=['type'=>'json_object'];
+        }
+        if($name==='openrouter' && $model==='openrouter/free') {
+            $data['response_format']=['type'=>'json_object'];
+            $data['reasoning']=['effort'=>'low'];
+        }
+        $reply=$this->post($url,['Authorization: Bearer '.$this->key($key)],$data);
         return (string)($reply['choices'][0]['message']['content'] ?? '');
     }
     public function embed(array $texts): array {

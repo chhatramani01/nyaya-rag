@@ -657,7 +657,7 @@ jobs:
                   if (!is_int($n)||!isset($sources[$n-1])||!is_string($text)||trim($text)===''
                       ||mb_strlen($text)>700||preg_match('/\[\d+\]|https?:\/\//i',$text)
                       ||!is_string($quote)||mb_strlen(trim($quote))<12||mb_strlen($quote)>500||
-                      !str_contains($sources[$n-1]['passage'],$quote)) return [];
+                      !str_contains($sources[$n-1]['passage'],$quote)||riskInSummary($text,$quote)) return [];
                   $verified[]=['text'=>$text,'source'=>$n,'quote'=>$quote];
               }
               return $verified;
@@ -678,7 +678,9 @@ jobs:
           For irrelevant, ambiguous, missing or insufficient evidence return {"claims":[]}. Otherwise output ONLY
           one JSON object with up to three short claims. Answer the precise question in $language.
           Each claim must cite its source number and the single span number that supports it, both integers.
-          Use the exact scope of the quoted sentence, including any required approval, reasons and exceptions.
+          For Nepali summaries preserve key words such as बाहेक, कारण, स्वीकृति and समय when present.
+          Include all relevant limits, public/private scope, reasons, necessary approval and exceptions.
+          Never cite a list heading as evidence. For partial evidence use only the supported statements and flag limits.
           Do not insert article, section, clause or law numbers, links, or dates. The software supplies references.
           If the passage states a cost basis but does not identify who sets a fee, explicitly say that the authority is unclear.
           Never infer an authority or a time limit. Do not rely on sentences introducing lists without the list items.

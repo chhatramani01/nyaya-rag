@@ -1,7 +1,9 @@
 <?php
 declare(strict_types=1);
 require __DIR__.'/../src/init.php';
-if(PHP_SAPI!=='cli'||($argv[1]??'')!=='--check')exit(2);
+if(PHP_SAPI!=='cli'||!in_array($argv[1]??'',['--check','--residual'],true))exit(2);
+$residual=$argv[1]==='--residual';
+$pending=$residual?json_decode(file_get_contents(__DIR__.'/v4/retest.json'),true,flags:JSON_THROW_ON_ERROR):[];
 putenv('RECORD_EVAL=1');putenv('ANSWER_MODE=evidence');
 putenv('PINECONE_NAMESPACE=nyaya-v4');putenv('VECTOR_MODE=ri1');
 putenv('PROVIDERS=groq');putenv('GROQ_MODEL=qwen/qwen3.8-27b');
@@ -9,6 +11,7 @@ $first=json_decode(file_get_contents(__DIR__.'/v4/live.json'),true,flags:JSON_TH
 $db=corpus();
 $attempts=0;
 foreach(file(__DIR__.'/v4/questions.tsv',FILE_IGNORE_NEW_LINES) as $i=>$line){
+    if($residual&&(!$pending[$i]['retry']||$pending[$i]['status']!=='provider_unavailable'))continue;
     [$doc,,,$q]=explode("\t",$line);
     $cat=$doc==='-'?'':explode('-',$doc)[0];
     $lang=$i%2?'en':'ne';
@@ -21,7 +24,7 @@ foreach(file(__DIR__.'/v4/questions.tsv',FILE_IGNORE_NEW_LINES) as $i=>$line){
     echo 'RECHECK '.json($result)."\n";
     if($client->attempts){
         $attempts++;
-        sleep(in_array(429,array_column($client->attempts,'code'))?28:6);
+        sleep(in_array(429,array_column($client->attempts,'code'))?28:($residual?14:6));
     }
 }
 echo 'SUMMARY '.json(compact('attempts'))."\n";

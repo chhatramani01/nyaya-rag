@@ -1,0 +1,1952 @@
+[
+ {
+  "id": 1,
+  "retry": false,
+  "ms": 463,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   4,
+   269,
+   378,
+   76,
+   310,
+   184
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 2,
+  "retry": false,
+  "ms": 222,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   5,
+   55,
+   59,
+   54,
+   23,
+   56
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 3,
+  "retry": false,
+  "ms": 233,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   7,
+   120,
+   4,
+   378,
+   340,
+   298
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 4,
+  "retry": false,
+  "ms": 218,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   9,
+   116,
+   12,
+   321,
+   316,
+   249
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 5,
+  "retry": false,
+  "ms": 271,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   39,
+   354,
+   10,
+   355,
+   394,
+   41
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 6,
+  "retry": false,
+  "ms": 282,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   11,
+   386,
+   384,
+   12,
+   388,
+   116
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 7,
+  "retry": false,
+  "ms": 280,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   12,
+   387,
+   11,
+   393,
+   300,
+   299
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 8,
+  "retry": false,
+  "ms": 170,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   13,
+   357,
+   18,
+   19,
+   16,
+   15
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 9,
+  "retry": false,
+  "ms": 276,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   269,
+   20,
+   274,
+   378,
+   15,
+   326
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 10,
+  "retry": false,
+  "ms": 190,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   26,
+   27,
+   130,
+   227,
+   29,
+   129
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 11,
+  "retry": true,
+  "ms": 521,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   28,
+   177,
+   165,
+   209,
+   26,
+   164
+  ],
+  "choice": 1,
+  "draft": "अपराध पीडितलाई आफू पीडित भएको मुद्दाको अनुसन्धान तथा कारबाही सम्बन्धी जानकारी पाउने हक हुनेछ।",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "201bd59cdea9a0f4bf7b0c944dd2b9e98f248cf0e6985bef0518cb172eaaa08c"
+ },
+ {
+  "id": 12,
+  "retry": false,
+  "ms": 180,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   29,
+   26,
+   226,
+   129,
+   46,
+   95
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 13,
+  "retry": false,
+  "ms": 189,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   30,
+   16,
+   364,
+   365,
+   373,
+   125
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 14,
+  "retry": false,
+  "ms": 185,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   31,
+   315,
+   25,
+   207,
+   67,
+   177
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 15,
+  "retry": false,
+  "ms": 193,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   32,
+   15,
+   14,
+   254,
+   24,
+   96
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 16,
+  "retry": true,
+  "ms": 354,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   34,
+   176,
+   163,
+   32,
+   302,
+   25
+  ],
+  "choice": 1,
+  "draft": "Every citizen has the right to seek and obtain information on any matter of personal or public concern, except for information that must be kept secret by law.",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "dd2871c2f2e465de2d73b71d2d43609d819cfe8139a2fed3a44bddafe2a3397b"
+ },
+ {
+  "id": 17,
+  "retry": false,
+  "ms": 181,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   36,
+   29,
+   31,
+   30,
+   52,
+   45
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 18,
+  "retry": false,
+  "ms": 249,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   39,
+   10,
+   355,
+   354,
+   387,
+   394
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 19,
+  "retry": false,
+  "ms": 200,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   40,
+   4,
+   364,
+   365,
+   373,
+   68
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 20,
+  "retry": false,
+  "ms": 119,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   41,
+   33,
+   271,
+   192,
+   67,
+   343
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 21,
+  "retry": false,
+  "ms": 229,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   42,
+   397,
+   38,
+   391,
+   394,
+   398
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 22,
+  "retry": false,
+  "ms": 278,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   43,
+   66,
+   106,
+   129,
+   128,
+   133
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 23,
+  "retry": false,
+  "ms": 259,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   44,
+   361,
+   168,
+   350,
+   53,
+   362
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 24,
+  "retry": false,
+  "ms": 203,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   45,
+   16,
+   310,
+   265,
+   308,
+   266
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 25,
+  "retry": false,
+  "ms": 111,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   46,
+   78,
+   375,
+   157,
+   4,
+   359
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 26,
+  "retry": false,
+  "ms": 169,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   47,
+   315,
+   313,
+   316,
+   314,
+   54
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 27,
+  "retry": false,
+  "ms": 174,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   48,
+   7,
+   120,
+   320,
+   14,
+   24
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 28,
+  "retry": false,
+  "ms": 152,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   51,
+   293,
+   188,
+   66,
+   292,
+   190
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 29,
+  "retry": false,
+  "ms": 222,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   52,
+   15,
+   14,
+   38,
+   18,
+   43
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 30,
+  "retry": false,
+  "ms": 254,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   53,
+   163,
+   338,
+   176,
+   42,
+   337
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 31,
+  "retry": false,
+  "ms": 219,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   54,
+   315,
+   310,
+   163,
+   176,
+   73
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 32,
+  "retry": true,
+  "ms": 221,
+  "mode": "hybrid",
+  "status": "provider_unavailable",
+  "ids": [
+   76,
+   105,
+   134,
+   275,
+   279,
+   153
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   }
+  ],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 33,
+  "retry": false,
+  "ms": 221,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   82,
+   268,
+   108,
+   298,
+   309,
+   47
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 34,
+  "retry": false,
+  "ms": 251,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   84,
+   83,
+   346,
+   85,
+   268,
+   82
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 35,
+  "retry": false,
+  "ms": 231,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   105,
+   365,
+   364,
+   211,
+   134,
+   111
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 36,
+  "retry": false,
+  "ms": 245,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   108,
+   268,
+   109,
+   215,
+   112,
+   364
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 37,
+  "retry": true,
+  "ms": 251,
+  "mode": "hybrid",
+  "status": "provider_unavailable",
+  "ids": [
+   109,
+   105,
+   262,
+   129,
+   270,
+   268
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   }
+  ],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 38,
+  "retry": true,
+  "ms": 36,
+  "mode": "exact",
+  "status": "provider_unavailable",
+  "ids": [
+   157
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   }
+  ],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 39,
+  "retry": false,
+  "ms": 232,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   168,
+   350,
+   362,
+   361,
+   281,
+   53
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 40,
+  "retry": false,
+  "ms": 194,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   211,
+   364,
+   105,
+   365,
+   246,
+   198
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 41,
+  "retry": false,
+  "ms": 250,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   19953,
+   19952,
+   20133,
+   20011,
+   19965
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 42,
+  "retry": true,
+  "ms": 361,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   19959,
+   20112,
+   20119,
+   20054
+  ],
+  "choice": 1,
+  "draft": "An employer may place a worker on a probation period of six months.",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "e084e1671a8346740b4824a0bdb492d7ea0a3ad1ca8b599c28792045119667a0"
+ },
+ {
+  "id": 43,
+  "retry": false,
+  "ms": 171,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   19965,
+   19979,
+   19975,
+   19968,
+   19963,
+   20104
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 44,
+  "retry": false,
+  "ms": 118,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   19966,
+   19965,
+   20119,
+   20140,
+   19948,
+   19970
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 45,
+  "retry": false,
+  "ms": 181,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   19972,
+   19958,
+   19957,
+   19963,
+   19974,
+   19959
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 46,
+  "retry": false,
+  "ms": 260,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   19978,
+   20135,
+   19982,
+   19995,
+   20061,
+   19965
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 47,
+  "retry": true,
+  "ms": 434,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   20037,
+   20038,
+   19980,
+   20006,
+   20105,
+   19968
+  ],
+  "choice": 3,
+  "draft": "सूर्यास्तपछि वा सूर्योदयअघि महिला श्रमिकलाई काममा लगाउँदा यातायातको व्यवस्था मिलाउनुपर्ने दायित्व रोजगारदाताको हुन्छ।",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "cf6257750cb9d4949fb6853bb0e73f8b664af4055160a3f831f2343bbc682da8"
+ },
+ {
+  "id": 48,
+  "retry": false,
+  "ms": 286,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   19983,
+   20136,
+   19995,
+   20088,
+   20013,
+   19981
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 49,
+  "retry": false,
+  "ms": 225,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   19984,
+   16797,
+   6627,
+   3143,
+   9991,
+   19981
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 50,
+  "retry": false,
+  "ms": 255,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   19988,
+   19990,
+   19991,
+   19992,
+   19999,
+   19989
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 51,
+  "retry": false,
+  "ms": 240,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   19990,
+   19989,
+   19991,
+   19968,
+   19997,
+   19992
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 52,
+  "retry": true,
+  "ms": 537,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   19991,
+   19997,
+   19990,
+   19988,
+   19989,
+   19999
+  ],
+  "choice": 1,
+  "draft": "A worker is entitled to one day of paid home leave for every twenty days of service, excluding workers in educational institutions or those receiving annual or winter leave.",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "18c73e0fb4bf97cd5ce237b3529ff9243fe9c6108f7bd57196c14c608f466faf"
+ },
+ {
+  "id": 53,
+  "retry": false,
+  "ms": 209,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   19996,
+   19999,
+   19990,
+   19997,
+   19992,
+   19991
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 54,
+  "retry": false,
+  "ms": 278,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   19997,
+   19991,
+   19990,
+   19988,
+   19999,
+   19992
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 55,
+  "retry": false,
+  "ms": 254,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   20000,
+   14024,
+   19985,
+   7071,
+   3132,
+   20583
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 56,
+  "retry": false,
+  "ms": 283,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   20001,
+   19995,
+   19973,
+   19964
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 57,
+  "retry": false,
+  "ms": 261,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   22567,
+   22570,
+   22592
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 58,
+  "retry": false,
+  "ms": 250,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   22574,
+   22596,
+   22573,
+   22592,
+   22569
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 59,
+  "retry": true,
+  "ms": 363,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   22576,
+   22575,
+   22599,
+   22592
+  ],
+  "choice": 2,
+  "draft": "प्रमुखको निर्णय थाहा पाएको मितिले पैंतीस दिनभित्र आयोगमा पुनरावेदन गर्न सकिन्छ।",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "892ce6958f268bd37955fd4d41953831c581a52a939b6bb71a48ded5928bce40"
+ },
+ {
+  "id": 60,
+  "retry": false,
+  "ms": 199,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   22576,
+   22596,
+   22592,
+   22566,
+   22567
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 61,
+  "retry": false,
+  "ms": 271,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   22579,
+   8551,
+   8552,
+   8553,
+   22580,
+   22576
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 62,
+  "retry": false,
+  "ms": 150,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   3191,
+   3192,
+   3188,
+   3225,
+   3187,
+   3183
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 63,
+  "retry": false,
+  "ms": 175,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   3194,
+   3193,
+   3247,
+   3197,
+   3196,
+   3211
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 64,
+  "retry": false,
+  "ms": 117,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   3198,
+   3187,
+   3247,
+   3211,
+   3194
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 65,
+  "retry": false,
+  "ms": 151,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   3201,
+   3189,
+   3226,
+   3190,
+   3188
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 66,
+  "retry": true,
+  "ms": 522,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   3211,
+   3212,
+   3213,
+   3214,
+   3221,
+   3187
+  ],
+  "choice": 3,
+  "draft": "The Consumer Protection Council must meet at least twice a year.",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "9838d234c35ba9cd5070424fa4bdaef9423976de422340491472c6a324d70733"
+ },
+ {
+  "id": 67,
+  "retry": true,
+  "ms": 419,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   19658,
+   19664,
+   19689,
+   19665,
+   19677,
+   19673
+  ],
+  "choice": 1,
+  "draft": "प्रजनन स्वास्थ्य र गर्भावस्था सम्बन्धी जानकारी अरुलाई दिन वा सार्वजनिक गर्न निजको मञ्जुरी आवश्यक छ।",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "83ba47e296afa47d76502b5232857c6c639c393e95fb4f7ec1145d3198a9e059"
+ },
+ {
+  "id": 68,
+  "retry": true,
+  "ms": 329,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   19661,
+   19674,
+   19659,
+   19660,
+   19689,
+   19664
+  ],
+  "choice": 1,
+  "draft": "No person may install a CCTV camera in a residence or collect personal information related to the residence's user without that person's consent.",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "067b8d4a355ce22af4f3e9cf033dd5f39f2a647f284e1b29cc9059c05a92a9d1"
+ },
+ {
+  "id": 69,
+  "retry": false,
+  "ms": 234,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   19668,
+   19655,
+   19664,
+   19667,
+   19666,
+   19654
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 70,
+  "retry": true,
+  "ms": 403,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   10760,
+   10769,
+   10786,
+   10768,
+   10765,
+   10759
+  ],
+  "choice": 1,
+  "draft": "No person shall employ a child who has not completed fourteen years of age as a laborer.",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "0900c8b49cc8cf1e22c5a7d51d5756e3f8086860e363faf38a11d01109ff6db4"
+ },
+ {
+  "id": 71,
+  "retry": false,
+  "ms": 133,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   10766,
+   10760,
+   10761,
+   10765,
+   10780,
+   10767
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 72,
+  "retry": true,
+  "ms": 374,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   10658,
+   10659,
+   10751,
+   10755,
+   10712,
+   10713
+  ],
+  "choice": 1,
+  "draft": "Every child has the right to naming and birth registration with identity.",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "21fd286cceaeb2c2d1d0d09c5a1f5009741fb0eecb16b889aab1d19952f2bf1f"
+ },
+ {
+  "id": 73,
+  "retry": true,
+  "ms": 536,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   10711,
+   10662,
+   10673,
+   10709,
+   10710,
+   10721
+  ],
+  "choice": 2,
+  "draft": "प्रत्येक बालबालिकालाई आफ्नो बाबु, आमा, परिवारका अन्य सदस्य वा संरक्षकबाट उचित हेरचाह, संरक्षण, पालनपोषण र माया प्राप्त गर्ने अधिकार हुनेछ।",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "d13f8e005840e98f81004ad49a3c23acf474b7d5d45578601fc33f5562f81b16"
+ },
+ {
+  "id": 74,
+  "retry": true,
+  "ms": 433,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   10664,
+   10676,
+   10727,
+   10713,
+   10745,
+   10712
+  ],
+  "choice": 1,
+  "draft": "A child capable of forming views has the right to participate in decisions affecting them made by family, community, schools, or other public bodies.",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "c60b42068688cc0f6b4454ec571d21310d38d1312a445a68d55cd3e52e898c43"
+ },
+ {
+  "id": 75,
+  "retry": true,
+  "ms": 437,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   10665,
+   10702,
+   10703,
+   10731,
+   10710,
+   10749
+  ],
+  "choice": 1,
+  "draft": "प्रचलित कानून बमोजिम प्रत्येक बालबालिकालाई स्वतन्त्र रूपमा आफ्नो कुरा राख्ने अधिकार हुन्छ।",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "87e5a3f7f204aae8a2ac1dc10037f412aabdb2d083fcdd7ab328fa6f14cf0a63"
+ },
+ {
+  "id": 76,
+  "retry": true,
+  "ms": 324,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   10666,
+   10719,
+   10699,
+   10713,
+   10712,
+   10682
+  ],
+  "choice": 1,
+  "draft": "Every child has the right to establish a child club or organization or to assemble peacefully for the protection and promotion of child rights.",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "01217ddc2e0bd4ace01ce7655ad2b32112736b223d6193d585da998ba47f15c8"
+ },
+ {
+  "id": 77,
+  "retry": true,
+  "ms": 473,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   10671,
+   10663,
+   10674,
+   10712,
+   10713,
+   10745
+  ],
+  "choice": 1,
+  "draft": "छ वर्ष मुनिका बालबालिकालाई आफ्नो उमेर र विकासको स्तर अनुसार उपयुक्त ढङ्गले सिक्न पाउने तथा प्रारम्भिक बाल विकासको अधिकार हुनेछ।",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "d160190fc94d1cbc52d38fde928c5a39853ff1787b419e9e4dc14793c9abc23f"
+ },
+ {
+  "id": 78,
+  "retry": true,
+  "ms": 439,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   10690,
+   10696,
+   10693,
+   10751,
+   10681,
+   10678
+  ],
+  "choice": 1,
+  "draft": "The Government of Nepal may establish Children's Courts for the initiation, hearing, and disposal of cases involving offences committed by children.",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "39801e6f0afdcab3d41aedb3b4b865dfffb9734d440f3ef14ea769044b54d4d1"
+ },
+ {
+  "id": 79,
+  "retry": true,
+  "ms": 504,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   10657,
+   10668,
+   10709,
+   10710,
+   10730,
+   10705
+  ],
+  "choice": 1,
+  "draft": "प्रत्येक बालबालिकालाई सम्मानपूर्वक बाँच्न पाउने अधिकार हुनेछ।",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "ea4efb03539d45d0268a1ad973890074e50f720fb2c6480703a1bc10e7190682"
+ },
+ {
+  "id": 80,
+  "retry": true,
+  "ms": 381,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   10672,
+   10745,
+   10750,
+   10675,
+   10652,
+   10717
+  ],
+  "choice": 1,
+  "draft": "Every authority and institution must prioritize the best interest of the child in all actions related to children.",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "f7ae9e54ff10ad72fad60e340efb84b7ce266a7344ed44e83672c406d266f4b0"
+ },
+ {
+  "id": 81,
+  "retry": true,
+  "ms": 1214,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   23576,
+   23604,
+   23588,
+   23600,
+   23577,
+   23589
+  ],
+  "choice": 1,
+  "draft": "नेपाल सरकारले विशेष आदेश जारी गरेको अवस्थामा बाहेक कूटनैतिक राहदानी प्राप्त गरी सम्बन्धित विदेशी कूटनैतिक नियोगबाट सिफारिस गरी पठाएको व्यक्तिलाई कूटनैतिक भिसा दिइन्छ।",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "1c65937d3924de2d23be70b65cbdff221bd3ae48b80599fed4e9d844cc838308"
+ },
+ {
+  "id": 82,
+  "retry": true,
+  "ms": 335,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   23593,
+   23594,
+   23640,
+   23641,
+   23657,
+   23656
+  ],
+  "choice": 1,
+  "draft": "Every foreign national must complete the arrival form as per Schedule-6 upon entering Nepal.",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "2a1b25a7e1687e8c99901efdc27ffd1207de0b8cbba30fc468ccd40a22b8da7a"
+ },
+ {
+  "id": 83,
+  "retry": true,
+  "ms": 616,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   23578,
+   23597,
+   23583,
+   23581,
+   23605,
+   23588
+  ],
+  "choice": 2,
+  "draft": "पर्यटक भिसा पाउने विदेशीले नेपालभित्र रहँदा पारिश्रमिक लिई वा नलिई कुनै उद्योग, व्यापार वा व्यवसायमा काम गर्न पाउँदैनन्।",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "8a330f61162c9c4d3219e269bf68d0cd66262d410442cada36d8e1f365242eaf"
+ },
+ {
+  "id": 84,
+  "retry": true,
+  "ms": 309,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   23603,
+   23598,
+   23588,
+   23606,
+   23589,
+   23609
+  ],
+  "choice": 1,
+  "draft": "Visa transfer is addressed when a foreigner obtains a new passport or travel permit due to loss or expiration of the old one.",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "0f0b53f990698c1222c0dbddd4655dd949f51b568cfab99f558e7f4162371d38"
+ },
+ {
+  "id": 85,
+  "retry": true,
+  "ms": 387,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   23610,
+   23611,
+   23617,
+   23615,
+   23613,
+   23614
+  ],
+  "choice": 1,
+  "draft": "पदयात्रा अनुमतिपत्रका लागि दरखास्त विभाग समक्ष दिनुपर्नेछ।",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "827467daaf0f0cf77f97f0e7e2881a734145bdfa804b7510db259d5ae8f86219"
+ },
+ {
+  "id": 86,
+  "retry": true,
+  "ms": 515,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   23700,
+   23702,
+   23713,
+   23712
+  ],
+  "choice": 1,
+  "draft": "Local levels shall conduct literacy programmes to make illiterate citizens literate through community learning centers, basic adult education, and other traditional or informal means.",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "ab53726078d429917a6c2bd1f49f38d848fc118e45d7ed1ea47e302fd8edc7fe"
+ },
+ {
+  "id": 87,
+  "retry": true,
+  "ms": 546,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   23707,
+   23702,
+   23704,
+   23708,
+   23703,
+   23705
+  ],
+  "choice": 1,
+  "draft": "निजी लगानीका विद्यालयले ऐन र नियमावलीको अधीनमा रही सम्बन्धित स्थानीय तहले निर्धारण गरे बमोजिम छात्रवृत्ति प्रदान गर्नुपर्छ।",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "de30c050dd90493f0fb5ae863880de71cf1cc0013acb9f2eec3529d9059782bf"
+ },
+ {
+  "id": 88,
+  "retry": false,
+  "ms": 199,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   39001,
+   39002,
+   39000
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 89,
+  "retry": true,
+  "ms": 437,
+  "mode": "hybrid",
+  "status": "answered",
+  "ids": [
+   39003,
+   39004,
+   39021,
+   39000,
+   39025
+  ],
+  "choice": 1,
+  "draft": "सूचनाको हक सम्बन्धी नियमावली, २०६५ अनुसार पुनरावेदन दिने व्यक्तिले अनुसूची बमोजिमको ढाँचामा आयोग समक्ष पुनरावेदन दिनुपर्नेछ।",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ],
+  "proof": "3dde79440add77f1460f6af271d8951cc3231148a5caa090b89ceadcb7ab8c77"
+ },
+ {
+  "id": 90,
+  "retry": false,
+  "ms": 243,
+  "mode": "hybrid",
+  "status": "sources_only",
+  "ids": [
+   39000
+  ],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 91,
+  "retry": false,
+  "ms": 0,
+  "mode": "guard",
+  "status": "no_sources",
+  "ids": [],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 92,
+  "retry": false,
+  "ms": 0,
+  "mode": "guard",
+  "status": "no_sources",
+  "ids": [],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 93,
+  "retry": false,
+  "ms": 0,
+  "mode": "guard",
+  "status": "no_sources",
+  "ids": [],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 94,
+  "retry": false,
+  "ms": 0,
+  "mode": "guard",
+  "status": "no_sources",
+  "ids": [],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 95,
+  "retry": false,
+  "ms": 0,
+  "mode": "exact",
+  "status": "no_sources",
+  "ids": [],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 96,
+  "retry": false,
+  "ms": 0,
+  "mode": "exact",
+  "status": "no_sources",
+  "ids": [],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 97,
+  "retry": false,
+  "ms": 0,
+  "mode": "guard",
+  "status": "no_sources",
+  "ids": [],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 98,
+  "retry": false,
+  "ms": 0,
+  "mode": "guard",
+  "status": "no_sources",
+  "ids": [],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 99,
+  "retry": false,
+  "ms": 0,
+  "mode": "guard",
+  "status": "no_sources",
+  "ids": [],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ {
+  "id": 100,
+  "retry": false,
+  "ms": 0,
+  "mode": "guard",
+  "status": "no_sources",
+  "ids": [],
+  "choice": null,
+  "draft": "",
+  "attempts": [],
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ }
+]

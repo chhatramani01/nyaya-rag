@@ -6,7 +6,7 @@ on:
     paths: [.github/workflows/judges.yml]
 permissions:
   contents: read
-concurrency: nyaya-semantic-eval-deep
+concurrency: nyaya-semantic-eval-claims
 jobs:
   judge:
     if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || startsWith(github.event.head_commit.message, 'Evaluate recorded drafts'))
@@ -14,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        framework: ${{ fromJSON(github.event_name == 'workflow_dispatch' && '["deepeval","ragas"]' || '["deepeval"]') }}
+        framework: ${{ fromJSON(github.event_name == 'workflow_dispatch' && '["deepeval","ragas","faith"]' || '["faith"]') }}
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v6

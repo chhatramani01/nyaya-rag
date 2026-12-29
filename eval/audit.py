@@ -3,7 +3,7 @@ import os,sys,json,urllib.request,urllib.error,time,math,asyncio
 from pathlib import Path
 os.environ.update(RAGAS_DO_NOT_TRACK='true',DEEPEVAL_TELEMETRY_OPT_OUT='YES',DEEPEVAL_DISABLE_DOTENV='1',CONFIDENT_TRACE_ENABLED='false')
 backend=sys.argv[1]
-if backend not in ['deepeval','ragas']:raise ValueError('backend')
+if backend not in ['deepeval','ragas','faith']:raise ValueError('backend')
 MODEL=os.getenv('EVAL_MODEL','openai/gpt-oss-120b')
 samples=json.loads((Path(__file__).parent/'v4/panel.json').read_text())
 if len(samples)>20 or len(set(x['id'] for x in samples))!=len(samples):raise ValueError('Invalid sample')
@@ -58,12 +58,19 @@ if backend=='deepeval':
         return results
 else:
     from ragas.llms.base import InstructorBaseRagasLLM
-    from ragas.metrics.collections import ResponseGroundedness,AnswerAccuracy
+    from ragas.metrics.collections import ResponseGroundedness,AnswerAccuracy,Faithfulness
     class Judge(InstructorBaseRagasLLM):
         def generate(self,prompt,response_model):return query(prompt,response_model)
         async def agenerate(self,prompt,response_model):return query(prompt,response_model)
     judge=Judge()
     def score(s):
+        if backend=='faith':
+            try:
+                value=asyncio.run(Faithfulness(llm=judge).ascore(user_input=s['question'],response=s['draft'],retrieved_contexts=[s['quote']])).value
+                return {'faithfulness':value if math.isfinite(value) else None}
+            except Exception as e:
+                print('FAIL faithfulness',type(e).__name__,flush=True)
+                return {'faithfulness':None}
         g=ResponseGroundedness(llm=judge,max_retries=1)
         a=AnswerAccuracy(llm=judge,max_retries=1)
         ground=asyncio.run(g.ascore(response=s['draft'],retrieved_contexts=[s['quote']])).value

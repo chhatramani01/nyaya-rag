@@ -6,6 +6,7 @@ function check(bool $condition,string $message): void {
     if (!$condition) throw new Exception('FAIL '.$message);
     echo ++$n.' ok '.$message."\n";
 }
+putenv('ANSWER_MODE=legacy');
 class Stub extends Cloud {
     public array $requests=[];
     public array $queue=[];

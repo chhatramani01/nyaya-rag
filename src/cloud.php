@@ -5,6 +5,7 @@ class ServiceFailure extends RuntimeException {}
 class Cloud {
     /** Only provider names and status codes. Never store credentials or prompt text. */
     public array $attempts=[];
+    public string $auditDraft="";
     public array $timings=[];
     private array $unavailable=[];
     private int $callLimit=25000;

@@ -122,6 +122,7 @@ function graphRun(string $python,callable $step): void {
 
 function ask(PDO $db,Cloud $api,string $q,string $type,string $lang,bool $online,string $context=''): array {
     $result=['sources'=>[],'status'=>'no_sources','claims'=>[],'provider'=>null,'steps'=>[]];
+    if(($deny=questionGuard($q))!=='')return $result+['mode'=>'guard','engine'=>'PHP','guard'=>$deny,'timings'=>[]];
     $step=function(string $op) use (&$result,$db,$api,$q,$type,$online,$lang,$context) {
         if (in_array($op,$result['steps'],true)) throw new RuntimeException('Repeated node');
         $result['steps'][]=$op;
@@ -154,10 +155,12 @@ function ask(PDO $db,Cloud $api,string $q,string $type,string $lang,bool $online
         } elseif ($op==='expand') {
             $result['sources']=expand($db,$result['sources']);
         } elseif ($op==='answer' && $online && providers() && $result['sources']) {
-            $result=array_replace($result,synthesize($api,$q,$lang,$result['sources'],$context));
+            $result=array_replace($result,cfg('ANSWER_MODE','evidence')==='evidence'
+                ? selectEvidence($api,$q,$lang,$result['sources'],$context)
+                : synthesize($api,$q,$lang,$result['sources'],$context));
         }
         $top=$result['sources'][0]??null;
-        $refine=$op==='retrieve' && $online && providers() && cfg('AGENT_REWRITE','0')==='1'
+        $refine=cfg('ANSWER_MODE','evidence')!=='evidence' && $op==='retrieve' && $online && providers() && cfg('AGENT_REWRITE','0')==='1'
             && plan($q,$type)[1]==='' && (!$top || ($context!=='' && mb_strlen($q)<60)
                 || (count(plan($q,$type)[2])<3 && preg_match('/[a-z]/i',$q)));
         return ['refine'=>$refine,'found'=>(bool)$top,'long'=>$top && $top['total']>mb_strlen($top['passage']),

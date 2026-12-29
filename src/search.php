@@ -138,7 +138,7 @@ function lexical(PDO $db,string $category,string $num,array $tokens): array {
     return $ranked;
 }
 function dense(PDO $db, Cloud $api,string $query,string $category,string $num): array {
-    $vector = $api->embed(['task: search result | query: '.$query])[0];
+    $vector = cfg('VECTOR_MODE')==='ri1'?randomIndex(enrich($query,plan($query,$category)[2])):$api->embed(['task: search result | query: '.$query])[0];
     $hits=$api->search(space($db),$vector,30,$category);
     $out = [];
     foreach (array_slice($hits,0,30) as $hit) {
@@ -173,7 +173,9 @@ function fuse(array $lists,int $k=6): array {
 }
 function retrieve(PDO $db,Cloud $api,string $question,string $category,bool $online): array {
     [$type,$num,$tokens]=plan($question,$category);
+    if(cfg('ANSWER_MODE','evidence')==='evidence')$tokens=enrich($question,$tokens);
     $lex=lexical($db,$type,$num,$tokens);
+    if(cfg('ANSWER_MODE','evidence')==='evidence')$lex=rankedLookup($db,$question,$type,$num,$tokens,$lex);
     $vec=[]; $mode='lexical';
     // A part-number lookup has a single authority and needs no remote embedding.
     if ($num!=='' && $type==='constitution' && cfg('EXACT_LOOKUP','1')==='1')
@@ -184,7 +186,12 @@ function retrieve(PDO $db,Cloud $api,string $question,string $category,bool $onl
             $mode=$vec ? 'hybrid' : 'no_vector_match';
         } catch (ServiceFailure) { $mode='vector_unavailable'; }
     }
-    return ['sources'=>fuse([$lex,$vec]),'mode'=>$mode];
+    $fused=fuse([$lex,$vec]);
+    if($law=namedLaw($question,$type)){
+        $filtered=array_values(array_filter($fused,fn($r)=>str_starts_with($r['law'],$law)));
+        if($filtered)$fused=$filtered;
+    }
+    return ['sources'=>$fused,'mode'=>$mode];
 }
 // Inspect the remainder of the best matching provision for limitations.
 // Keep offsets into the same immutable source and do not invent cross-references.

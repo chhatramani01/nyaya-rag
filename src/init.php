@@ -61,6 +61,9 @@ function providers(): array {
     if (array_diff($names,['google','groq','openrouter'])) throw new RuntimeException('Unknown provider');
     return array_values(array_unique($names));
 }
+require_once __DIR__.'/evidence.php';
+require_once __DIR__.'/project.php';
+require_once __DIR__.'/topics.php';
 require_once __DIR__.'/cloud.php';
 require_once __DIR__.'/search.php';
 require_once __DIR__.'/pipeline.php';

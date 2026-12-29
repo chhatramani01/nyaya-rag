@@ -1,0 +1,102 @@
+name: nyaya
+services:
+  app:
+    image: ${NYAYA_IMAGE:-nyayarag:0.4}
+    build: .
+    user: "12001:12001"
+    read_only: true
+    restart: unless-stopped
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    pids_limit: 80
+    mem_limit: 1g
+    ports: ["127.0.0.1:${NYAYA_PORT:-8080}:8080"]
+    tmpfs: ["/tmp:rw,noexec,nosuid,size=32m"]
+    volumes: ["state:/srv/app/var"]
+    networks: [back, edge]
+    secrets: [app_key, app_db, invite, redis_key, pinecone_key, pinecone_host, gemini_key, groq_key, openrouter_key]
+    environment:
+      APP_SECRET_FILE: /run/secrets/app_key
+      INVITE_CODE_FILE: /run/secrets/invite
+      DB_HOST: mysql
+      DB_USER: nyaya
+      DB_NAME: nyaya
+      DB_PASSWORD_FILE: /run/secrets/app_db
+      REDIS_HOST: redis
+      REDIS_PASSWORD_FILE: /run/secrets/redis_key
+      CACHE_SECONDS: "180"
+      PUBLIC_AI: "0"
+      COOKIE_SECURE: "1"
+      ANSWER_MODE: evidence
+      PROVIDERS: ${NYAYA_PROVIDERS:-}
+      VECTOR_MODE: ${NYAYA_VECTORS:-off}
+      PINECONE_NAMESPACE: nyaya-v4
+      PINECONE_API_KEY_FILE: /run/secrets/pinecone_key
+      PINECONE_HOST_FILE: /run/secrets/pinecone_host
+      GROQ_API_KEY_FILE: /run/secrets/groq_key
+      OPENROUTER_API_KEY_FILE: /run/secrets/openrouter_key
+      GEMINI_API_KEY_FILE: /run/secrets/gemini_key
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+  mysql:
+    image: mysql:8.4
+    restart: unless-stopped
+    networks: [back]
+    secrets: [root_db, app_db]
+    environment:
+      MYSQL_DATABASE: nyaya
+      MYSQL_USER: nyaya
+      MYSQL_PASSWORD_FILE: /run/secrets/app_db
+      MYSQL_ROOT_PASSWORD_FILE: /run/secrets/root_db
+    volumes:
+      - mysql:/var/lib/mysql
+      - ./database.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ./docker/grants.sql:/docker-entrypoint-initdb.d/02-grants.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "MYSQL_PWD=$$(cat /run/secrets/app_db) mysql -h127.0.0.1 -unyaya nyaya -e 'SELECT id FROM users LIMIT 0'"]
+      interval: 5s
+      timeout: 4s
+      retries: 20
+  redis:
+    image: redis:8-alpine
+    restart: unless-stopped
+    networks: [back]
+    user: redis
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    secrets: [redis_key]
+    read_only: true
+    tmpfs: ["/tmp:rw,noexec,nosuid,size=4m"]
+    command:
+      - sh
+      - -ec
+      - |
+        umask 077
+        echo "requirepass $$(cat /run/secrets/redis_key)" > /tmp/redis.conf
+        exec redis-server /tmp/redis.conf --save "" --appendonly no --maxmemory 96mb --maxmemory-policy allkeys-lru
+    healthcheck:
+      test: ["CMD-SHELL", "REDISCLI_AUTH=$$(cat /run/secrets/redis_key) redis-cli ping | grep -q PONG"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+networks:
+  back:
+    internal: true
+  edge:
+volumes:
+  state:
+  mysql:
+secrets:
+  app_key: {file: ./secrets/app_key}
+  app_db: {file: ./secrets/app_db}
+  root_db: {file: ./secrets/root_db}
+  redis_key: {file: ./secrets/redis_key}
+  invite: {file: ./secrets/invite}
+  pinecone_host: {file: ./secrets/pinecone_host}
+  pinecone_key: {file: ./secrets/pinecone_key}
+  gemini_key: {file: ./secrets/gemini_key}
+  groq_key: {file: ./secrets/groq_key}
+  openrouter_key: {file: ./secrets/openrouter_key}

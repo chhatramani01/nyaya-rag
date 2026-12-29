@@ -11,3 +11,6 @@ __pycache__/
 *.zip
 *.pem
 *.key
+secrets/
+*.tar
+*.tar.gz

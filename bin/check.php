@@ -36,7 +36,8 @@ if(providers()) verdict('Model review enabled',cfg('REVIEW_CLAIMS')==='1');
 $mode=cfg('VECTOR_MODE','off');
 if($mode!=='off'){
    verdict('Pinecone configuration',cfg('PINECONE_API_KEY')!=='' && (bool)preg_match('~^(?:https://)?[a-z0-9.-]+\.pinecone\.io/?$~iD',cfg('PINECONE_HOST')));
-   verdict('Embedding configuration',($mode==='gemini' && cfg('GEMINI_API_KEY')!=='') || ($mode==='embeddinggemma' && cfg('EG_TOKEN')!==''));
+   verdict('Embedding configuration',$mode==='ri1' || ($mode==='gemini' && cfg('GEMINI_API_KEY')!=='') || ($mode==='embeddinggemma' && cfg('EG_TOKEN')!==''));
 }
+if(cfg('REDIS_HOST')!=='')verdict('Authenticated cache write',redisRequest(['SET','nyaya:health','ok','EX','10'])==='OK');
 echo "No external model calls. Test TLS and provider availability separately.\n";
 exit($bad?1:0);

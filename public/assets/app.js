@@ -123,14 +123,14 @@ function results(){
   sources_only:tr('सम्बन्धित स्रोतहरू','Matching passages'),unverified:tr('उत्तर पुष्टि भएन। मूल अंशहरू हेर्नुहोस्।','No verifiable answer. Review the passages below.'),
   provider_unavailable:tr('एआई सेवा उपलब्ध छैन। मूल अंशहरू हेर्नुहोस्।','Generation unavailable. Review source text below.')
  };
- box.append(el('h2',status[answer.status]));
+ box.append(el('h2',answer.guard?tr('नेपालको कानूनबारे सार्वजनिक प्रश्न मात्र सोध्नुहोस् ।','Ask about public sources of Nepal law.'):answer.method==='editorial'?tr('दफाको व्याख्या','Provision note'):answer.method==='model_selected'?tr('मूल कानूनी अंश','Selected legal text'):status[answer.status]));
  const modes={exact:tr('धारा नम्बर','Direct article lookup'),lexical:tr('शब्द खोज','Keyword search'),hybrid:tr('मिश्रित खोज','Hybrid search'),vector_unavailable:tr('भेक्टर सेवा उपलब्ध छैन · शब्द खोज','Vector service unavailable · Keyword search'),no_vector_match:tr('भेक्टर नतिजा छैन · शब्द खोज','No vector matches · Keyword search')};
- box.append(el('p',[modes[answer.mode],answer.engine,answer.provider,answer.ms+' ms'].filter(Boolean).join(' · '),'meta'));
+ box.append(el('p',[modes[answer.mode],answer.cache==='hit'?tr('सञ्चित','Cached'):answer.engine,answer.provider,answer.ms+' ms'].filter(Boolean).join(' · '),'meta'));
  if(answer.claims.length){
   const panel=el('div',null,'panel summary');
   for(const c of answer.claims){
    const p=el('p',c.text+' ');p.append(button('['+c.source+']',()=>unit(answer.sources[c.source-1].uid)));
-   panel.append(p,el('blockquote',c.quote));
+   panel.append(p);if(c.text!==c.quote)panel.append(el('blockquote',c.quote));
   }
   panel.append(el('p',tr('उद्धरण पाठसँग मिलेको छ। अर्थ मूल स्रोतमा जाँच्नुहोस्।','Quote text matched. Verify the interpretation in the original.'),'meta'));
   box.append(panel);

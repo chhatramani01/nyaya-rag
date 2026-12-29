@@ -57,7 +57,7 @@ try {
     charge($state,'global',(int)cfg('GLOBAL_MINUTE','45'),60);
     if ($online) charge($state,'ai',(int)cfg('DAILY_AI','100'),86400);
     $start=microtime(true);
-    $result=ask($db,new Cloud($start+webBudget()),trim($q),$cat,$lang,$online);
+    $result=researchQuery($db,new Cloud($start+webBudget()),trim($q),$cat,$lang,$online);
     respond($result+['ms'=>(int)round((microtime(true)-$start)*1000)]);
 } catch (Throttled $e) {
     header('Retry-After: '.$e->getCode()); respond(['error'=>'rate_limit'],429);

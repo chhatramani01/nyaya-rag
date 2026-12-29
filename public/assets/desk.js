@@ -144,9 +144,12 @@ function message(entry){
  const {question,result:r,usedMemory}=entry.payload;
  const wrap=group('reply',group('question',question),make('strong','NyayaRAG'));
  const status={unverified:t('उत्तर पुष्टि हुन सकेन।','Could not verify an answer.'),provider_unavailable:t('एआई उपलब्ध छैन।','AI unavailable.'),no_sources:t('मिल्दो स्रोत भेटिएन।','No matching passage.'),sources_only:t('सम्बन्धित अंशहरू','Matching passages')};
- if(status[r.status])wrap.append(make('p',status[r.status]));
+ if(r.notice)wrap.append(note(r.notice));
+ if(r.method==='editorial')wrap.append(note(t('दफाको व्याख्या · मूलपाठ जाँच्नुहोस्','Provision note · check original wording')));
+ if(r.guard)wrap.append(note(t('नेपालको कानूनबारे सार्वजनिक प्रश्न मात्र सोध्नुहोस् ।','Only public Nepal law questions are supported.')));
+ else if(status[r.status])wrap.append(make('p',status[r.status]));
  for(const c of r.claims){
-  const p=make('p',c.text+' ');p.append(btn('['+c.source+']',()=>read(r.sources[c.source-1]),'tag'));wrap.append(p,make('blockquote',c.quote));
+  const p=make('p',c.text+' ');p.append(btn('['+c.source+']',()=>read(r.sources[c.source-1]),'tag'));wrap.append(p);if(c.quote!==c.text)wrap.append(make('blockquote',c.quote));
  }
  if(!r.claims.length&&r.sources.length)wrap.append(make('blockquote',r.sources[0].passage));
  r.sources.forEach((s,i)=>wrap.append(btn(citation(s,i),()=>read(s),'row')));

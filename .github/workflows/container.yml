@@ -1,0 +1,48 @@
+name: Container integration
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/container.yml]
+permissions:
+  contents: read
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || startsWith(github.event.head_commit.message, 'Build release container'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Verify corpus and image build
+        run: |
+          python3 bin/corpus.py
+          python3 bin/accelerate.py
+          python3 docker/prepare.py
+          docker compose config --quiet
+          docker compose build --pull
+      - name: Test web, Redis and MySQL
+        run: |
+          docker compose up -d --no-build --wait --wait-timeout 135
+          docker compose exec -T app php84 bin/check.php
+          sed "s|__DIR__.'/../src/init.php'|'/srv/app/src/init.php'|;s/putenv('REDIS_PORT=1')/putenv('REDIS_PORT=1')/" tests/cache.php | docker compose exec -T app php84
+          python3 docker/smoke.py
+      - name: Save image for private installation
+        run: |
+          mkdir -p dist/docker
+          docker save nyayarag:0.4 | gzip -2 > dist/nyayarag-0.4.tar.gz
+          cp database.sql compose.yaml dist/
+          cp docker/{grants.sql,prepare.py,smoke.py} dist/docker/
+          cp docs/CONTAINERS.md dist/README.md
+          cd dist && sha256sum nyayarag-0.4.tar.gz | tee SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NyayaRAG-0.4-Docker
+          path: dist/
+          compression-level: 0
+          retention-days: 7
+      - if: failure()
+        run: |
+          docker compose ps -a
+          docker compose logs --tail=25 app redis

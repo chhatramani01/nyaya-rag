@@ -16,6 +16,13 @@ function cfg(string $name, string $default = ''): string {
             }
         }
     }
+    $path=getenv($name.'_FILE');
+    if($path!==false && $path!==''){
+        if(!preg_match('~^/run/secrets/[a-z0-9_]+$~D',$path)||!is_readable($path))throw new RuntimeException('Secret mount unavailable');
+        $file=file_get_contents($path,false,null,0,8193);
+        if($file===false||strlen($file)>8192)throw new RuntimeException('Secret size');
+        return trim($file);
+    }
     $v = getenv($name);
     return $v !== false ? $v : ($values[$name] ?? $default);
 }
@@ -67,3 +74,4 @@ require_once __DIR__.'/topics.php';
 require_once __DIR__.'/cloud.php';
 require_once __DIR__.'/search.php';
 require_once __DIR__.'/pipeline.php';
+require_once __DIR__.'/cache.php';

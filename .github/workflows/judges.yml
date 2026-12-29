@@ -6,7 +6,7 @@ on:
     paths: [.github/workflows/judges.yml]
 permissions:
   contents: read
-concurrency: nyaya-semantic-eval
+concurrency: nyaya-semantic-eval-deep
 jobs:
   judge:
     if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || startsWith(github.event.head_commit.message, 'Evaluate recorded drafts'))
@@ -14,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        framework: [deepeval, ragas]
+        framework: ${{ fromJSON(github.event_name == 'workflow_dispatch' && '["deepeval","ragas"]' || '["deepeval"]') }}
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v6
@@ -33,5 +33,5 @@ jobs:
       - name: Grade only the frozen benchmark panel
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          EVAL_MODEL: ${{ matrix.framework == 'deepeval' && 'llama-3.3-70b-versatile' || 'openai/gpt-oss-120b' }}
+          EVAL_MODEL: ${{ matrix.framework == 'deepeval' && 'qwen/qwen3.8-27b' || 'openai/gpt-oss-120b' }}
         run: python eval/audit.py ${{ matrix.framework }}

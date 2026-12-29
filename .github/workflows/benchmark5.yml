@@ -8,15 +8,14 @@ permissions:
   contents: read
 jobs:
   measure:
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || startsWith(github.event.head_commit.message, 'Generate held-out answers'))
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || startsWith(github.event.head_commit.message, 'Re-test no-evidence cases'))
     runs-on: ubuntu-latest
     timeout-minutes: 28
     steps:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - run: python3 bin/corpus.py && python3 bin/accelerate.py
       - name: Generate with public questions and retrieved evidence
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-        run: python3 eval/batch5.py
+        run: python3 eval/batch5.py --rescue

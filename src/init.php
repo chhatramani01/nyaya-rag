@@ -70,6 +70,7 @@ function providers(): array {
 }
 require_once __DIR__.'/evidence.php';
 require_once __DIR__.'/grounding.php';
+require_once __DIR__.'/second.php';
 require_once __DIR__.'/project.php';
 require_once __DIR__.'/topics.php';
 require_once __DIR__.'/cloud.php';

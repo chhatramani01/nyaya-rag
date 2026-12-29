@@ -94,9 +94,8 @@ function acceptGrounded(array $packet,array $out,string $provider):array {
     $map=array_combine(mb_str_split('०१२३४५६७८९'),str_split('0123456789'));
     preg_match_all('/\d+(?:\.\d+)?/',strtr($a,$map),$nums);
     $base=strtr($quote.' '.$ev['section'].' '.$ev['heading'],$map);
-    // Written numbers may be translated into digits. Reject new digits in otherwise numeric statutes.
-    if(preg_match('/\d/',preg_replace('/\(\d+\)/','',strtr($quote,$map))))
-        foreach($nums[0] as $num)if(!preg_match('/(?<!\d)'.preg_quote($num,'/').'(?!\d)/',$base))return $fail;
+    // Translated numerals require a numeric or word equivalent in the cited source.
+    foreach($nums[0] as $num)if(!supportedQuantity($num,$base))return $fail;
     return ['status'=>'answered','provider'=>$provider,'method'=>'generated','claims'=>[['text'=>$a,'source'=>$n,'quote'=>$quote]],'notice'=>$packet['language']==='English'?'AI-generated summary. Check the original text and current amendments.':'एआईले बनाएको सारांश । मूल पाठ र पछिल्ला संशोधन जाँच्नुहोस् ।'];
 }
 function writeGrounded(Cloud $api,string $q,string $lang,array $src,string $context):array {
@@ -106,7 +105,9 @@ function writeGrounded(Cloud $api,string $q,string $lang,array $src,string $cont
             $result=json_decode($api->generate($provider,answerInstruction()."\n".json([['id'=>1]+$packet])),true);
             $item=$result['items'][0]??null;
             if(!is_array($item)||($item['id']??null)!==1||count($result['items'])!==1)return ['status'=>'unverified','claims'=>[],'provider'=>$provider];
-            return acceptGrounded($packet,$item,$provider);
+            $answer=acceptGrounded($packet,$item,$provider);
+            if(($item['source']??null)===0)$answer['abstained']=true;
+            return $answer;
         }catch(ServiceFailure){continue;}
     }
     return ['status'=>'provider_unavailable','claims'=>[],'provider'=>null];

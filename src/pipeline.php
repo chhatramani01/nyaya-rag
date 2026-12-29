@@ -156,9 +156,18 @@ function ask(PDO $db,Cloud $api,string $q,string $type,string $lang,bool $online
         } elseif ($op==='expand') {
             $result['sources']=expand($db,$result['sources']);
         } elseif ($op==='answer' && $online && providers() && $result['sources']) {
-            if(cfg('ANSWER_STYLE')==='grounded')
-                $result=array_replace($result,writeGrounded($api,$q,$lang,$result['sources'],$context));
-            else $result=array_replace($result,(PHP_SAPI!=='cli'||cfg('ANSWER_MODE','evidence')!=='legacy')
+            if(cfg('ANSWER_STYLE')==='grounded'){
+                $first=writeGrounded($api,$q,$lang,$result['sources'],$context);
+                if(!empty($first['abstained']) && ($alternate=additionalEvidence($db,$q,$result['sources']))){
+                    $result['steps'][]='rescue';
+                    $next=writeGrounded($api,$q,$lang,$alternate,$context);
+                    if($next['status']==='answered'){
+                        $result['sources']=array_merge($alternate,array_slice($result['sources'],0,3));
+                        $first=$next;
+                    }
+                }
+                $result=array_replace($result,$first);
+            }else $result=array_replace($result,(PHP_SAPI!=='cli'||cfg('ANSWER_MODE','evidence')!=='legacy')
                 ? selectEvidence($api,$q,$lang,$result['sources'],$context)
                 : synthesize($api,$q,$lang,$result['sources'],$context));
         }

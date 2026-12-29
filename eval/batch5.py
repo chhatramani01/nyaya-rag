@@ -41,8 +41,12 @@ def keyed(raw):
         else:result[i]=r
     return result
 def generate():
-    packets=json.loads(php('--packets'))
-    assert len(packets)==100
+    if '--rescue' in sys.argv:
+        packets=read('second_pass')
+        for x in packets:x.pop('docs')
+    else:
+        packets=json.loads(php('--packets'))
+        assert len(packets)==100
     model=os.getenv('BENCH_MODEL','qwen/qwen3.8-27b')
     todo=[p for p in packets if p['id'] in wanted()]
     prefix=php('--instruction')

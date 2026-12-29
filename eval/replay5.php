@@ -2,10 +2,11 @@
 declare(strict_types=1);
 if(PHP_SAPI!=='cli')exit(2);
 require __DIR__.'/../src/init.php';
+if(($argv[1]??'')==='--instruction'){echo answerInstruction();exit;}
 $db=corpus();
 function readrun($key){return json_decode(file_get_contents(__DIR__."/v5/$key.json"),true,flags:JSON_THROW_ON_ERROR);}
 $inputs=readrun('prompts');$rank=readrun('ranks');
-if(($argv[1]??'')==='--instruction'){echo answerInstruction();exit;}
+
 $gen=($argv[1]??'')==='--packets'?null:readrun('generation');
 $cases=[];
 foreach($rank as $i=>$row){

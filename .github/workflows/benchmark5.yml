@@ -1,0 +1,23 @@
+name: Release 0.5 benchmark
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/benchmark5.yml]
+permissions:
+  contents: read
+jobs:
+  measure:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || startsWith(github.event.head_commit.message, 'Check evaluation capacity'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Check available providers with a fixed public question
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python3 eval/capacity.py

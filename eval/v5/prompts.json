@@ -1,0 +1,502 @@
+[
+ {
+  "id": 1,
+  "question": "नागरिकताको पुनःप्राप्तिबारे अन्य व्यवस्था संविधानको धारा १३ ले कुन कानूनमा छोडेको छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 2,
+  "question": "Where does Article 54 place the committee monitoring implementation of the state's directive principles and policies?",
+  "lang": "en"
+ },
+ {
+  "id": 3,
+  "question": "संविधानको धारा ५५ अनुसार यस भागको कार्यान्वयन नभएको विषय अदालतमा उठाउन मिल्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 4,
+  "question": "Whose qualifications, electoral process and term does Article 69 use for the Vice-President?",
+  "lang": "en"
+ },
+ {
+  "id": 5,
+  "question": "संविधानमा राष्ट्रपति र उपराष्ट्रपतिको निर्वाचन गर्दा प्रतिनिधित्वमा कस्तो भिन्नता हुनुपर्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 6,
+  "question": "Who sets presidential and vice-presidential pay until the federal act mentioned in Article 72 exists?",
+  "lang": "en"
+ },
+ {
+  "id": 7,
+  "question": "संविधानले नेपालको शासकीय स्वरूप कस्तो मानेको छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 8,
+  "question": "Under Article 79, how are the Prime Minister’s and ministers’ benefits determined before the relevant act is made?",
+  "lang": "en"
+ },
+ {
+  "id": 9,
+  "question": "संविधानको धारा ८८ मा संघीय सांसदले शपथ कहिलेसम्म लिनुपर्ने भनिएको छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 10,
+  "question": "Under Article 90, which bench finally decides whether a federal parliamentarian is disqualified?",
+  "lang": "en"
+ },
+ {
+  "id": 11,
+  "question": "संविधानमा संघीय संसदको सचिवालय किन रहने भनिएको छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 12,
+  "question": "Which schedules specify Parliament’s legislative competence in Article 109?",
+  "lang": "en"
+ },
+ {
+  "id": 13,
+  "question": "संविधानअनुसार विधेयक प्रस्तुतकर्ताले कसको स्वीकृति लिएर विधेयक फिर्ता लिन सक्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 14,
+  "question": "Can the Government of Nepal borrow or give guarantees without authority under federal law under Article 115?",
+  "lang": "en"
+ },
+ {
+  "id": 15,
+  "question": "संविधानको धारा १३५ ले सेवानिवृत्त सर्वोच्च अदालतका न्यायाधीशलाई कस्ता काम गर्न रोक्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 16,
+  "question": "According to Article 136, who has ultimate responsibility for effective judicial administration?",
+  "lang": "en"
+ },
+ {
+  "id": 17,
+  "question": "संविधानको धारा १५५ मा संघीय न्याय सेवाका कर्मचारीको सुविधा र सेवाका शर्त कुन ऐनले निर्धारण गर्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 18,
+  "question": "In whose presence must a province chief take the oath before assuming office under Article 167?",
+  "lang": "en"
+ },
+ {
+  "id": 19,
+  "question": "संविधानको धारा १७१ मा प्रदेश ऐन नबन्दासम्म मुख्यमन्त्रीको पारिश्रमिक कसले तोक्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 20,
+  "question": "When must a provincial assembly member take the oath required by Article 179?",
+  "lang": "en"
+ },
+ {
+  "id": 21,
+  "question": "संविधानको धारा १८१ अनुसार प्रदेश सभा सदस्यको अयोग्यतामा निर्णय गर्ने निकाय कुन हो?",
+  "lang": "ne"
+ },
+ {
+  "id": 22,
+  "question": "Under Article 193, which kinds of committees may a provincial assembly form to organise its work?",
+  "lang": "en"
+ },
+ {
+  "id": 23,
+  "question": "देवानी संहिता अनुसार सम्पत्ति वा आयमा कानूनबिना कर लगाउन सकिन्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 24,
+  "question": "Does Section 24 of the Civil Code permit making someone work against their will?",
+  "lang": "en"
+ },
+ {
+  "id": 25,
+  "question": "मुलुकी देवानी संहिताको दफा ३० मा व्यक्तिको मान्यता कहिलेदेखि पाइन्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 26,
+  "question": "Who resolves a disputed question of legal capacity under Civil Code Section 35?",
+  "lang": "en"
+ },
+ {
+  "id": 27,
+  "question": "देवानी संहिताअनुसार कानूनी व्यक्ति अर्को व्यक्तिको प्रतिनिधि भई काम गर्न सक्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 28,
+  "question": "How long are a married man and woman regarded as spouses under Civil Code Section 85?",
+  "lang": "en"
+ },
+ {
+  "id": 29,
+  "question": "देवानी संहितामा पतिको घर पत्नीको बासस्थान मानिने नियमको अपवाद के हो?",
+  "lang": "ne"
+ },
+ {
+  "id": 30,
+  "question": "What support must spouses arrange for one another under Civil Code Section 89?",
+  "lang": "en"
+ },
+ {
+  "id": 31,
+  "question": "देवानी संहितामा दुवैको मञ्जुरीले सम्बन्ध विच्छेद गर्न कति समय कुर्नुपर्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 32,
+  "question": "Where should a spouse apply for divorce according to Section 96 of the Civil Code?",
+  "lang": "en"
+ },
+ {
+  "id": 33,
+  "question": "मुलुकी देवानी संहिताको दफा ९७ अनुसार सम्बन्ध विच्छेदको निवेदनपछि अदालतले कस्तो प्रयास गर्नुपर्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 34,
+  "question": "Who decides disputed maternity or paternity under Section 110 of the Civil Code?",
+  "lang": "en"
+ },
+ {
+  "id": 35,
+  "question": "मुलुकी देवानी संहिताबमोजिम अपुताली खुला भएपछि कुन हकवालाले अपुताली पाउँछ?",
+  "lang": "ne"
+ },
+ {
+  "id": 36,
+  "question": "What two categories apply even to intangible property under Civil Code Section 252?",
+  "lang": "en"
+ },
+ {
+  "id": 37,
+  "question": "देवानी संहिताअनुसार घर वा बलेसीको पानी कहाँ झार्न पाइँदैन?",
+  "lang": "ne"
+ },
+ {
+  "id": 38,
+  "question": "What minimum distance from adjoining land must I keep when digging a well under Civil Code Section 283?",
+  "lang": "en"
+ },
+ {
+  "id": 39,
+  "question": "मुलुकी देवानी संहिताको दफा २८७ मा अर्काको जग्गा भोगचलन गर्न के चाहिन्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 40,
+  "question": "Can I register another person's land in my own name under Civil Code Section 296?",
+  "lang": "en"
+ },
+ {
+  "id": 41,
+  "question": "मुलुकी देवानी संहितामा आफ्नो निजी सम्पत्ति हस्तान्तरण गर्न अरूको मञ्जुरी चाहिन्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 42,
+  "question": "Can a guardian gift the property of the person under their care under Civil Code Section 423?",
+  "lang": "en"
+ },
+ {
+  "id": 43,
+  "question": "अपराध संहिताको दफा ६ ले कानूनले गर्नैपर्ने वा क्षम्य मानेका कामलाई कसूर मान्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 44,
+  "question": "Can a person be prosecuted and punished in court more than once for the same offence under Penal Code Section 9?",
+  "lang": "en"
+ },
+ {
+  "id": 45,
+  "question": "अपराध संहितामा सक्षम अदालत वा न्यायिक निकायको कारबाहीमा स्वच्छ सुनुवाइबाट वञ्चित गर्न पाइन्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 46,
+  "question": "Can the accused be compelled to testify against themselves under Section 11 of the Penal Code?",
+  "lang": "en"
+ },
+ {
+  "id": 47,
+  "question": "अपराध संहिता अनुसार अभियोग लागेकै आधारमा कसैलाई कसूरदार मान्न मिल्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 48,
+  "question": "Under Penal Code Section 13, below what age is a child's act not considered an offence?",
+  "lang": "en"
+ },
+ {
+  "id": 49,
+  "question": "अपराध संहिताको दफा २७ मा साधारण समझको व्यक्तिले गरेको मामुली हानिको परिणाम के हुन्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 50,
+  "question": "Does intent get examined for strict criminal liability under Section 29 of the Penal Code?",
+  "lang": "en"
+ },
+ {
+  "id": 51,
+  "question": "अपराध संहिताको दफा ३१ अनुसार समूहबाट कसूर भए कसलाई सजाय हुन्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 52,
+  "question": "In calculating life imprisonment under Penal Code Section 42, how many years count and what exception applies?",
+  "lang": "en"
+ },
+ {
+  "id": 53,
+  "question": "सवारी ऐनको दफा ३ अनुसार ठूलो सवारीका लागि तौल र अनुसूचीको सर्त के छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 54,
+  "question": "What weight range and schedule entry define a medium vehicle under Section 4 of the Motor Vehicles and Transport Management Act?",
+  "lang": "en"
+ },
+ {
+  "id": 55,
+  "question": "सवारी ऐनमा सानो सवारी भन्नाले कुन तौल र कुन खण्डका सवारी बुझिन्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 56,
+  "question": "Under Section 29 of the Motor Vehicles and Transport Management Act, may a foreign-registered vehicle be driven here without permission?",
+  "lang": "en"
+ },
+ {
+  "id": 57,
+  "question": "सवारी तथा यातायात व्यवस्था ऐनको दफा ४५ अनुसार चालक अनुमतिपत्र नभई गाडी चलाउन मिल्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 58,
+  "question": "May an owner let an unlicensed person drive their vehicle under Section 46 of the Motor Vehicles and Transport Management Act?",
+  "lang": "en"
+ },
+ {
+  "id": 59,
+  "question": "सवारी ऐनमा अन्तर्राष्ट्रिय चालक अनुमतिपत्र पाएको व्यक्तिले नेपालभर कुन सवारी चलाउन पाउँछ?",
+  "lang": "ne"
+ },
+ {
+  "id": 60,
+  "question": "Which permit is needed to work as a conductor on public vehicles under Section 63 of the Motor Vehicles and Transport Management Act?",
+  "lang": "en"
+ },
+ {
+  "id": 61,
+  "question": "सवारी ऐनमा यात्रीबाहक सार्वजनिक सवारीको अधिकतम सीट सङ्ख्या कुन कागजबाट हेर्नुपर्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 62,
+  "question": "What breaks are required on a passenger public vehicle journey over four hours under Section 103 of the Motor Vehicles and Transport Management Act?",
+  "lang": "en"
+ },
+ {
+  "id": 63,
+  "question": "सवारी ऐनको दफा १०५ ले यात्रासँगै कस्तो टिकट बोक्न भन्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 64,
+  "question": "Is smoking allowed in a public vehicle under Section 110 of the Motor Vehicles and Transport Management Act?",
+  "lang": "en"
+ },
+ {
+  "id": 65,
+  "question": "सवारी ऐनमा मानिस हिंड्ने पेटी नभएको सडकमा कसरी हिँड्ने भनिएको छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 66,
+  "question": "May a driver lend their licence to somebody else to drive under Section 141 of the Motor Vehicles and Transport Management Act?",
+  "lang": "en"
+ },
+ {
+  "id": 67,
+  "question": "वैदेशिक रोजगार ऐनमा कुन मुलुकसँग द्विपक्षीय श्रम सम्झौता गर्न सकिन्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 68,
+  "question": "What is the minimum age for being sent abroad to work under Foreign Employment Act Section 7?",
+  "lang": "en"
+ },
+ {
+  "id": 69,
+  "question": "वैदेशिक रोजगार ऐनअनुसार इजाजतपत्र बिना वैदेशिक रोजगार व्यवसाय गर्न मिल्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 70,
+  "question": "What approval is required to transfer an agency’s ownership or liabilities under Foreign Employment Act Section 14?",
+  "lang": "en"
+ },
+ {
+  "id": 71,
+  "question": "वैदेशिक रोजगार ऐनमा प्रवेशाज्ञाको लागि छनौट भएको कामदारको राहदानी विदेश लैजान कसको स्वीकृति चाहिन्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 72,
+  "question": "How may the government fix minimum remuneration for overseas workers under Section 23 of the Foreign Employment Act?",
+  "lang": "en"
+ },
+ {
+  "id": 73,
+  "question": "कम्पनी ऐनअनुसार कम्पनीको कारोबारमा शेयरधनीको दायित्वको अधिकतम सीमा के हो?",
+  "lang": "ne"
+ },
+ {
+  "id": 74,
+  "question": "Which identifier must appear in documents filed with the Office under Companies Act Section 85?",
+  "lang": "en"
+ },
+ {
+  "id": 75,
+  "question": "कम्पनी ऐनको दफा ११४ अनुसार लेखापरीक्षकले मागेको हिसाब किताब कहिले उपलब्ध गराउनुपर्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 76,
+  "question": "Who sets the auditor's pay and who pays it under the Companies Act, Section 118?",
+  "lang": "en"
+ },
+ {
+  "id": 77,
+  "question": "श्रम ऐनको दफा ५ ले बालबालिकालाई काममा लगाउने विषयमा के रोक लगाउँछ?",
+  "lang": "ne"
+ },
+ {
+  "id": 78,
+  "question": "May a labour supplier charge the workers it supplies a commission under Labour Act Section 67?",
+  "lang": "en"
+ },
+ {
+  "id": 79,
+  "question": "श्रम ऐनमा कार्यस्थलमा दुर्घटना भए रोजगारदाताले कसलाई कहिले सूचना दिनुपर्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 80,
+  "question": "On request after employment ends, what must a certificate of work experience include under Labour Act Section 150?",
+  "lang": "en"
+ },
+ {
+  "id": 81,
+  "question": "मेलमिलाप नियमावली अनुसार मेलमिलापकर्ताको सूची कति पटक अद्यावधिक गर्नुपर्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 82,
+  "question": "When mediation fails after the specified procedure, what must the mediator give the parties under Mediation Rules Rule 34?",
+  "lang": "en"
+ },
+ {
+  "id": 83,
+  "question": "मेलमिलाप नियमावलीको नियम ३६ अनुसार नियुक्तिपछि देवानी र फौज्दारी मुद्दामा कति दिनभित्र समाधान गर्नुपर्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 84,
+  "question": "Under Rule 42 of the Mediation Rules, what may the community provide to support mediation?",
+  "lang": "en"
+ },
+ {
+  "id": 85,
+  "question": "मेलमिलाप नियमावलीअनुसार मेलमिलापकर्ताले कसले बनाएको आचार संहिता पालना गर्नुपर्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 86,
+  "question": "Under Mediation Rules Rule 59, who can delegate powers and to whom?",
+  "lang": "en"
+ },
+ {
+  "id": 87,
+  "question": "वैदेशिक रोजगार नियमावलीमा इजाजतपत्र रद्द भएको जानकारी कसले कसलाई दिनुपर्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 88,
+  "question": "What details must an applicant attach following an advertisement under Rule 15 of the Foreign Employment Rules?",
+  "lang": "en"
+ },
+ {
+  "id": 89,
+  "question": "वैदेशिक रोजगार नियमावलीको नियम २४ अनुसार विदेश जानुअघि करारको अवधिअनुसार कोषमा कति रकम जम्मा गर्नुपर्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 90,
+  "question": "What pay grade is used for the executive director’s monthly remuneration under Rule 34 of the Foreign Employment Rules?",
+  "lang": "en"
+ },
+ {
+  "id": 91,
+  "question": "वैदेशिक रोजगार नियमावलीमा प्रत्येक कामदारको अभिलेख कुन अनुसूचीको ढाँचामा राख्नुपर्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 92,
+  "question": "Under Rule 52 of the Foreign Employment Rules, how may the ministry change schedules?",
+  "lang": "en"
+ },
+ {
+  "id": 93,
+  "question": "स्थानीय तह निर्वाचन नियमावलीको नियम ७ अनुसार मनोनयनपत्र दर्ताको समय सकिएपछि नामावली कहाँ प्रकाशित गर्नुपर्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 94,
+  "question": "Where and when may a candidate file an eligibility objection under Local Level Election Rules Rule 8?",
+  "lang": "en"
+ },
+ {
+  "id": 95,
+  "question": "स्थानीय तह निर्वाचन नियमावलीमा अन्तिम नामावलीमा रहेको उम्मेदवारलाई परिचयपत्र कसले दिन्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 96,
+  "question": "Under Local Level Election Rules Rule 37, who issues entry permits for the polling centre and for the counting site respectively?",
+  "lang": "en"
+ },
+ {
+  "id": 97,
+  "question": "स्थानीय तह निर्वाचन नियमावलीको नियम ४० अनुसार खर्च विवरण कहाँ र कति दिनभित्र बुझाउनुपर्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 98,
+  "question": "What limits the duration of a trek permit under Rule 33 of the Immigration Rules?",
+  "lang": "en"
+ },
+ {
+  "id": 99,
+  "question": "अध्यागमन नियमावलीमा फारामहरू आवश्यकता अनुसार कुन अर्को भाषामा छाप्न मिल्छ?",
+  "lang": "ne"
+ },
+ {
+  "id": 100,
+  "question": "Under Rule 46 of the Immigration Rules, how can the government alter the schedules?",
+  "lang": "en"
+ }
+]

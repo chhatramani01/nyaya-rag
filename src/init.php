@@ -69,6 +69,7 @@ function providers(): array {
     return array_values(array_unique($names));
 }
 require_once __DIR__.'/evidence.php';
+require_once __DIR__.'/grounding.php';
 require_once __DIR__.'/project.php';
 require_once __DIR__.'/topics.php';
 require_once __DIR__.'/cloud.php';

@@ -28,9 +28,9 @@ function redisRequest(array $cmd):?string {
 }
 function cacheIdentity(string $q,string $cat,string $lang,bool $online):array {
     $config=[];
-    foreach(['ANSWER_MODE','PINECONE_HOST','PINECONE_NAMESPACE','VECTOR_MODE','PROVIDERS','GOOGLE_MODEL',
+    foreach(['ANSWER_MODE','ANSWER_STYLE','PINECONE_HOST','PINECONE_NAMESPACE','VECTOR_MODE','PROVIDERS','GOOGLE_MODEL',
       'OPENROUTER_MODEL','GROQ_MODEL','GROQ_FALLBACK_MODEL','GRAPH_PYTHON','AGENT_REWRITE','REVIEW_CLAIMS','EXACT_LOOKUP'] as $k)$config[$k]=cfg($k);
-    $id='nyaya:research:'.hash_hmac('sha256',json(['v4.0.2','2149d57ac280',$q,$cat,$lang,$online,$config]),cfg('APP_SECRET'));
+    $id='nyaya:research:'.hash_hmac('sha256',json(['v5.0.0','2149d57ac280',$q,$cat,$lang,$online,$config]),cfg('APP_SECRET'));
     return [$id,hash_hmac('sha256','value:'.$id,cfg('APP_SECRET'),true)];
 }
 function researchQuery(PDO $db,Cloud $api,string $q,string $cat,string $lang,bool $online):array {

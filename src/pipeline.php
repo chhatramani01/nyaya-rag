@@ -132,7 +132,8 @@ function ask(PDO $db,Cloud $api,string $q,string $type,string $lang,bool $online
             if ($context!=='' && mb_strlen($q)<90 && !preg_match('/(?:धारा|article|section|दफा|नियम)\s*[०-९0-9]/iu',$q)) {
                 $query.=' '.mb_substr($context,0,300);
             }
-            $result=array_replace($result,retrieve($db,$api,$query,$type,$online));
+            $result=array_replace($result,cfg('ANSWER_STYLE')==='grounded'
+                ? groundedSearch($db,$api,$query,$type,$online) : retrieve($db,$api,$query,$type,$online));
             $result['retrieval_ms']=round((hrtime(true)-$started)/1e6,1);
             if ($result['sources']) $result['status']='sources_only';
         } elseif ($op==='refine') {
@@ -155,7 +156,9 @@ function ask(PDO $db,Cloud $api,string $q,string $type,string $lang,bool $online
         } elseif ($op==='expand') {
             $result['sources']=expand($db,$result['sources']);
         } elseif ($op==='answer' && $online && providers() && $result['sources']) {
-            $result=array_replace($result,(PHP_SAPI!=='cli'||cfg('ANSWER_MODE','evidence')!=='legacy')
+            if(cfg('ANSWER_STYLE')==='grounded')
+                $result=array_replace($result,writeGrounded($api,$q,$lang,$result['sources'],$context));
+            else $result=array_replace($result,(PHP_SAPI!=='cli'||cfg('ANSWER_MODE','evidence')!=='legacy')
                 ? selectEvidence($api,$q,$lang,$result['sources'],$context)
                 : synthesize($api,$q,$lang,$result['sources'],$context));
         }

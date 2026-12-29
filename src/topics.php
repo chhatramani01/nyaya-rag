@@ -51,11 +51,27 @@ function rankedLookup(PDO $db,string $q,string $type,string $num,array $terms,ar
     if(!$law || !$terms)return $lex;
     $topics=array_values(array_filter($terms,fn($t)=>!str_contains($law,$t)&&!in_array($t,['बालबालिकाले','अन्तर्गत','श्रम','सम्बन्धी','उपभोक्ताको','अध्यागमन','नियमावलीमा','बालबालि','आफ्नो','नियमावली','ऐनले'],true)));
     if($topics)$terms=$topics;
+    if(str_starts_with($law,'बाल')){
+        $filtered=array_filter($terms,fn($t)=>!in_array($t,['बाल','बालकको','बालबालिकाको','फाराम','बालबालिकालाई','भन्छ','ऐनमा','बालबालिका','बालक','आफ्नो','कसबाट','पाउँछन्','वर्ष'],true));
+        if($filtered)$terms=array_values($filtered);
+        foreach(['age|उमेर'=>'उमेर','care|हेरचाह'=>'हेरचाह संरक्षण','मुनिका|सिकाइ|learning'=>'सिक्न शिक्षा प्रारम्भिक','कुरा राख|speak|expression'=>'अभिव्यक्ति स्वतन्त्रता','club|क्लब'=>'क्लब संस्था','minimum|न्यूनतम'=>'पूरा'] as $re=>$extra)
+            if(preg_match('~'.$re.'~iu',$q))array_push($terms,...explode(' ',$extra));
+    }
     $where='u.law LIKE ? AND terms MATCH ?';
     $args=[$law.'%',implode(' OR ',array_map(fn($s)=>'"'.$s.'"',$terms))];
     if($type){$where.=' AND u.category=?';$args[]=$type;}
     if($num!==''){$where.=' AND u.num=?';$args[]=$num;}
-    $matching=rows($db,'SELECT '.COLUMNS.' FROM terms JOIN chunks c ON c.id=terms.rowid JOIN units u ON u.uid=c.uid WHERE '.$where.' ORDER BY bm25(terms,0,7,1),c.id LIMIT 16',$args);
+    // Restrict FTS5 to the range of the named law. Recheck its name in SQL.
+    // The 0.3 retrieval index has no bounds table. Its slower path is still valid.
+    try{
+        $fast=new PDO('sqlite:'.ROOT.'/var/retrieval.sqlite',null,null,[PDO::SQLITE_ATTR_OPEN_FLAGS=>PDO::SQLITE_OPEN_READONLY]);
+        $bounds=rows($fast,"SELECT min(lo) AS lo,max(hi) AS hi FROM bounds WHERE law LIKE ? AND (category=? OR ?='')",[$law.'%',$type,$type])[0];
+        if($bounds['lo']!==null){
+            $where.=' AND terms.rowid BETWEEN ? AND ?';
+            $args[]=$bounds['lo'];$args[]=$bounds['hi'];
+        }
+    }catch(PDOException){}
+    $matching=rows($db,'SELECT '.COLUMNS.' FROM terms JOIN chunks c ON c.id=terms.rowid JOIN units u ON u.uid=c.uid WHERE '.$where.' ORDER BY bm25(terms,0,7,1),c.id LIMIT 40',$args);
     $scores=[];
     foreach($matching as $i=>$r){
         $weight=1/(3+$i);
@@ -63,6 +79,7 @@ function rankedLookup(PDO $db,string $q,string $type,string $num,array $terms,ar
             if(mb_strlen($term)<3)continue;
             $weight+=str_contains($r['heading'],$term)?.19:0;
             $weight+=str_contains($r['passage'],$term)?.085:0;
+            if(str_starts_with($law,'बाल') && str_contains(mb_substr($r['passage'],0,120),$term))$weight+=.18;
         }
         $scores[$r['id']]=$weight;
     }

@@ -99,6 +99,10 @@ class Cloud {
             $data['reasoning_effort']='low';
             $data['response_format']=['type'=>'json_object'];
         }
+        if($name==='groq' && str_starts_with($model,'qwen/')){
+            $data['reasoning_effort']='none';
+            $data['response_format']=['type'=>'json_object'];
+        }
         if($name==='openrouter' && $model==='openrouter/free') {
             $data['response_format']=['type'=>'json_object'];
             $data['reasoning']=['effort'=>'low'];

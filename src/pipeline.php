@@ -155,12 +155,12 @@ function ask(PDO $db,Cloud $api,string $q,string $type,string $lang,bool $online
         } elseif ($op==='expand') {
             $result['sources']=expand($db,$result['sources']);
         } elseif ($op==='answer' && $online && providers() && $result['sources']) {
-            $result=array_replace($result,cfg('ANSWER_MODE','evidence')==='evidence'
+            $result=array_replace($result,(PHP_SAPI!=='cli'||cfg('ANSWER_MODE','evidence')!=='legacy')
                 ? selectEvidence($api,$q,$lang,$result['sources'],$context)
                 : synthesize($api,$q,$lang,$result['sources'],$context));
         }
         $top=$result['sources'][0]??null;
-        $refine=cfg('ANSWER_MODE','evidence')!=='evidence' && $op==='retrieve' && $online && providers() && cfg('AGENT_REWRITE','0')==='1'
+        $refine=PHP_SAPI==='cli' && cfg('ANSWER_MODE','evidence')==='legacy' && $op==='retrieve' && $online && providers() && cfg('AGENT_REWRITE','0')==='1'
             && plan($q,$type)[1]==='' && (!$top || ($context!=='' && mb_strlen($q)<60)
                 || (count(plan($q,$type)[2])<3 && preg_match('/[a-z]/i',$q)));
         return ['refine'=>$refine,'found'=>(bool)$top,'long'=>$top && $top['total']>mb_strlen($top['passage']),

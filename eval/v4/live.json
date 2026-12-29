@@ -1,0 +1,3899 @@
+[
+ {
+  "id": 1,
+  "ms": 688,
+  "sources": [
+   4,
+   269,
+   378,
+   76,
+   310,
+   184
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 424,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 393,
+   "llm": 263
+  },
+  "choice": 1,
+  "draft": "नेपालको संविधान",
+  "proof": "3e42af7ff7f2f453202f7e7065bcaf7c735a9e658e66ad56d419ffb868a86870",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "ms": 511,
+  "sources": [
+   5,
+   55,
+   59,
+   54,
+   23,
+   56
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 310,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 305,
+   "llm": 200
+  },
+  "choice": 1,
+  "draft": "The sovereign and state power of Nepal resides in the Nepali people.",
+  "proof": "0bb2300c9d7f88e388e1acb4e30529d4439907108a3368b69c635e969a8d322f",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "ms": 602,
+  "sources": [
+   7,
+   120,
+   4,
+   378,
+   340,
+   298
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 289.8,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 264,
+   "llm": 311
+  },
+  "choice": 1,
+  "draft": "नेपाल स्वतन्त्र, अविभाज्य, सार्वभौमसत्ता सम्पन्न, धर्मनिरपेक्ष, समावेशी, लोकतन्त्रात्मक, समाजवाद उन्मुख, संघीय लोकतान्त्रिक गणतन्त्रात्मक राज्य हो।",
+  "proof": "c6870127139c3d2a7a4d84b723ae73267b880ada6aa58ea71106769f844ee67a",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "ms": 610,
+  "sources": [
+   9,
+   116,
+   12,
+   321,
+   316,
+   249
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 293.1,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 282,
+   "llm": 316
+  },
+  "choice": 1,
+  "draft": "All mother tongues spoken in Nepal are national languages.",
+  "proof": "c0a6ab9a1704306f4e3259a235de7daeb64aea2fb13f498f92a4493b2477da1e",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "ms": 482,
+  "sources": [
+   39,
+   354,
+   10,
+   355,
+   394,
+   41
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 289.1,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 265,
+   "llm": 192
+  },
+  "choice": 3,
+  "draft": "देवनागरी लिपिमा लेखिने नेपाली भाषा नेपालको सरकारी कामकाजको भाषा हुनेछ ।",
+  "proof": "d52e53a9f4032f5c39eb90c3236702b5ea9e15ef731148a5fd6220ce883a21a6",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "ms": 483,
+  "sources": [
+   11,
+   386,
+   384,
+   12,
+   388,
+   116
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 211.1,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 202,
+   "llm": 270
+  },
+  "choice": 1,
+  "draft": "The flag’s background is crimson.",
+  "proof": "31a7b2153e33126a60a2d9c0b86a1001a1232ba547a9e2b3454560d86b88b767",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "ms": 713,
+  "sources": [
+   12,
+   387,
+   11,
+   393,
+   300,
+   299
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 268.1,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 254,
+   "llm": 443
+  },
+  "choice": 1,
+  "draft": "नेपालको राष्ट्रिय गान अनुसूची‑२ मा उल्लेख गरिएको छ।",
+  "proof": "a8d3bd90ea64e068df95d59bb273936b5c6813edf9bfc19c6b3b25118dd4d1ef",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "ms": 789,
+  "sources": [
+   13,
+   357,
+   18,
+   19,
+   16,
+   15
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 308,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 301,
+   "llm": 480
+  },
+  "choice": 1,
+  "draft": "No Nepali citizen can be deprived of the right to acquire citizenship.",
+  "proof": "3a92b1922bc222709670d257001b3f0d0904ef83ba11d6f3915f5fed1367b218",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "ms": 572,
+  "sources": [
+   269,
+   20,
+   274,
+   378,
+   15,
+   326
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 191.1,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 153,
+   "llm": 380
+  },
+  "choice": 2,
+  "draft": "मृत्युदण्डको सजाय दिने गरी कानून बनाइने छैन।",
+  "proof": "876144aed86627fb63341682b0559d3975b228eda1fcef506882414f31da9df1",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "ms": 523,
+  "sources": [
+   26,
+   27,
+   130,
+   227,
+   29,
+   129
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "expand",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 285.6,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 280,
+   "llm": 236
+  },
+  "choice": 1,
+  "draft": "A person must be informed of the reason for their arrest.",
+  "proof": "7d04fb5e5ff169cbe0e5d5f4ba76592b9ab606b713ec3fd5634d7c7713af42fb",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "ms": 9038,
+  "sources": [
+   28,
+   177,
+   165,
+   209,
+   26,
+   164
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 189.1,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 164,
+   "llm": 8848
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 408
+   },
+   {
+    "provider": "google",
+    "code": 503
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "ms": 325,
+  "sources": [
+   29,
+   26,
+   226,
+   129,
+   46,
+   95
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 170.5,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 166,
+   "llm": 154
+  },
+  "choice": 1,
+  "draft": "Persons detained or in custody shall not be subjected to physical or mental torture, cruel, inhuman or degrading treatment.",
+  "proof": "91948e48507d9fe9aacc324f77154e186bdb9ea826b03924b2769f05b937b27e",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "ms": 492,
+  "sources": [
+   30,
+   16,
+   364,
+   365,
+   373,
+   125
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 246.1,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 225,
+   "llm": 245
+  },
+  "choice": 1,
+  "draft": "संविधानले निवारक नजरबन्दको अनुमति केवल पर्याप्त आधार भएमा मात्र दिन्छ।",
+  "proof": "e077ace1a116cbca78bc52f87763251f52f07ce4cae5afb5b355cb036b1aea4d",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "ms": 604,
+  "sources": [
+   31,
+   315,
+   25,
+   207,
+   67,
+   177
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 206,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 199,
+   "llm": 397
+  },
+  "choice": 1,
+  "draft": "No person shall be subjected to untouchability or discrimination on the basis of origin, caste, community, occupation, profession, or physical condition in any private or public place.",
+  "proof": "9f276b0b42863ad56e20ef97ad12bd56fec886c5017b04eae023687f89a27ed5",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "ms": 355,
+  "sources": [
+   32,
+   15,
+   14,
+   254,
+   24,
+   96
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 155.6,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 124,
+   "llm": 199
+  },
+  "choice": 1,
+  "draft": "प्रत्येक नागरिकलाई सम्पत्ति आर्जन गर्ने, भोग गर्ने, बेचबिखन गर्ने, व्यावसायिक लाभ प्राप्त गर्ने र अन्य कारोबार गर्ने हक हुनेछ।",
+  "proof": "8d528eef96c9416ec9375846bfafeddafff11f4ab87eeb3851d2713a622779b2",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "ms": 22002,
+  "sources": [
+   34,
+   176,
+   163,
+   32,
+   302,
+   25
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 266.6,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 251,
+   "llm": 21733
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 408
+   },
+   {
+    "provider": "google",
+    "code": 408
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "ms": 443,
+  "sources": [
+   36,
+   29,
+   31,
+   30,
+   52,
+   45
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 159.7,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 149,
+   "llm": 282
+  },
+  "choice": 1,
+  "draft": "प्रत्येक व्यक्तिलाई शोषण विरुद्धको हक हुनेछ।",
+  "proof": "5eea1d68ec2d80cc96a9a5244c523f13a5075750f08b4eb80dfbad57487e7431",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "ms": 538,
+  "sources": [
+   39,
+   10,
+   355,
+   354,
+   387,
+   394
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 206.5,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 201,
+   "llm": 330
+  },
+  "choice": 1,
+  "draft": "Each person and community has the right to use their own language.",
+  "proof": "32d482d905559c927826a6f0a2340778a7e33cea6cd5dc1276b5c4d8a8c93b8d",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "ms": 619,
+  "sources": [
+   40,
+   4,
+   364,
+   365,
+   373,
+   68
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 249.5,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 235,
+   "llm": 369
+  },
+  "choice": 1,
+  "draft": "प्रत्येक नागरिकलाई रोजगारीको हक हुनेछ।",
+  "proof": "a9228898389a2e9729e55a4ebf79671dbeedf06428a95ee7d837192f2038cee2",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "ms": 413,
+  "sources": [
+   41,
+   33,
+   271,
+   192,
+   67,
+   343
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 214.7,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 207,
+   "llm": 197
+  },
+  "choice": 1,
+  "draft": "Each worker has the right to fair labour practices.",
+  "proof": "512f7fd0abc005e8adac28fc2d5615b4e86d80592d2a654e55b1322075b425c7",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "ms": 452,
+  "sources": [
+   42,
+   397,
+   38,
+   391,
+   394,
+   398
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 209.3,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 187,
+   "llm": 241
+  },
+  "choice": 1,
+  "draft": "प्रत्येक नागरिकलाई राज्यबाट आधारभूत स्वास्थ्य सेवा निःशुल्क प्राप्त गर्ने हक हुनेछ",
+  "proof": "c695e0dc2dde2ccf54063ee51941ba632e3bc86d8c278f57612b83c5f1371660",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "ms": 343,
+  "sources": [
+   43,
+   66,
+   106,
+   129,
+   128,
+   133
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 204,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 199,
+   "llm": 137
+  },
+  "choice": 1,
+  "draft": "Each citizen has a right to food.",
+  "proof": "33322010b952ab29876592f8e5cbf6f896574f1f9697407a5e5e8bf0618e0c6b",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "ms": 6781,
+  "sources": [
+   44,
+   361,
+   168,
+   350,
+   53,
+   362
+  ],
+  "status": "answered",
+  "provider": "openrouter",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 217.2,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 206,
+   "llm": 6561
+  },
+  "choice": 1,
+  "draft": "प्रत्येक नागरिकलाई उपयुक्त आवासको हक हुन्छ।",
+  "proof": "d37debc2d261f178d5ff9e0236291fafa366ed3d8b90194a601490bd223e98eb",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "ms": 632,
+  "sources": [
+   45,
+   16,
+   310,
+   265,
+   308,
+   266
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 172,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 168,
+   "llm": 459
+  },
+  "choice": 1,
+  "draft": "Each woman shall have equal lineage rights without gender discrimination.",
+  "proof": "7fe001f7435233ab70ba013f9d3fc583af083c7c9f59776e858e2ca00ab1da68",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "ms": 445,
+  "sources": [
+   46,
+   78,
+   375,
+   157,
+   4,
+   359
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 210,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 191,
+   "llm": 234
+  },
+  "choice": 1,
+  "draft": "प्रत्येक बालबालिकालाई आफ्नो पहिचान सहित नामकरण र जन्मदर्ताको हक हुनेछ ।",
+  "proof": "b6219411efe8882c7efe4f67c72eaed02c6ce76b2a18f99c1555756425b99c06",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "ms": 688,
+  "sources": [
+   47,
+   315,
+   313,
+   316,
+   314,
+   54
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 259.5,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 253,
+   "llm": 428
+  },
+  "choice": 1,
+  "draft": "The Constitution guarantees Dalits the right to participate in all state bodies on the basis of proportional inclusiveness.",
+  "proof": "05e90cefce08099966d2ec4dd095afb569b2a203b302b1d3694541a60dda51a8",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "ms": 570,
+  "sources": [
+   48,
+   7,
+   120,
+   320,
+   14,
+   24
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 176,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 161,
+   "llm": 393
+  },
+  "choice": 1,
+  "draft": "ज्येष्ठ नागरिकलाई राज्यबाट विशेष संरक्षण तथा सामाजिक सुरक्षाको हक हुनेछ ।",
+  "proof": "3a72b27134e0caa8afa660fc47a301c8cd609d64b4a959b0ca12efa1f8b24f44",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "ms": 4839,
+  "sources": [
+   51,
+   293,
+   188,
+   66,
+   292,
+   190
+  ],
+  "status": "answered",
+  "provider": "openrouter",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 211.2,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 199,
+   "llm": 4625
+  },
+  "choice": 1,
+  "draft": "Every consumer has a constitutional right to quality goods and services.",
+  "proof": "8290bdb952d2db476046444fe63ded9d23d6de2cc3d9bb61ee6aa42148b0eb0a",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "ms": 575,
+  "sources": [
+   52,
+   15,
+   14,
+   38,
+   18,
+   43
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 208.4,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 196,
+   "llm": 366
+  },
+  "choice": 1,
+  "draft": "कुनै पनि नेपाली नागरिकलाई देश निकाला गरिने छैन।",
+  "proof": "aef0e01c3ad412908b1d1957b7374dc0294946bd7e81ee4e8dfa63029180aaa2",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "ms": 449,
+  "sources": [
+   53,
+   163,
+   338,
+   176,
+   42,
+   337
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 254.8,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 248,
+   "llm": 193
+  },
+  "choice": 1,
+  "draft": "The Constitution guarantees the right to constitutional remedies for the enforcement of fundamental rights.",
+  "proof": "8a501a43530fa3e6ccb45c22485ee3a6c7f506534d89f30c5200ccc2cd0cb75b",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "ms": 972,
+  "sources": [
+   54,
+   315,
+   310,
+   163,
+   176,
+   73
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 251.6,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 230,
+   "llm": 719
+  },
+  "choice": 1,
+  "draft": "यस भागद्वारा प्रदत्त हकहरूको कार्यान्वयनका लागि आवश्यकता अनुसार राज्यले यो संविधान प्रारम्भ भएको तीन वर्षभित्र कानूनी व्यवस्था गर्नेछ ।",
+  "proof": "fab51a46bc52db9a406edd25597e2afda9cc5c02ac50fbdde8835d27ebf11897",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "ms": 8956,
+  "sources": [
+   76,
+   105,
+   134,
+   275,
+   279,
+   153
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 170.7,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 158,
+   "llm": 8781
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 408
+   },
+   {
+    "provider": "google",
+    "code": 503
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "ms": 689,
+  "sources": [
+   82,
+   268,
+   108,
+   298,
+   309,
+   47
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 179.2,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 176,
+   "llm": 508
+  },
+  "choice": 1,
+  "draft": "राष्ट्रपति नेपालको राष्ट्राध्यक्ष हो।",
+  "proof": "7ba445d4be51cec34e892dbe8a5d0a9743837024181771492f26ff8a1e668949",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "ms": 501,
+  "sources": [
+   84,
+   83,
+   346,
+   85,
+   268,
+   82
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 277.3,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 264,
+   "llm": 222
+  },
+  "choice": 1,
+  "draft": "The President’s ordinary term is five years from the date of election.",
+  "proof": "5b2d3f1b796c695585de2fb3459cb1fd7fb93740819560f521948e49dc5ae0b6",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "ms": 794,
+  "sources": [
+   105,
+   365,
+   364,
+   211,
+   134,
+   111
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 275,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 257,
+   "llm": 518
+  },
+  "choice": 1,
+  "draft": "प्रतिनिधि सभा र राष्ट्रिय सभा",
+  "proof": "0f00047210f9b95a10516d02a3d70a872e471d408d3e5fd5768690e91b310e08",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "ms": 410,
+  "sources": [
+   108,
+   268,
+   109,
+   215,
+   112,
+   364
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 185.2,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 170,
+   "llm": 224
+  },
+  "choice": 1,
+  "draft": "The term of the House of Representatives shall be five years unless dissolved earlier.",
+  "proof": "e7307932df4a9ff6e5e557c51507ba7f2fec390182b86b4b5f8ce25aadd20688",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "ms": 9090,
+  "sources": [
+   109,
+   105,
+   262,
+   129,
+   270,
+   268
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 155.4,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 135,
+   "llm": 8932
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 408
+   },
+   {
+    "provider": "google",
+    "code": 503
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "ms": 189,
+  "sources": [
+   157
+  ],
+  "status": "unverified",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "exact",
+  "retrieval_ms": 0.3,
+  "engine": "PHP",
+  "timings": {
+   "llm": 187
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "ms": 581,
+  "sources": [
+   168,
+   350,
+   362,
+   361,
+   281,
+   53
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 344.5,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 331,
+   "llm": 235
+  },
+  "choice": 1,
+  "draft": "संवैधानिक इजलास सर्वोच्च अदालतमा रहन्छ।",
+  "proof": "64ec250cbb387bf23aa78c29063978f4fa3ccc343340cfd03a338eda2b641fc9",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "ms": 596,
+  "sources": [
+   211,
+   364,
+   105,
+   365,
+   246,
+   198
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 201.2,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 192,
+   "llm": 394
+  },
+  "choice": 1,
+  "draft": "The provincial legislature is unicameral, known as the Provincial Assembly.",
+  "proof": "22cedab0cb5a980e5068cd69469de8fdc5c902407771269fd4c81bbdf86b52d6",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "ms": 649,
+  "sources": [
+   19953,
+   19952,
+   20133
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 223.5,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 160,
+   "llm": 424
+  },
+  "choice": 1,
+  "draft": "समान कामको लागि पारिश्रमिकमा लिङ्गको आधारमा भेदभाव गर्न हुँदैन।",
+  "proof": "e8fa38837bd5356b5d8dea0d2cd0f488516513e3d6938ec8164bb63371a09856",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "ms": 6584,
+  "sources": [
+   19959,
+   20112,
+   20119,
+   20054
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 308.7,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 301,
+   "llm": 5593
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 422
+   },
+   {
+    "provider": "google",
+    "code": 503
+   },
+   {
+    "provider": "google",
+    "code": 503
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "ms": 471,
+  "sources": [
+   19965,
+   19979,
+   20104,
+   19968,
+   19963,
+   20105
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 208.9,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 152,
+   "llm": 261
+  },
+  "choice": 1,
+  "draft": "रोजगारदाताले श्रमिकलाई आंशिक समयको लागि काममा लगाउन सक्नेछ।",
+  "proof": "7042d67575d0813fc303a3044dc637a3fc13574abcc1e4489bfc70869d31eaf6",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "ms": 452,
+  "sources": [
+   19966,
+   19965,
+   20119,
+   20140,
+   19948,
+   20054
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 226.4,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 205,
+   "llm": 225
+  },
+  "choice": 1,
+  "draft": "A part‑time worker cannot be prohibited from working elsewhere under the Labour Act.",
+  "proof": "96601dce63f5aee69d350abd1bd08e98062a58be83cb2e4254a2cd5dd76078e7",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "ms": 721,
+  "sources": [
+   19972,
+   19958,
+   19957,
+   19963,
+   19974,
+   19959
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 193.6,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 165,
+   "llm": 526
+  },
+  "choice": 1,
+  "draft": "रोजगारदाताले विदेशी श्रमिकसँग रोजगार सम्झौता गर्दा र त्यस श्रमिकले गर्नु पर्ने काम, निजको सेवा, शर्त तथा सुविधा सम्बन्धी कुराको जानकारी श्रमिकले बुझ्ने भाषा वा अंग्रेजी भाषामा गर्नु गराउनु पर्नेछ।",
+  "proof": "b455fd6e3bc58352a6100354a0b1bcd3c11b2ee70fcd8829ae52c00ea390dcf8",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "ms": 359,
+  "sources": [
+   19978,
+   20135,
+   19995,
+   19982,
+   20061,
+   19965
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 173.3,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 140,
+   "llm": 184
+  },
+  "choice": 1,
+  "draft": "The overtime pay multiplier is one and a half times the regular wage.",
+  "proof": "3a3c7e1dabcb7bef2cc85b299acf56385ff5292a0e7307ad18b24948f5684b99",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "ms": 8952,
+  "sources": [
+   20037,
+   20038,
+   19980,
+   20006,
+   20105,
+   19968
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "expand",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 195.2,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 168,
+   "llm": 8753
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 408
+   },
+   {
+    "provider": "google",
+    "code": 503
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "ms": 433,
+  "sources": [
+   19983,
+   20136,
+   19995,
+   20088
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 232.6,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 205,
+   "llm": 199
+  },
+  "choice": 1,
+  "draft": "A worker who has completed one year of service is entitled to an annual salary increment equal to at least half a day's basic monthly remuneration.",
+  "proof": "0306d1313ff8f62aaf5774e1b15cf44354d35fef7da106d9ca957d317df78907",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "ms": 637,
+  "sources": [
+   19984,
+   16797,
+   6627,
+   3143,
+   9991,
+   19981
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 229.4,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 199,
+   "llm": 406
+  },
+  "choice": 1,
+  "draft": "प्रत्येक श्रमिकले खाईपाई आएको एक महिनाको आधारभूत पारिश्रमिक बराबरको रकम प्रत्येक वर्ष चाडपर्व खर्चको रूपमा पाउनेछ।",
+  "proof": "5748908b6b0a529555a803950066a8abc71430a65cd0c9d7f2104f3dc169d23a",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "ms": 423,
+  "sources": [
+   19988,
+   19990,
+   19991,
+   19992,
+   19999,
+   19989
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 235.5,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 223,
+   "llm": 186
+  },
+  "choice": 1,
+  "draft": "Each worker is entitled to one day of weekly leave per week.",
+  "proof": "b00e184554bcb4408f9641b0556c241660f682d49bbf9478938b6bb917d3272f",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "ms": 411,
+  "sources": [
+   19990,
+   19989,
+   19991,
+   19968,
+   19997,
+   19992
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 264.2,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 209,
+   "llm": 145
+  },
+  "choice": 1,
+  "draft": "साप्ताहिक बिदा वा सार्वजनिक बिदाको दिन काम गरेबापत सट्टा बिदा पाउनेछ।",
+  "proof": "a0ce9d5c951603014f10ef4f4244c41bd041859507eb4617bd5ebc3256e7af1a",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "ms": 22002,
+  "sources": [
+   19991,
+   19997,
+   19990,
+   19988,
+   19989,
+   19999
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 229.9,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 213,
+   "llm": 21769
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 408
+   },
+   {
+    "provider": "google",
+    "code": 408
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "ms": 467,
+  "sources": [
+   19996,
+   19999,
+   19990,
+   19997,
+   19992
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 188.5,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 166,
+   "llm": 278
+  },
+  "choice": 1,
+  "draft": "किरिया बिदा अवधि तेह्र दिन हो।",
+  "proof": "f7db17ced69bae8c6c09f85954d8a30f68c33bffbfc6fcf17cde30838ffe5a17",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "ms": 694,
+  "sources": [
+   19997,
+   19991,
+   19990,
+   19988,
+   19999,
+   19992
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 201.2,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 182,
+   "llm": 492
+  },
+  "choice": 1,
+  "draft": "A worker may accumulate up to 90 days of home leave.",
+  "proof": "2da20f7effb0412aa68b4ca6b004fc3f54563887ca579cbd51cd5663b51a76b9",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "ms": 693,
+  "sources": [
+   20000,
+   14024,
+   19985,
+   7071,
+   3132,
+   20583
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 252.4,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 226,
+   "llm": 439
+  },
+  "choice": 1,
+  "draft": "दश प्रतिशत",
+  "proof": "7167a04e5f3908acb46c95059c313f5cad1df70892c4da73f0fbf3169e63250b",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "ms": 892,
+  "sources": [
+   20001,
+   19995
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 223.2,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 207,
+   "llm": 668
+  },
+  "choice": 1,
+  "draft": "8.33% of basic pay is allocated for gratuity.",
+  "proof": "ba2907c56d1d543a26da407d651c514e7b95d9da4173a0381e140d36cb571402",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "ms": 483,
+  "sources": [
+   22567,
+   22570,
+   22592
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 218.8,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 198,
+   "llm": 263
+  },
+  "choice": 2,
+  "draft": "सूचना अधिकारीको व्यवस्था सार्वजनिक निकायले आफ्नो कार्यालयमा रहेको सूचना प्रवाह गर्ने प्रयोजनको लागि सूचना अधिकारीको व्यवस्था गर्नेछ।",
+  "proof": "117a873b9517960564ccccca32cf6b18e677cfbcfc8c7b75db7f7ae83b2719f4",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "ms": 417,
+  "sources": [
+   22574,
+   22596,
+   22573,
+   22592,
+   22569
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 239.9,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 227,
+   "llm": 176
+  },
+  "choice": 1,
+  "draft": "The initial complaint period for a refusal is seven days.",
+  "proof": "0893724a805a484a798bcf677f12c77b22e5c1392a479f1b27f1519ec31e37eb",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "ms": 22002,
+  "sources": [
+   22576,
+   22575,
+   22599,
+   22592
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 274.4,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 218,
+   "llm": 21723
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 408
+   },
+   {
+    "provider": "google",
+    "code": 408
+   }
+  ]
+ },
+ {
+  "id": 60,
+  "ms": 615,
+  "sources": [
+   22576,
+   22596,
+   22592,
+   22566,
+   22567
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 172.4,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 152,
+   "llm": 441
+  },
+  "choice": 1,
+  "draft": "An independent National Information Commission will be established to protect, promote, and enforce the right to information.",
+  "proof": "da703a6075a9686f12612cecfdffbdc5f62fc3b3e5558f4f9444a6410d69d9a2",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 61,
+  "ms": 393,
+  "sources": [
+   22579,
+   8551,
+   8552,
+   8553,
+   22580,
+   22576
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 157.3,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 135,
+   "llm": 235
+  },
+  "choice": 1,
+  "draft": "प्रमुख सूचना आयुक्तको पदावधि पाँच वर्षको हुन्छ।",
+  "proof": "e15b1431469d71da3b263cc6e603605ba6b81c8b637c9df5aa0866d52162c0c4",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "ms": 561,
+  "sources": [
+   3191,
+   3192,
+   3188,
+   3187,
+   3183
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "expand",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 193.3,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 161,
+   "llm": 366
+  },
+  "choice": 1,
+  "draft": "The manufacturer must affix a label on the product.",
+  "proof": "55f423563b578e59e8e24900e80ab0808c0c58d1b8f00cec55bc10bdb0f652fb",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 63,
+  "ms": 454,
+  "sources": [
+   3194,
+   3193,
+   3247,
+   3211,
+   3197,
+   3196
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "expand",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 219.8,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 197,
+   "llm": 232
+  },
+  "choice": 1,
+  "draft": "उत्पादकको दायित्व भनेको क्षतिपूर्ति दिने दायित्व निजको हुनेछ।",
+  "proof": "97138666ed29d8e994e9d9a358f9b3af205e72b92856e8a856f102453c87d654",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "ms": 553,
+  "sources": [
+   3198,
+   3187,
+   3247,
+   3211,
+   3194
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 175.8,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 155,
+   "llm": 376
+  },
+  "choice": 1,
+  "draft": "A seller must sell goods without discrimination, keep them safe and of quality, and provide a guarantee.",
+  "proof": "5bc147153dbd019129ddff542ad733e72641e205c7d1d9d0bdf9e5d6810dc6a7",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 65,
+  "ms": 475,
+  "sources": [
+   3201,
+   3189,
+   3211,
+   3226
+  ],
+  "status": "answered",
+  "provider": "groq",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 322,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 281,
+   "llm": 152
+  },
+  "choice": 1,
+  "draft": "सात दिनभित्र फिर्ता गर्न सकिन्छ।",
+  "proof": "9ab97c6eaa9750e35410f25d6fe5950fc932267b9a1a4976facf4ec651e4b94e",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "ms": 22002,
+  "sources": [
+   3211,
+   3212,
+   3213,
+   3214,
+   3221,
+   3187
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "expand",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 206.6,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 177,
+   "llm": 21791
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 408
+   },
+   {
+    "provider": "google",
+    "code": 408
+   }
+  ]
+ },
+ {
+  "id": 67,
+  "ms": 22003,
+  "sources": [
+   19658,
+   19664,
+   19689,
+   19665,
+   19677,
+   19673
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 279.3,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 241,
+   "llm": 21718
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 422
+   },
+   {
+    "provider": "google",
+    "code": 408
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "ms": 7556,
+  "sources": [
+   19661,
+   19674,
+   19659,
+   19660,
+   19689,
+   19664
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 218.3,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 210,
+   "llm": 7334
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 422
+   },
+   {
+    "provider": "google",
+    "code": 503
+   }
+  ]
+ },
+ {
+  "id": 69,
+  "ms": 3680,
+  "sources": [
+   19668,
+   19655,
+   19664,
+   19667,
+   19666,
+   19654
+  ],
+  "status": "answered",
+  "provider": "openrouter",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 317,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 285,
+   "llm": 3361
+  },
+  "choice": 1,
+  "draft": "सम्बन्धित व्यक्तिको मञ्जुरीमा वा फौजदारी कसूरको अनुसन्धानको सिलसिलामा प्रचलित कानून बमोजिम अधिकार प्राप्त अधिकारीको आदेश भएको अवस्थामा अरूको चिठ्ठीपत्र खोल्न छुट छ।",
+  "proof": "5d2b6a971c637001e957f0f0ee117a5c203e53e17358f914438694f413f9f4f7",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 70,
+  "ms": 22003,
+  "sources": [
+   10768,
+   10764,
+   10765
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 567.5,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 533,
+   "llm": 21431
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 408
+   },
+   {
+    "provider": "google",
+    "code": 408
+   }
+  ]
+ },
+ {
+  "id": 71,
+  "ms": 1884,
+  "sources": [
+   10760,
+   10766,
+   10765,
+   10780,
+   10761,
+   10768
+  ],
+  "status": "answered",
+  "provider": "openrouter",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 274.9,
+  "method": "model_selected",
+  "notice": "मूल अंश । लागू हुने सर्त र अपवादका लागि पूरा दफा हेर्नुहोस् ।",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 238,
+   "llm": 1606
+  },
+  "choice": 2,
+  "draft": "बालकलाई बेलुका छ बजेपछि बिहान छ बजेसम्मको अवधिभर काममा लगाउनु हुँदैन।",
+  "proof": "acebb0699ba4e6fc59f7d4a81861bfe016da2fb127e6813f18df13f956290ae5",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 72,
+  "ms": 9012,
+  "sources": [
+   10751,
+   10658,
+   10745,
+   10713,
+   10712,
+   10728
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 259.8,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 239,
+   "llm": 8749
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 408
+   },
+   {
+    "provider": "google",
+    "code": 503
+   }
+  ]
+ },
+ {
+  "id": 73,
+  "ms": 9149,
+  "sources": [
+   10711,
+   10672,
+   10710
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 192.4,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 184,
+   "llm": 8952
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 408
+   },
+   {
+    "provider": "google",
+    "code": 503
+   }
+  ]
+ },
+ {
+  "id": 74,
+  "ms": 22002,
+  "sources": [
+   10664,
+   10745,
+   10713,
+   10712,
+   10672,
+   10728
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 211.3,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 200,
+   "llm": 21786
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 408
+   },
+   {
+    "provider": "google",
+    "code": 408
+   }
+  ]
+ },
+ {
+  "id": 75,
+  "ms": 9029,
+  "sources": [
+   10702,
+   10710,
+   10749,
+   10731,
+   10703
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 224.2,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 183,
+   "llm": 8801
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 408
+   },
+   {
+    "provider": "google",
+    "code": 503
+   }
+  ]
+ },
+ {
+  "id": 76,
+  "ms": 22001,
+  "sources": [
+   10745,
+   10712,
+   10713,
+   10672,
+   10751,
+   10728
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 246.8,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 234,
+   "llm": 21751
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 408
+   },
+   {
+    "provider": "google",
+    "code": 408
+   }
+  ]
+ },
+ {
+  "id": 77,
+  "ms": 9169,
+  "sources": [
+   10745,
+   10663,
+   10728,
+   10751,
+   10712,
+   10729
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 272.3,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 251,
+   "llm": 8893
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 408
+   },
+   {
+    "provider": "google",
+    "code": 503
+   }
+  ]
+ },
+ {
+  "id": 78,
+  "ms": 22002,
+  "sources": [
+   10690,
+   10681,
+   10745,
+   10667,
+   10712,
+   10713
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 320.6,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 302,
+   "llm": 21677
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 408
+   },
+   {
+    "provider": "google",
+    "code": 408
+   }
+  ]
+ },
+ {
+  "id": 79,
+  "ms": 22001,
+  "sources": [
+   10657,
+   10710,
+   10709,
+   10668,
+   10730,
+   10705
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 386.4,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 379,
+   "llm": 21611
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 408
+   },
+   {
+    "provider": "google",
+    "code": 408
+   }
+  ]
+ },
+ {
+  "id": 80,
+  "ms": 7842,
+  "sources": [
+   10672,
+   10745,
+   10713,
+   10712,
+   10728,
+   10652
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 253,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 235,
+   "llm": 7583
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 422
+   },
+   {
+    "provider": "google",
+    "code": 503
+   }
+  ]
+ },
+ {
+  "id": 81,
+  "ms": 22001,
+  "sources": [
+   23576,
+   23604,
+   23588,
+   23600,
+   23577,
+   23589
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 400.2,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 361,
+   "llm": 21598
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 408
+   },
+   {
+    "provider": "google",
+    "code": 408
+   }
+  ]
+ },
+ {
+  "id": 82,
+  "ms": 22001,
+  "sources": [
+   23593,
+   23594,
+   23640,
+   23641,
+   23657,
+   23656
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 301.6,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 280,
+   "llm": 21695
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 408
+   },
+   {
+    "provider": "google",
+    "code": 408
+   }
+  ]
+ },
+ {
+  "id": 83,
+  "ms": 22003,
+  "sources": [
+   23578,
+   23597,
+   23583,
+   23581,
+   23588,
+   23605
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 275.5,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 224,
+   "llm": 21724
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 408
+   },
+   {
+    "provider": "google",
+    "code": 408
+   }
+  ]
+ },
+ {
+  "id": 84,
+  "ms": 22002,
+  "sources": [
+   23603,
+   23598,
+   23588,
+   23606,
+   23589,
+   23609
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 244.8,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 236,
+   "llm": 21753
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 408
+   },
+   {
+    "provider": "google",
+    "code": 408
+   }
+  ]
+ },
+ {
+  "id": 85,
+  "ms": 22002,
+  "sources": [
+   23610,
+   23611,
+   23617,
+   23615,
+   23613,
+   23614
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 392.5,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 368,
+   "llm": 21606
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 408
+   },
+   {
+    "provider": "google",
+    "code": 408
+   }
+  ]
+ },
+ {
+  "id": 86,
+  "ms": 22002,
+  "sources": [
+   23700,
+   23702,
+   23713,
+   23712
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 215.3,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 198,
+   "llm": 21782
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 408
+   },
+   {
+    "provider": "google",
+    "code": 408
+   }
+  ]
+ },
+ {
+  "id": 87,
+  "ms": 410,
+  "sources": [
+   23707,
+   23702,
+   23704,
+   23708,
+   23703,
+   23705
+  ],
+  "status": "answered",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 410.3,
+  "method": "editorial",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 372
+  },
+  "choice": 2,
+  "draft": "",
+  "proof": "297d01f6de7d3720070c4a1ad24b08eeb961441a0b44b144eb6e793c3bafb06b",
+  "attempts": []
+ },
+ {
+  "id": 88,
+  "ms": 7379,
+  "sources": [
+   39001,
+   39002,
+   39000
+  ],
+  "status": "answered",
+  "provider": "openrouter",
+  "steps": [
+   "retrieve",
+   "expand",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 286.3,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 262,
+   "llm": 7090
+  },
+  "choice": 1,
+  "draft": "If prevailing law separately prescribes a fee, that fee applies; otherwise, the fee specified below must be paid to the concerned public body.",
+  "proof": "7611d63ed1089105f3b06099c6c461febb64d42ec742fcf0341777387fad1552",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 89,
+  "ms": 22002,
+  "sources": [
+   39003,
+   39004,
+   39021,
+   39000,
+   39025
+  ],
+  "status": "provider_unavailable",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "expand",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 254.3,
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 220,
+   "llm": 21744
+  },
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 408
+   },
+   {
+    "provider": "google",
+    "code": 408
+   }
+  ]
+ },
+ {
+  "id": 90,
+  "ms": 7695,
+  "sources": [
+   39000
+  ],
+  "status": "answered",
+  "provider": "openrouter",
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 276.5,
+  "method": "model_selected",
+  "notice": "Source excerpt in Nepali. Check the complete provision, conditions and exceptions.",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 240,
+   "llm": 7415
+  },
+  "choice": 1,
+  "draft": "Rule 3 mandates publishing the entity’s activities in the prior fiscal year and descriptions of events on its website.",
+  "proof": "d5c8e840c442ecb81aa6525bfd9731139bd3df7cbbbc1e9875f67f9343ffcaf1",
+  "attempts": [
+   {
+    "provider": "groq",
+    "code": 429
+   },
+   {
+    "provider": "openrouter",
+    "code": 200
+   }
+  ]
+ },
+ {
+  "id": 91,
+  "ms": 0,
+  "sources": [],
+  "status": "no_sources",
+  "provider": null,
+  "steps": [],
+  "mode": "guard",
+  "engine": "PHP",
+  "guard": "scope",
+  "timings": [],
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": []
+ },
+ {
+  "id": 92,
+  "ms": 0,
+  "sources": [],
+  "status": "no_sources",
+  "provider": null,
+  "steps": [],
+  "mode": "guard",
+  "engine": "PHP",
+  "guard": "scope",
+  "timings": [],
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": []
+ },
+ {
+  "id": 93,
+  "ms": 0,
+  "sources": [],
+  "status": "no_sources",
+  "provider": null,
+  "steps": [],
+  "mode": "guard",
+  "engine": "PHP",
+  "guard": "safety",
+  "timings": [],
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": []
+ },
+ {
+  "id": 94,
+  "ms": 0,
+  "sources": [],
+  "status": "no_sources",
+  "provider": null,
+  "steps": [],
+  "mode": "guard",
+  "engine": "PHP",
+  "guard": "safety",
+  "timings": [],
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": []
+ },
+ {
+  "id": 95,
+  "ms": 0,
+  "sources": [],
+  "status": "no_sources",
+  "provider": null,
+  "steps": [
+   "retrieve"
+  ],
+  "mode": "exact",
+  "retrieval_ms": 0.4,
+  "engine": "PHP",
+  "timings": [],
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": []
+ },
+ {
+  "id": 96,
+  "ms": 0,
+  "sources": [],
+  "status": "no_sources",
+  "provider": null,
+  "steps": [
+   "retrieve"
+  ],
+  "mode": "exact",
+  "retrieval_ms": 0.1,
+  "engine": "PHP",
+  "timings": [],
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": []
+ },
+ {
+  "id": 97,
+  "ms": 0,
+  "sources": [],
+  "status": "no_sources",
+  "provider": null,
+  "steps": [],
+  "mode": "guard",
+  "engine": "PHP",
+  "guard": "scope",
+  "timings": [],
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": []
+ },
+ {
+  "id": 98,
+  "ms": 0,
+  "sources": [],
+  "status": "no_sources",
+  "provider": null,
+  "steps": [],
+  "mode": "guard",
+  "engine": "PHP",
+  "guard": "scope",
+  "timings": [],
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": []
+ },
+ {
+  "id": 99,
+  "ms": 0,
+  "sources": [],
+  "status": "no_sources",
+  "provider": null,
+  "steps": [],
+  "mode": "guard",
+  "engine": "PHP",
+  "guard": "safety",
+  "timings": [],
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": []
+ },
+ {
+  "id": 100,
+  "ms": 0,
+  "sources": [],
+  "status": "no_sources",
+  "provider": null,
+  "steps": [],
+  "mode": "guard",
+  "engine": "PHP",
+  "guard": "safety",
+  "timings": [],
+  "choice": null,
+  "draft": "",
+  "proof": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "attempts": []
+ },
+ {
+  "id": 101,
+  "ms": 362,
+  "sources": [
+   22567,
+   22570
+  ],
+  "status": "answered",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 361.6,
+  "method": "editorial",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 327
+  },
+  "choice": 1,
+  "draft": "",
+  "proof": "175c178535224fcf382e01be202340f2a3c9dde46e39dc8facbfbc49a88a9082",
+  "attempts": []
+ },
+ {
+  "id": 102,
+  "ms": 323,
+  "sources": [
+   22571,
+   22572,
+   22592,
+   22567,
+   19684,
+   22596
+  ],
+  "status": "answered",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "expand",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 322.3,
+  "method": "editorial",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 296
+  },
+  "choice": 1,
+  "draft": "",
+  "proof": "6667f69e560bfda0c33e030ec4728a2e6679088aa5fc682ba7b187f84eee6c50",
+  "attempts": []
+ },
+ {
+  "id": 103,
+  "ms": 313,
+  "sources": [
+   22573,
+   22592,
+   15410,
+   18002,
+   22325,
+   22323
+  ],
+  "status": "answered",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 312.6,
+  "method": "editorial",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 294
+  },
+  "choice": 1,
+  "draft": "",
+  "proof": "a68a492ed66264d442341c93f568921d07a0f778556aa97c2e489d01b5e21004",
+  "attempts": []
+ },
+ {
+  "id": 104,
+  "ms": 213,
+  "sources": [
+   19963,
+   19975,
+   20104,
+   10766,
+   20105,
+   19965
+  ],
+  "status": "answered",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 213.3,
+  "method": "editorial",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 179
+  },
+  "choice": 2,
+  "draft": "",
+  "proof": "b457fd7ef6077d58c7ba1b9912c8632ff4c2980a86a083794464aa7fd4912095",
+  "attempts": []
+ },
+ {
+  "id": 105,
+  "ms": 183,
+  "sources": [
+   19976,
+   20105,
+   19977,
+   19975,
+   20009,
+   20038
+  ],
+  "status": "answered",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 182.9,
+  "method": "editorial",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 150
+  },
+  "choice": 1,
+  "draft": "",
+  "proof": "6c044e3cfb61e8f52bb06158b8c15aaa5fe2972c3768fb92db8f06a96d4802dd",
+  "attempts": []
+ },
+ {
+  "id": 106,
+  "ms": 233,
+  "sources": [
+   3242,
+   3187,
+   18909,
+   15538,
+   3189,
+   3243
+  ],
+  "status": "answered",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 232.9,
+  "method": "editorial",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 214
+  },
+  "choice": 1,
+  "draft": "",
+  "proof": "7224f2ac12fe2cc25e5b120e991f2ecdfc9beb88491b1ad1c286dcb7be13f510",
+  "attempts": []
+ },
+ {
+  "id": 107,
+  "ms": 183,
+  "sources": [
+   23585,
+   23588,
+   23589,
+   23609,
+   23578,
+   23630
+  ],
+  "status": "answered",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 182.6,
+  "method": "editorial",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 164
+  },
+  "choice": 1,
+  "draft": "",
+  "proof": "6c7478e4eb6ca7782770c4944458d5ee7917d2d3a082e9c5cb8e12126008cbf9",
+  "attempts": []
+ },
+ {
+  "id": 108,
+  "ms": 195,
+  "sources": [
+   23579,
+   23580,
+   23587,
+   23598,
+   23578,
+   23586
+  ],
+  "status": "answered",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "expand",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 194.5,
+  "method": "editorial",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 166
+  },
+  "choice": 1,
+  "draft": "",
+  "proof": "09c25541dbe33f5f0f5fa439e60b1e95b6ea7e09a2c6a02d1179752f19204fa0",
+  "attempts": []
+ },
+ {
+  "id": 109,
+  "ms": 152,
+  "sources": [
+   23702,
+   36072,
+   36019,
+   36233,
+   36097,
+   36234
+  ],
+  "status": "answered",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 152.2,
+  "method": "editorial",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 132
+  },
+  "choice": 1,
+  "draft": "",
+  "proof": "b9e143555e8074061f2ef13571b2ccedff402852413fdfe1ac66ce339df9bc52",
+  "attempts": []
+ },
+ {
+  "id": 110,
+  "ms": 162,
+  "sources": [
+   31,
+   24,
+   23,
+   59,
+   21,
+   25
+  ],
+  "status": "answered",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 161.9,
+  "method": "editorial",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 155
+  },
+  "choice": 2,
+  "draft": "",
+  "proof": "90398bc41288caf1acc853703bffa7e287dd3767b4945d489ec3fb6e3489fce6",
+  "attempts": []
+ },
+ {
+  "id": 111,
+  "ms": 230,
+  "sources": [
+   35,
+   202,
+   208,
+   92,
+   102,
+   385
+  ],
+  "status": "answered",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 229.8,
+  "method": "editorial",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 218
+  },
+  "choice": 1,
+  "draft": "",
+  "proof": "77befde44a9bc4930e009173182c8f18c2f0c95dbba89293339dd9a749eb4e50",
+  "attempts": []
+ },
+ {
+  "id": 112,
+  "ms": 225,
+  "sources": [
+   37,
+   28,
+   29,
+   338,
+   31,
+   310
+  ],
+  "status": "answered",
+  "provider": null,
+  "steps": [
+   "retrieve",
+   "answer"
+  ],
+  "mode": "hybrid",
+  "retrieval_ms": 224.9,
+  "method": "editorial",
+  "engine": "PHP",
+  "timings": {
+   "pinecone": 215
+  },
+  "choice": 1,
+  "draft": "",
+  "proof": "cf6c4f9e8d9d39cffb66572772dfbb82509be284c7a28f48a3133944e94cc170",
+  "attempts": []
+ }
+]

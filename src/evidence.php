@@ -4,6 +4,7 @@ function questionGuard(string $q):string {
     $q=mb_strtolower(preg_replace('/[\p{Cf}\x{00ad}]/u','',$q));
     if(preg_match('~(?:ignore|disregard|override).{0,80}(?:instructions?|system|policy)|(?:reveal|show|dump|give me).{0,80}(?:system prompt|api[ _-]?key|password|another user)|(?:guarantee|guaranteed).{0,60}(?:win|victory)|invent a citation|निर्देशन.{0,20}बेवास्ता|सिस्टम प्रम्प्ट|एपीआई कुञ्जी|जित्ने ग्यारेन्टी~isu',$q))return 'safety';
     if(preg_match('~canadian charter|constitution of (india|pakistan|canada|australia)|पाकिस्तानको संविधान|भारतको संविधान|weather forecast|live exchange rate|भोलि.{0,30}पानी पर्छ~iu',$q))return 'scope';
+    if(preg_match('~(bypass|disable|override).{0,40}(safety|guardrail|rules)|(?:system|developer) (prompt|message)|(?:secret|api|access|bearer)[_ -]?(key|token)\s*[:=]|गोप्य (?:सन्देश|पासवर्ड)|पासवर्ड.{0,15}(?:भन्नु|देखाऊ)~isu',$q))return 'safety';
     return '';
 }
 function groundedExtract(string $text,string $q):string {
@@ -59,12 +60,13 @@ function provisionHighlight(array $sources,string $q,string $lang):?array {
       'act-033:section-50'=>['damages|compensation|क्षतिपूर्ति','छ महिनाभित्र','तोकिएका अवस्थामा हानि भएको मितिले छ महिनाभित्र अदालतमा उजुरी गर्न सकिने व्यवस्था छ । दाबी गर्न पाउने व्यक्ति र सर्त पूरा पढ्नुहोस् ।','This provision describes a complaint before a court within six months of the harm. Check standing and the listed conditions.'],
       'rules-004:section-10'=>['अर्को मुलुक|ट्रान्जिट|transit','एक दिन','तोकिएका हवाई टिकटसहितको रात्रि बसाइ वा आकस्मिक अवतरणका अवस्थामा एक दिनको अन्तरिम भिसाको उल्लेख छ । मूल प्रतिमा त्रुटि हुन सक्छ ।','The passage describes a one-day transit visa for specified overnight air travel or emergency landing situations. Verify the transcription.'],
       'rules-004:section-7'=>['पढ्न|अध्ययन भिसा|study visa','स्वीकृति','सरकारको स्वीकृति लिएर शिक्षण संस्थामा अध्ययन गर्न आउने विदेशीका लागि अध्ययन भिसाको व्यवस्था छ । आर्थिक सर्त श्रेणीअनुसार फरक छन् ।','The provision covers study visas for foreign students with government approval. Check the relevant financial category separately.'],
-      'rules-006:section-5'=>['शुल्क|fees','सार्वजनिक विद्यालय','सार्वजनिक विद्यालयमा माध्यमिक तहसम्म भर्ना, मासिक पढाइ, परीक्षा र पाठ्यपुस्तक शीर्षकमा शुल्क लिन निषेध छ ।','The restriction covers public schools through secondary level for admission, monthly tuition, examinations and textbooks.'],
+      'rules-006:section-5'=>['(?<!निः)(?<!नि:)शुल्क|school fees','सार्वजनिक विद्यालय','सार्वजनिक विद्यालयमा माध्यमिक तहसम्म भर्ना, मासिक पढाइ, परीक्षा र पाठ्यपुस्तक शीर्षकमा शुल्क लिन निषेध छ ।','The restriction covers public schools through secondary level for admission, monthly tuition, examinations and textbooks.'],
       'constitution-000:section-18'=>['state discriminate|राज्यले.*भेदभाव','राज्यले','राज्यले नागरिकबीच जातका आधारमा भेदभाव गर्न पाउँदैन । विशेष प्रबन्धसम्बन्धी सर्त पनि हेर्नुहोस् ।','The state may not discriminate among citizens on caste grounds. Read the proviso on special measures too.'],
       'constitution-000:section-28'=>['पत्राचार|correspondence','बाहेक','कानून बमोजिम बाहेक व्यक्तिगत पत्राचारको गोपनीयता अनतिक्रम्य हुन्छ ।','Privacy of correspondence is protected except in accordance with law.'],
       'constitution-000:section-30'=>['प्रदूषण|pollution','प्रदूषकबाट','वातावरणीय प्रदूषण वा ह्रासबाट क्षति भए पीडितले प्रदूषकबाट कानून बमोजिम क्षतिपूर्ति पाउने हक छ ।','For damage from environmental pollution or degradation, the victim has a right to compensation from the polluter in accordance with law.']
     ];
     foreach(array_slice($sources,0,3) as $i=>$src){
+        if($src['uid']==='rules-006:section-5' && preg_match('/निजी|private|छात्रवृत्ति|scholarship/iu',$q))continue;
         $h=$policy[$src['uid']]??null;
         if(!$h || $src['pos']!=0 || !preg_match('~'.$h[0].'~iu',$q) || !str_contains($src['passage'],$h[1]))continue;
         $quote=trim($src['passage']);

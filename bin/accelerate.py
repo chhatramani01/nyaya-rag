@@ -16,6 +16,8 @@ with tempfile.TemporaryDirectory(dir=var) as tmp:
         CREATE TABLE meta(rev TEXT,version INT,passages INT);
         CREATE TABLE terms(term TEXT PRIMARY KEY,idf REAL,postings TEXT) WITHOUT ROWID;''')
     out.execute('INSERT INTO meta VALUES (?,1,?)',(rev,n))
+    out.execute('CREATE TABLE bounds(law TEXT, category TEXT, lo INTEGER, hi INTEGER)')
+    out.executemany('INSERT INTO bounds VALUES (?,?,?,?)',src.execute('SELECT u.law,u.category,min(c.id),max(c.id) FROM units u JOIN chunks c USING(uid) GROUP BY u.law,u.category'))
     total = 0
     # The instance vocabulary scans in term order then document order.
     for token, matches in groupby(src.execute('SELECT term,doc,col FROM temp.v'),lambda x:x[0]):

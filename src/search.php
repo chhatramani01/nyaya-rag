@@ -190,6 +190,13 @@ function retrieve(PDO $db,Cloud $api,string $question,string $category,bool $onl
     if($law=namedLaw($question,$type)){
         $filtered=array_values(array_filter($fused,fn($r)=>str_starts_with($r['law'],$law)));
         if($filtered)$fused=$filtered;
+        if(str_starts_with($law,'बाल') && $lex && str_starts_with($lex[0]['law'],$law)){
+            $scoped=[];
+            foreach(array_merge(array_slice($lex,0,3),$fused) as $hit){
+                if(str_starts_with($hit['law'],$law))$scoped[$hit['id']]=$hit;
+            }
+            $fused=array_slice(array_values($scoped),0,6);
+        }
     }
     return ['sources'=>$fused,'mode'=>$mode];
 }

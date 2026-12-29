@@ -1,0 +1,26 @@
+name: Verify judge availability
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/models.yml]
+permissions:
+  contents: read
+jobs:
+  models:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || startsWith(github.event.head_commit.message, 'List available judge'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check supported public language model identifiers
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import os,re,urllib.request,json
+          req=urllib.request.Request('https://api.groq.com/openai/v1/models',headers={'Authorization':'Bearer '+os.environ['GROQ_API_KEY'],'User-Agent':'NyayaRAG-evaluation/0.4'})
+          with urllib.request.urlopen(req,timeout=8) as r:
+              for model in json.load(r)['data']:
+                  if re.fullmatch(r'[a-z0-9_./-]+',model['id'],re.I) and model.get('active',True):
+                      print('PROBE',model['id'])
+          PY

@@ -54,11 +54,9 @@ def run(mode,embed,size=48):
     rows=[dict(_id=f'c{i}',uid=u,category=t,text=f'title: {law} {title} | text: {p}') for i,u,t,law,title,p in db.execute('SELECT c.id,c.uid,u.category,c.law,c.heading,c.passage FROM chunks c JOIN units u USING(uid) ORDER BY c.id')]
     if len(rows)!=n:raise ValueError("Invalid corpus")
     emit('INDEX target',ns,n)
-    done=0
-    for part in partitions(rows,2400):
-        pending=missing(ns,part)
-        done+=len(part)-len(pending)
-        for block in partitions(pending,size):
+    from concurrent.futures import ThreadPoolExecutor
+    pool=ThreadPoolExecutor(max_workers=4 if mode=='ri1' else 1)
+    def write(block):
             vectors=embed(block)
             if len(vectors)!=len(block):raise ValueError("Bad count")
             data=[]
@@ -67,8 +65,15 @@ def run(mode,embed,size=48):
                 data.append(dict(_id=row['_id'],uid=row['uid'],category=row['category'],embedding=v))
             result=docs(ns,'upsert',dict(documents=data))
             if result.get('upserted_count')!=len(block):raise ValueError("Incomplete write")
-            done+=len(block)
-            if done==len(block) or done%480==0 or done==n:emit("INDEX written or already present",done,n)
+            return len(block)
+    done=0
+    for part in partitions(rows,2400):
+        pending=missing(ns,part)
+        done+=len(part)-len(pending)
+        for written in pool.map(write,partitions(pending,size)):
+            done+=written
+            if done==written or done%480==0 or done==n:emit("INDEX written or already present",done,n)
+    pool.shutdown()
     for attempt in range(4):
         time.sleep(5)
         missing_rows=missing(ns,rows)

@@ -11,7 +11,7 @@
 
 - **Research** — search by Nepali keywords, a provision number or a supported English phrase. Open a result and read the complete text, adjacent units and government source.
 - **Workspace** — create matters, use citation-linked chat, opt into per-matter memory, save drafts, take notes and track dated tasks. Review plan requests as an operator.
-- **Evaluation** — inspect expected sources, run a manual rank check against your chats and reproduce the retrieval study. Open /evaluation.html for real prompts, model outputs, cited passages and review notes from three runs.
+- **Evaluation** — inspect expected sources, run a manual rank check against your chats and reproduce the retrieval study. Open /evaluation.html for real prompts, model outputs, cited passages and review notes from four runs.
 - **Services** — PHP runs alone by default. Optional LangChain tools and LangGraph route a bounded sequence. An optional EmbeddingGemma 2 service or Google's hosted Gemini Embedding 2 feeds Pinecone. Generation supports Google Gemma 4 31B, Groq and OpenRouter.
 
 ## Quick start
@@ -46,6 +46,18 @@ Visit the root to search or /desk.html to sign up. Search works without MySQL. L
 The revised lexical index raised local top-five hits from 5 to 12 on the 12 paraphrases. Local p95 fell from 70.98 to 5.89 ms. A second set of 12 related questions improved from 4 to 10 top-five hits. Timings exclude the network.
 
 Live runs used the complete local corpus with small temporary Pinecone pools of 29 or 35 passages. All four verified cleanup. Groq ran first in the revised tests, followed by OpenRouter and Google on service failures. Earlier outputs missed important conditions even with exact quotations. The last run applies stricter checks before accepting a response. The tests do not measure legal accuracy or full-index cloud recall. Keep generation in a supervised trial.
+
+### What a returned citation means
+
+The [final provider probes](eval/v3/live-scores.json) asked each model the same question using Article 31. Groq responded in 416 ms. OpenRouter timed out after passing the previous run. The Google generation service returned 503, then timed out on retry. Google embedding requests succeeded for all 12 challenge questions.
+
+> **Question** · आधारभूत शिक्षामा पहुँचको हक कसलाई छ?
+>
+> **Groq output** · प्रत्येक नागरिकलाई आधारभूत शिक्षामा पहुँचको हक हुनेछ ।
+>
+> **Cited text** · (१) प्रत्येक नागरिकलाई आधारभूत शिक्षामा पहुँचको हक हुनेछ ।
+
+This probe is separate from the scored cases. In the scored set, all 13 quotations matched their passages. The answer to the study-visa question still applied a family-specific amount to the student. See [the case reviews](eval/v3/review.json) before using any generated response. Run `python3 eval/verify.py` after installing the evaluation requirements to recompute the four recorded scores from the pinned corpus.
 
 ## Earlier local retrieval comparison
 

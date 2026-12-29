@@ -25,6 +25,8 @@ jobs:
           from populate import missing,sqlite3
           db=sqlite3.connect('var/corpus.sqlite')
           rows=[dict(_id=f'c{i}',uid=u,category=t) for i,u,t in db.execute('SELECT c.id,c.uid,u.category FROM chunks c JOIN units u USING(uid) ORDER BY c.id')]
-          remain=missing('nyaya-v4-gemini-2149d57ac280',rows)
-          print('CHECK verified',len(rows)-len(remain),'of',len(rows),'first missing',remain[0]['_id'] if remain else None)
+          for mode in ['gemini','ri1']:
+              remain=missing(f'nyaya-v4-{mode}-2149d57ac280',rows)
+              print('CHECK verified',mode,len(rows)-len(remain),'of',len(rows),'first missing',remain[0]['_id'] if remain else None)
+              if mode=='ri1' and remain:raise ValueError('incomplete index')
           PY
